@@ -1,0 +1,12 @@
+{
+ "_comment": "Milano APP split ANE5: outline of EuroScope sector LIMM-ANE5 (LIXX-Italy 2610 .ese, BORDER 317:314:319:320:321:322:323). Floor 14500 ft, ceiling 20500 ft. Active with runways LIML 35 (.ese ACTIVE). Owner order (who covers it when it is offline): ANE > EN2 > WS2.",
+ "segments": [
+  [45.585833, 9.551944, 45.6125, 9.503611],
+  [45.585833, 9.551944, 45.566722, 10.116722],
+  [45.561111, 10.511944, 45.566722, 10.116722],
+  [45.561111, 10.511944, 45.650077, 10.493797],
+  [45.74887, 10.473611, 45.650077, 10.493797],
+  [45.74887, 10.473611, 45.743774, 9.84128],
+  [45.743774, 9.84128, 45.6125, 9.503611]
+ ]
+}

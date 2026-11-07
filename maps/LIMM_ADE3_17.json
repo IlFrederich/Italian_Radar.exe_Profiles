@@ -1,0 +1,10 @@
+{
+ "_comment": "Milano APP split ADE3-17: outline of EuroScope sector LIMM-ADE3-17 (LIXX-Italy 2610 .ese, BORDER 318:329:327:330:324). Floor 0 ft, ceiling 6500 ft. Active with runways LIML 17 (.ese ACTIVE). Owner order (who covers it when it is offline): ADE > ANE > ES2 > EN2 > WS2.",
+ "segments": [
+  [45.585833, 9.551944, 45.583889, 9.602778],
+  [45.585833, 9.551944, 45.673611, 9.395556],
+  [45.714167, 9.395556, 45.673611, 9.395556],
+  [45.714167, 9.395556, 45.727778, 9.603056],
+  [45.583889, 9.602778, 45.727778, 9.603056]
+ ]
+}
