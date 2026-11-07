@@ -346,11 +346,11 @@
           "initial_altitude_ft": 5000,
           "final_xfl": 180,
           "sids": [
-            "VARAL6C",
-            "SOR6C",
-            "POLIT6C",
-            "AMANO6C",
-            "PEVIR6C"
+            { "name": "VARAL6C", "final_xfl": 170, "then_climb":true, "outbound_to": ["VACCE", "ARBUM"] },
+            { "name": "SOR6C", "final_xfl": 180, "then_climb":true, "outbound_to": ["SIPRO", "EKMOT"] },
+            { "name": "POLIT6C", "final_xfl": 170, "then_climb":true, "outbound_to": ["ULKEN", "NILTO"] },
+            { "name": "AMANO6C", "final_xfl": 170, "then_climb":true, "outbound_to": ["LURON", "VAKON"] },
+            { "name": "PEVIR6C", "final_xfl": 180, "then_climb":true, "outbound_to": ["ROTUN", "BETOT"] }
           ]
         }
       ]
