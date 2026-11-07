@@ -33,7 +33,7 @@
   "_target_owner_color": "true: the aircraft position symbol takes the colour of its tag text (unassumed, assumed or free in the tags file). false: always the target colour above.",
   "target_owner_color": true,
   "_history_fade": "true: older history dots fade towards the background. false: every dot in the full history (or history_unconcerned) colour.",
-  "history_fade": true,
+  "history_fade": false,
   "_voice_model": "Speech recognition model, a file in the models folder next to the exe. 'auto': ggml-large-v2-atco2-asr-atcosim-q8_0.bin on a GPU with 3.5 GB free, ggml-small.en-atcosim.bin on the CPU. A missing file falls back to the next smaller model; the console and the message log say which model runs where.",
   "voice_model": "auto",
   "_voice_device": "Where speech recognition runs. 'auto': a dedicated GPU with 2 GB free (through Vulkan), else the CPU. 'gpu': any GPU found, even an integrated one. 'cpu': never the GPU (try this if recognition misbehaves with your graphics driver).",
