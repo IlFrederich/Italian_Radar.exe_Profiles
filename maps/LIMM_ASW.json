@@ -1,0 +1,17 @@
+{
+ "_comment": "Milano APP merged ASW: outer perimeter only (shared internal borders removed) of the union of LIMM-ASW1 + LIMM-ASW2, derived from the sector outlines of the LIXX-Italy 2610 .ese. Vertical limits are not unified: the merged sectors span floor 0 ft to ceiling 19500 ft. Segments [lat1, lon1, lat2, lon2], decimal degrees.",
+ "segments": [
+  [45.483056, 8.6775, 45.496944, 8.857778],
+  [45.496944, 8.857778, 45.263889, 8.915833],
+  [45.263889, 8.915833, 45.263889, 9.076111],
+  [45.263889, 9.076111, 45.263611, 9.269436],
+  [45.263611, 9.269436, 44.626389, 9.250722],
+  [44.626389, 9.250722, 44.597222, 8.665722],
+  [44.597222, 8.665722, 44.614444, 8.6475],
+  [44.614444, 8.6475, 44.855278, 8.400556],
+  [44.855278, 8.400556, 44.862222, 8.399722],
+  [44.862222, 8.399722, 45.196389, 8.358333],
+  [45.196389, 8.358333, 45.3425, 8.519722],
+  [45.3425, 8.519722, 45.483056, 8.6775]
+ ]
+}
