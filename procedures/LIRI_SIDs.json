@@ -1,0 +1,59 @@
+{
+  "_note": "SIDs imported from a EuroScope sector file by tools/import_ese_sids.py (the import has fixes only; a fix can carry restrictions written as a STAR's, \"SOSAK/B3000\" (at or below) or \"SOSAK/B3000/220-\" (and 220 kt or less): an at or at-or-below level holds the climb until the fix is passed; the departure stream or its `sids` entry gives the level). Community data of unknown licence: replace from the AIP before a sale (docs/before-a-sale.md). Each SID names its runway(s); simulation.json's `sids` lists the files and a `departures` stream lists the SIDs it flies.",
+  "airport": "LIRI",
+  "sids": [
+    {
+      "name": "AMANO6C",
+      "runway": "05",
+      "fixes": [
+        "DER05",
+        "GIPOR",
+        "RI401",
+        "RI402",
+        "RI602",
+        "AMANO"
+      ]
+    },
+    {
+      "name": "PEVIR6C",
+      "runway": "05",
+      "fixes": [
+        "DER05",
+        "GIPOR",
+        "RI401",
+        "RI402",
+        "PEVIR"
+      ]
+    },
+    {
+      "name": "POLIT6C",
+      "runway": "05",
+      "fixes": [
+        "DER05",
+        "GIPOR",
+        "POLIT"
+      ]
+    },
+    {
+      "name": "SOR6C",
+      "runway": "05",
+      "fixes": [
+        "DER05",
+        "GIPOR",
+        "SOR"
+      ]
+    },
+    {
+      "name": "VARAL6C",
+      "runway": "05",
+      "fixes": [
+        "DER05",
+        "GIPOR",
+        "RI401",
+        "RI402",
+        "RI601",
+        "VARAL"
+      ]
+    }
+  ]
+}

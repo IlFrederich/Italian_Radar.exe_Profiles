@@ -1,0 +1,41 @@
+{
+  "_comment": "One aerodrome: its runways (each physical runway has two ends, one per landing direction) and, for each end, its approaches. An approach is a type (ILS or RNP: an RNP approach is flown as the ILS, only said differently) and an optional letter (ILS Z, RNP Y); glide_slope_deg and intercept_altitude_ft may be null (or left out) for an end not used for landing: 3 degrees and 3000 ft stand in; its transitions are the ways a STAR joins it: each a route written as a STAR's (fixes of the procedures files, with restrictions: \"BENTO/A7000/200-\"), from the fix where it is joined, which is its name, to the final approach. A STAR flown to this runway ends with one of them (the arrival's transition in the simulation file, else the first whose first fix the STAR passes): the STAR's waypoints from that fix on are dropped and the transition's flown instead. \"via BENTO, cleared ILS Z approach\" is only accepted for a transition of that approach.",
+  "_go_around": "Each approach may have a go_around: { \"station\": the players' station the aircraft goes to once the tower sends it back (a short name of simulation.json's stations, or a name only one station has; left out: the station it came from), \"altitude_ft\": what it climbs to (1000 to 20000; never descends to it; left out: 5000), \"route\": the missed approach route written as a STAR's ([\"BENTO/A5000\", \"PALCU\"], fixes of cops.json; flown from 400 ft above the runway, runway heading until then, its level restrictions holding the climb; left out: runway heading), then after its last fix \"heading\": a heading to fly (degrees magnetic), or \"hold\": true, the published hold there (cops.json holds); neither: on along the last leg. The route shown on the radar does not change }. Every key is optional. An aircraft goes around with the approach it was cleared for, else the runway's first. An approach with no go_around: the aircraft goes around without a call (why, its speed and height still in the log) and is removed once past the threshold.",
+  "icao": "LIRN",
+  "name": "Napoli Capodichino",
+  "elevation_ft": 294,
+  "magnetic_variation": 4.0,
+  "runways": [
+    {
+      "_comment": "One physical runway; each end is a landing direction. The other end's threshold is where the landing roll heads.",
+      "ends": [
+        {
+          "name": "06",
+          "lat": 40.881683,
+          "lon": 14.281558,
+          "glide_slope_deg": 3.5,
+          "intercept_altitude_ft": 3000,
+          "approaches": []
+        },
+        {
+          "name": "24",
+          "lat": 40.891375,
+          "lon": 14.302111,
+          "glide_slope_deg": 3.33,
+          "intercept_altitude_ft": 5900,
+          "approaches": [
+            {
+              "type": "ILS",
+              "letter": "Z",
+              "transitions": [
+                ["BENTO/A7000/200-", "RN714", "URRUC", "CI24Z", "FI24Z"],
+                ["URRUC", "CI24Z", "FI24Z"]
+              ],
+              "go_around": {"station": "US0", "altitude_ft": 5000, "route": ["RN706/185-", "RN711/185-", "OLEVA/200-", "ISKIA/A5000/200-"], "hold": true}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

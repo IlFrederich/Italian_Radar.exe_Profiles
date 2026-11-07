@@ -1,0 +1,228 @@
+{
+ "_comment": "DRAFT. Roma Ciampino (LIRA) STARs for runway 15 from the LIXX-Italy 2610 EuroScope .ese (STAR:LIRA:15 lines without an approach suffix), fixes (now in cops.json) from its .sct. F, G and H are the three families: G via RMC (RA412 or RA414, then RA407/A3000/210-), F and H around RMC, via PEMAR, TIBER, CMP or OST and RA404, RA406/A6000/210- or RA408/A3000/210-. All end RA407/A3000/210-, LOCRI/A3000/210- (the ILS Z 15 transition) and FI15. EuroScope has no level or speed restrictions and TopSky has no LIRA STAR map: none here; they must come from the AIP STAR RWY 15 chart. Holds are not in the EuroScope files.",
+ "airport": "LIRA",
+ "stars": [
+  {
+   "name": "ALAXI2F",
+   "runway": "15",
+   "route": [
+    "ALAXI",
+    "PEMAR/A11000/230-",
+    "RA404/A10000",
+    "RA406/A6000/210-",
+    "RA407/A3000/210-",
+    "LOCRI/A3000/210-",
+    "FI15"
+   ]
+  },
+  {
+   "name": "ALAXI5G",
+   "runway": "15",
+   "route": [
+    "ALAXI",
+    "RA413",
+    "RA414",
+    "RMC",
+    "RA407/A3000/210-",
+    "LOCRI/A3000/210-",
+    "FI15"
+   ]
+  },
+  {
+   "name": "ELKAP3H",
+   "runway": "15",
+   "route": [
+    "ELKAP",
+    "BIBEK/A19000/250-",
+    "RA421/A10000/230-",
+    "TIBER",
+    "RA406/A6000/210-",
+    "RA407/A3000/210-",
+    "LOCRI/A3000/210-",
+    "FI15"
+   ]
+  },
+  {
+   "name": "ELKAP5F",
+   "runway": "15",
+   "route": [
+    "ELKAP",
+    "BIBEK/A19000/250-",
+    "RA411/A10000",
+    "CMP",
+    "RA407/A3000/210-",
+    "LOCRI/A3000/210-",
+    "FI15"
+   ]
+  },
+  {
+   "name": "ESINO4H",
+   "runway": "15",
+   "route": [
+    "ESINO",
+    "TORLI",
+    "OST",
+    "RA417/A9000/210-",
+    "RA404",
+    "RA406/A6000/210-",
+    "RA407/A3000/210-",
+    "LOCRI/A3000/210-",
+    "FI15"
+   ]
+  },
+  {
+   "name": "ESINO5F",
+   "runway": "15",
+   "route": [
+    "ESINO",
+    "TORLI",
+    "OST",
+    "RA409/A3000/210-",
+    "RA408/A3000/210-",
+    "RA407/A3000/210-",
+    "LOCRI/A3000/210-",
+    "FI15"
+   ]
+  },
+  {
+   "name": "ESINO5G",
+   "runway": "15",
+   "route": [
+    "ESINO",
+    "TORLI",
+    "OST",
+    "RA409/A3000/210-",
+    "RA412",
+    "RMC",
+    "RA407/A3000/210-",
+    "LOCRI/A3000/210-",
+    "FI15"
+   ]
+  },
+  {
+   "name": "GITOD3G",
+   "runway": "15",
+   "route": [
+    "GITOD/250-",
+    "RA421/A10000",
+    "TIBER",
+    "CMP/A6000/230-",
+    "RA412/A6000/210-",
+    "RMC",
+    "RA407/A3000/210-",
+    "LOCRI/A3000/210-",
+    "FI15"
+   ]
+  },
+  {
+   "name": "GITOD4F",
+   "runway": "15",
+   "route": [
+    "GITOD",
+    "RA421/A10000",
+    "TIBER",
+    "RA406/A6000/210-",
+    "RA407/A3000/210-",
+    "LOCRI/A3000/210-",
+    "FI15"
+   ]
+  },
+  {
+   "name": "LAT3F",
+   "runway": "15",
+   "route": [
+    "LAT",
+    "RA417/A9000/210-",
+    "RA404/A9000/210-",
+    "RA406/A6000/210-",
+    "RA407/A3000/210-",
+    "LOCRI/A3000/210-",
+    "FI15"
+   ]
+  },
+  {
+   "name": "LAT5G",
+   "runway": "15",
+   "route": [
+    "LAT",
+    "RA416",
+    "RMC",
+    "RA407/A3000/210-",
+    "LOCRI/A3000/210-",
+    "FI15"
+   ]
+  },
+  {
+   "name": "MOPUV2F",
+   "runway": "15",
+   "route": [
+    "MOPUV/250-",
+    "DESUK/A13000/230-",
+    "PEMAR/A11000",
+    "RA404/A10000",
+    "RA406/A6000/210-",
+    "RA407/A3000/210-",
+    "LOCRI/A3000/210-",
+    "FI15"
+   ]
+  },
+  {
+   "name": "MOPUV5G",
+   "runway": "15",
+   "route": [
+    "MOPUV",
+    "DESUK",
+    "RA413",
+    "RA414",
+    "RMC",
+    "RA407/A3000/210-",
+    "LOCRI/A3000/210-",
+    "FI15"
+   ]
+  },
+  {
+   "name": "VALMA4H",
+   "runway": "15",
+   "route": [
+    "VALMA",
+    "LUNAK",
+    "OST",
+    "RA417/A9000/210-",
+    "RA404",
+    "RA406/A6000/210-",
+    "RA407/A3000/210-",
+    "LOCRI/A3000/210-",
+    "FI15"
+   ]
+  },
+  {
+   "name": "VALMA5F",
+   "runway": "15",
+   "route": [
+    "VALMA",
+    "LUNAK",
+    "OST",
+    "RA409/A3000/210-",
+    "RA408/A3000/210-",
+    "RA407/A3000/210-",
+    "LOCRI/A3000/210-",
+    "FI15"
+   ]
+  },
+  {
+   "name": "VALMA5G",
+   "runway": "15",
+   "route": [
+    "VALMA",
+    "LUNAK",
+    "OST",
+    "RA409/A3000/210-",
+    "RA412",
+    "RMC",
+    "RA407/A3000/210-",
+    "LOCRI/A3000/210-",
+    "FI15"
+   ]
+  }
+ ]
+}
