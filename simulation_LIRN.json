@@ -321,7 +321,7 @@
             { "name": "GALTI7G", "final_xfl": 180, "then_climb":true, "outbound_to": ["DOGUS", "ARGIR"] },
             { "name": "EDOPA7G", "final_xfl": 170, "then_climb":true, "outbound_to": ["BEROL"] },
             { "name": "DELER7G", "final_xfl": 170, "then_climb":true, "outbound_to": ["AMANO", "NERAR"] },
-            { "name": "BEDPI7G", "final_xfl": 180, "then_climb":true, "outbound_to": ["VELOG", "XOLTA"] },
+            { "name": "BEDPI7G", "final_xfl": 180, "then_climb":true, "outbound_to": ["VELUG", "XOLTA"] },
             { "name": "ALAXI1N", "final_xfl": 180, "then_climb":true, "outbound_to": ["RAVUX", "KATAR"] },
             { "name": "AGNIS7G", "final_xfl": 180, "then_climb":true, "outbound_to": ["SOBRI", "ARBUM"] }
           ]
@@ -349,7 +349,7 @@
             { "name": "VARAL6C", "final_xfl": 170, "then_climb":true, "outbound_to": ["VACCE", "ARBUM"] },
             { "name": "SOR6C", "final_xfl": 180, "then_climb":true, "outbound_to": ["SIPRO", "EKMOT"] },
             { "name": "POLIT6C", "final_xfl": 170, "then_climb":true, "outbound_to": ["ULKEN", "NILTO"] },
-            { "name": "AMANO6C", "final_xfl": 170, "then_climb":true, "outbound_to": ["LURON", "VAKON"] },
+            { "name": "AMANO6C", "final_xfl": 170, "then_climb":true, "outbound_to": ["LURON", "VAKOR"] },
             { "name": "PEVIR6C", "final_xfl": 180, "then_climb":true, "outbound_to": ["ROTUN", "BETOT"] }
           ]
         }
