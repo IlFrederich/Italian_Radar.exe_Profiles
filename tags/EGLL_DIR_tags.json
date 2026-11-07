@@ -1,6 +1,6 @@
 {
   "_help": {
-    "lines": "One string per tag line, top to bottom. A space between elements leaves one empty column, + joins them with no gap (lvl+trend -> 150v), @N starts an element at column N (gs@5), ! after an element makes it as wide as its text (hdgdct!, avrsign+avr2!, xfl!@10): empty, it takes no room nor the gap before it, and a line of nothing but empty ! elements is not drawn. lines is the tag (EuroScope's tagged level), lines_detailed the tag under the mouse (detailed level); without lines_detailed both are the same.",
+    "lines": "One string per tag line, top to bottom. A space between elements leaves one empty column, + joins them with no gap (lvl+trend -> 150v), @N starts an element at column N (gs@5), ! after an element makes it as wide as its text (hdgdct!, avrsign+avr2!, xfl!@10): empty, it takes no room nor the gap before it, and a line of nothing but empty ! elements is not drawn. lines is the tag (EuroScope's tagged level), lines_detailed the tag under the mouse (detailed level); without lines_detailed both are the same. Written as \"arrival\": { \"lines\": [...], \"lines_detailed\": [...] } and \"departure\": { ... }, each kind of flight has its own tag; a kind without its own takes the top-level lines (and lines_detailed).",
     "elements": {
       "callsign": "callsign, e.g. ITY1232 (7 wide)",
       "type": "aircraft type (ICAO), e.g. A320 (4)",
@@ -12,12 +12,13 @@
       "ncfl": "the noted level as the NODE display shows it: thousands of feet, e.g. 08 for FL080 (A35 when not a whole thousand, CA for cleared approach), blank while the aircraft is within 200 ft of it (3)",
       "hdgdct": "heading or direct-to fix you noted (DCT / HDG menu): H270 or BENTO; tagged level shows 3 letters of the fix, BEN; a direct shows until the aircraft passes the fix (detailed 5, tagged 4)",
       "hdg": "actual magnetic heading, e.g. 245 (3)",
+      "ahdg": "assigned heading you noted (HDG menu), e.g. 270; blank if none or a direct (3)",
       "efx": "last two letters of the destination, e.g. RN (2)",
       "rwy": "landing runway the system shows, e.g. 24: the one you chose in runway_list, which the aircraft flies once told to expect the ILS (2)",
       "avr": "vertical rate in ft/min, e.g. -1800, blank when level; detailed: the rate you noted, if any (5)",
       "gs": "radar ground speed in knots (3)",
       "gsasp": "the assigned speed you noted as k and its first two digits, e.g. k22 for 220; the ground speed as gs if none (3)",
-      "asp": "assigned speed you noted, --- if none (3)",
+      "asp": "assigned speed you noted, blank if none (3)",
       "ias": "indicated airspeed in knots (3)",
       "vs": "vertical speed in hundreds of ft/min, without its sign, e.g. 18 (2)",
       "vsign": "sign of the vertical speed: + climbing, - descending, blank when level (1)",
@@ -33,15 +34,28 @@
     "left / right": "What a left / right click on an element does. Notes in the tag (memory aids only, the aircraft is not told; only on tags you have assumed): alt_list (cleared level), speed_list (assigned speed), heading_list (DCT or HDG: DCT lists the fixes left on the route, hovering one shows the route with that direct and clicking it makes it the route shown; HDG lists headings every 5 degrees around the aircraft's heading), rate_list (vertical rate, every 500 ft/min, none in the middle), hdg_list (straight to the headings), dct_list (straight to the fixes), xfl_list (level to hand over at), next_sector_list (next sector: AUTO, the one worked out, or a station), edit_text2 (type the free text: Enter keeps it, Escape drops it). runway_list (every runway of the destination, those not in use greyed out: choosing one makes the route shown the same STAR to it; the aircraft flies it once told \"expect ILS\"; only on tags you have assumed). The tag transfer is not a memory aid: it hands the aircraft over, and \"contact\" sends the pilot to the station it went to. ownership (the Assume / Transfer / Free menu, what can't be done greyed out), transfer (straight to the stations of Transfer), transfer_next (transfer to the station the nxs shows, in one click; both only on tags you have assumed). Other: route (show/hide the route), speed_vector (show/hide the speed vector), bearing (from the aircraft: on a tag you have assumed, the second click notes DCT or HDG to there, a line only to another track; on any other tag a range/bearing line, as .b), none. Use the key 'dot' for clicks on the target symbol itself, e.g. left: { dot: bearing }. Without an action, left-drag moves the tag and right-drag pans. With commands typed, a left click on the tag sends them."
   },
   "_lines": "As the NATS NODE display: CALLSIGN / LEVEL NEXT-SECTOR CLEARED-LEVEL (the cleared level in orange, only while climbing or descending to it). The detailed tag (under the mouse) adds type and wake, speed, assigned speed and heading or direct, and the arrival.",
-  "lines": [
-    "callsign",
-    "lvl efx xfl"
-  ],
-  "lines_detailed": [
-    "callsign",
-    "lvl efx xfl",
-    "asp"
-  ],
+  "arrival": {
+    "lines": [
+      "callsign",
+      "lvl efx ncfl"
+    ],
+    "lines_detailed": [
+      "callsign",
+      "lvl efx ncfl",
+      "asp ahdg"
+    ]
+  },
+  "departure": {
+    "lines": [
+      "callsign",
+      "lvl efx ncfl"
+    ],
+    "lines_detailed": [
+      "callsign",
+      "lvl efx ncfl",
+      "asp ahdg"
+    ]
+  },
   "left": {
     "rwy": "runway_list",
     "callsign": "ownership",
@@ -75,23 +89,23 @@
   "_colors": "Tag and value-list colours, #rrggbb. From the NODE colour file (written there as BGR: 45dd68 is #68dd45): Assumed for assumed tags, Offered for tags on frequency not yet assumed, the TitleBar for the lists, no leader line (LeaderLine is the background).",
   "colors": {
     "_inbound": "Tag text of an aircraft inbound to your sector but not yet transferred to you: still on another frequency, it does not answer (simulation.json arrivals: min_nm / max_nm); also any tag another station has (the centre above a new arrival, another player) whose next sector is one of yours.",
-    "inbound": "#3a7a2e",
+    "inbound": "#68dd45",
     "_unassumed": "Tag text of an aircraft not yet assumed (click the callsign: Assume / Transfer).",
-    "unassumed": "#e8a300",
+    "unassumed": "#68dd45",
     "_assumed": "Tag text of an aircraft you have assumed (except elements in element_colors).",
     "assumed": "#68dd45",
     "_free": "Tag text of an aircraft you transferred to another station, or that is another player's or nobody's (freed).",
-    "free": "#808080",
+    "free": "#68dd45",
     "_transfer_in": "Tag text of an aircraft being transferred to a station you hold: click the callsign, Assume, to take it.",
-    "transfer_in": "#ff80c0",
+    "transfer_in": "#68dd45",
     "_background": "Behind the tag under the mouse (or being dragged). Can be #rrggbbaa: alpha 00 transparent to ff opaque, e.g. #3c3c3c80 half transparent.",
-    "background": "#1e1e1e",
+    "background": "#1e1e1e00",
     "_background_unhovered": "Behind every other tag. Can be #rrggbbaa like background.",
     "background_unhovered": "#00000000",
     "_leader": "Line from the aircraft to its tag.",
     "leader": "#000000",
     "_highlight": "Outline of a clickable tag element under the mouse, and of the value under the mouse in a list.",
-    "highlight": "#68dd45",
+    "highlight": "#000000",
     "_list_background": "Behind the value lists (levels, speeds, headings, rates, sectors).",
     "list_background": "#ffffff",
     "_list_text": "Values in the lists.",
@@ -103,15 +117,17 @@
     "_list_selected_text": "That value's text.",
     "list_selected_text": "#cccccc",
     "_wtc_light": "WTC element of a light (L) aircraft, on assumed tags.",
-    "wtc_light": "#40e040",
+    "wtc_light": "#68dd45",
     "_wtc_medium": "WTC element of a medium (M) aircraft.",
-    "wtc_medium": "#f0f0f0",
+    "wtc_medium": "#68dd45",
     "_wtc_heavy": "WTC element of a heavy (H), super (J) or 757 aircraft.",
-    "wtc_heavy": "#ff9020",
+    "wtc_heavy": "#68dd45",
     "_list_disabled": "A menu entry that cannot be used now (Assume on a tag you have assumed).",
     "list_disabled": "#9a9a9a",
     "_selected": "Circle around the aircraft last clicked (tag or target), one at a time.",
-    "selected": "#68dd45"
+    "selected": "#68dd45",
+    "_hover_border": "Border around the tag under the mouse (the detailed tag); leave it out for none.",
+    "hover_border": "#68dd45"
   },
   "_palette": "Your own colour names, #rrggbb, to use in element_colors.",
   "palette": {
