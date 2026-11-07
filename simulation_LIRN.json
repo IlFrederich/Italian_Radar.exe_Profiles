@@ -65,15 +65,18 @@
     },
     {
       "name": "Roma Radar",
-      "short": "NE1"
+      "short": "NE1",
+      "frequency": "124.200"
     },
     {
       "name": "Roma Radar",
-      "short": "TS1"
+      "short": "TS1",
+      "frequency": "127.350"
     },
     {
       "name": "Roma Radar",
-      "short": "ES3"
+      "short": "ES3",
+      "frequency": "128.300"
     }
   ],
   "_arrivals": "By destination airport (ICAO, one with an active runway): traffic, the file its aircraft are drawn from (callsigns and types, relative to this file; airports may share one, and a callsign in two files must have the same type), and arrivals, a list per STAR leading there: runway, the active runway it lands on (needed only when the STAR leads to several, e.g. LIRF 16L and 16R; ATC changes it in the tag's runway list, flown once told \"expect ILS\"), transition, the approach transition its STAR ends with, by name (its first fix, e.g. \"SUVOK\"; one of the runway's approaches' in the aerodrome file): the STAR's waypoints from that fix on are dropped and the transition's flown, also to another runway it is moved to (that runway's transition of the same name); if not given, the first transition whose first fix the STAR passes, else the STAR as published; one transition per STAR, per_hour arrivals (0: none for now), at altitude (ft). spawns: where they appear, one picked at random each time: fix is any fix of cops.json (add one there to appear off the STAR), inbound the STAR fix they head for first (the STAR's first fix if not given), station the one they call first (of stations, by its short name, or by its name when no other station has it; the primary if not given). They are transferred to it (and call it) a random distance between min_nm and max_nm before reaching the inbound fix (straight away when they appear closer than that); when fix and inbound are the same, after flying that distance along the STAR. Until then they are on another frequency and do not answer. e.g. { \"fix\": \"ALAXI\", \"min_nm\": 5, \"max_nm\": 10, \"station\": \"Napoli Radar\" }. expect: true if the crews were already told to expect the approach before reaching you; false and you must tell them (EI / expect ILS approach, ER / expect RNP approach) before clearing them, or they answer that they were not told to expect an approach.",
@@ -287,7 +290,7 @@
     "procedures/LIRN_SIDs.json",
     "procedures/LIRI_SIDs.json"
   ],
-  "_departures": "Departures, by airport (one that has arrivals above too: its traffic file flies them). The sim plays the tower: a departure appears on the runway rolling and takes off, and at 400 ft the tower transfers its tag to `contacts` (the station the pilot then calls: a short name or a name only one station has; the primary if not given; the old name `station` is an error). `tower`: the short name of the airport's tower in other_stations (default: its tower). `release`: a rule per runway used, checked once, when a departure is about to appear: it waits (retrying every 15 s) while an arrival on a `blocked_by` runway (\"24\", or \"LIRF/16R\" at another airport) is nearer its threshold than `min_nm`, an arrival on a `crossing` runway nearer than `crossing_nm` (default min_nm), or the last departure from it lifted off less than `min_interval_s` ago (default 90). `streams`: `per_hour` (0 to 60, scaled by .rate), `initial_altitude_ft` (the level it climbs to, unless the SID's file gives one), `sids` (picked at random; SIDs it names must exist for the runway; each is a name, or `{ \"name\": \"AGNIS8J\", \"contacts\": \"US0\", \"initial_altitude_ft\": 5000 }` for its own station to call and its own level, over `contacts` and the stream's level, and `\"exit_station\": \"NE1\"`, `\"final_xfl\": 150`, `\"then_climb\": true` for its own next station, final level and climb on, over the stream's, and `\"outbound_to\": [\"PNZ\", \"SOR\"]`: fixes of cops.json, one picked at random for each departure and flown to after the SID's last fix; the pilot's first call never names the SID) or, without SIDs, an `exit` fix (runway heading, then direct to it), and `exit_station`: the station a departure goes to once its path enters no other controller's area (its automatic nxs then; a short name or a name only one station has, not a tower; default: the first station of other_stations that is not a tower), and `final_xfl`: the flight level (190: FL190) it is handed to that station at, optional: its nxs is worked out as if it climbs to it (or to its cleared level, if higher), so it shows the split above it climbs into, not only the area of the level it is cleared to; at least that level, and `then_climb` (true/false, default false): told to contact its exit_station (which must be a station the sim plays), it climbs on above the level it was cleared to (to FL350), and is removed at the end of its route (the SID, then its outbound fix) or once `remove_above_ceiling_ft` (default 5000, 0 to 30000) above the highest ceiling of any station's area, not 45 s later. LIRN and LIRI: FL190, the top of US1 (a guess), so US0's departures show US1 next. A departure nobody takes on is removed at the end of its route (the SID and its outbound fix); one told to contact a station the sim plays, 45 s after (with then_climb, as above).",
+  "_departures": "Departures, by airport (one that has arrivals above too: its traffic file flies them). The sim plays the tower: a departure appears on the runway rolling and takes off, and at 400 ft the tower transfers its tag to `contacts` (the station the pilot then calls: a short name or a name only one station has; the primary if not given; the old name `station` is an error). `tower`: the short name of the airport's tower in other_stations (default: its tower). `release`: a rule per runway used, checked once, when a departure is about to appear: it waits (retrying every 15 s) while an arrival on a `blocked_by` runway (\"24\", or \"LIRF/16R\" at another airport) is nearer its threshold than `min_nm`, an arrival on a `crossing` runway nearer than `crossing_nm` (default min_nm), or the last departure from it lifted off less than `min_interval_s` ago (default 90). `streams`: `per_hour` (0 to 60, scaled by .rate), `initial_altitude_ft` (the level it climbs to, unless the SID's file gives one), `sids` (picked at random; SIDs it names must exist for the runway; each is a name, or `{ \"name\": \"AGNIS8J\", \"contacts\": \"US0\", \"initial_altitude_ft\": 5000 }` for its own station to call and its own level, over `contacts` and the stream's level, and `\"next\": \"NE1\"`, `\"final_xfl\": 150` for its own next station and final level, over the stream's; the pilot's first call never names the SID) or, without SIDs, an `exit` fix (runway heading, then direct to it), and `next`: the station a departure goes to once its path enters no other controller's area (its automatic nxs then; a short name or a name only one station has, not a tower; default: the first station of other_stations that is not a tower), and `final_xfl`: the flight level (190: FL190) it is handed to that station at, optional: its nxs is worked out as if it climbs to it (or to its cleared level, if higher), so it shows the split above it climbs into, not only the area of the level it is cleared to; at least that level. LIRN and LIRI: FL190, the top of US1 (a guess), so US0's departures show US1 next. A departure nobody takes on is removed at the end of its SID; one told to contact a station the sim plays, a little after.",
   "departures": {
     "LIRN": {
       "contacts": "US0",
@@ -304,25 +307,23 @@
         {
           "runway": "24",
           "per_hour": 25,
-          "then_climb": true,
           "remove_above_ceiling_ft": 3000,
           "initial_altitude_ft": 5000,
-          "final_xfl": 180,
+          "exit_station": "TS1",
           "sids": [
-            "VEXUV8G",
-            "TEA8J",
-            "SIPRO1N",
-            "POLIT7G",
-            "PEVIR7G",
-            "MOLUX8J",
-            "MALOG8J",
-            "ISKIA8J",
-            "GALTI7G",
-            "EDOPA7G",
-            "DELER7G",
-            "BEDPI7G",
-            "ALAXI1N",
-            "AGNIS7G"
+            { "name": "VEXUV8G", "final_xfl": 180, "then_climb":true, "outbound_to": ["RIFFI", "NEKPI"] },
+            { "name": "TEA8J", "final_xfl": 180, "then_climb":true, "outbound_to": ["EKMIL", "TIXIR"] },
+            { "name": "SIPRO1N", "final_xfl": 180, "then_climb":true, "outbound_to": ["RMC", "LUNAK"] },
+            { "name": "POLIT7G", "final_xfl": 170, "then_climb":true, "outbound_to": ["NILTO", "INGAB"] },
+            { "name": "PEVIR7G", "final_xfl": 170, "then_climb":true, "outbound_to": ["GIANO"] },
+            { "name": "MALOG8J", "final_xfl": 170, "then_climb":true, "outbound_to": ["BETOT"] },
+            { "name": "ISKIA8J", "final_xfl": 180, "then_climb":true, "outbound_to": ["LAT"] },
+            { "name": "GALTI7G", "final_xfl": 180, "then_climb":true, "outbound_to": ["DOGUS", "ARGIR"] },
+            { "name": "EDOPA7G", "final_xfl": 170, "then_climb":true, "outbound_to": ["BEROL"] },
+            { "name": "DELER7G", "final_xfl": 170, "then_climb":true, "outbound_to": ["AMANO", "NERAR"] },
+            { "name": "BEDPI7G", "final_xfl": 180, "then_climb":true, "outbound_to": ["VELOG", "XOLTA"] },
+            { "name": "ALAXI1N", "final_xfl": 180, "then_climb":true, "outbound_to": ["RAVUX", "KATAR"] },
+            { "name": "AGNIS7G", "final_xfl": 180, "then_climb":true, "outbound_to": ["SOBRI", "ARBUM"] }
           ]
         }
       ]
