@@ -12,11 +12,10 @@
   "maps": [
     { "name": "DIR",      "kind": "lines", "file": "../maps/EGLL_DIRECTOR.json",      "color": "#007a7a", "active": true, "key": "Alt+7" },
     { "name": "TC",       "kind": "lines", "file": "../maps/LTC_SECTORS.json",        "color": "#007a7a", "active": true, "key": "Alt+8" },
-    { "name": "TCLABELS", "kind": "text",  "file": "../maps/LTC_SECTORS_labels.json", "color": "#007a7a", "active": true, "key": "Alt+8" },
     { "name": "CTR",      "kind": "lines", "file": "../maps/EGLL_CTR.json",           "color": "#007a7a", "active": true, "key": "Alt+6" },
     { "name": "STARS",    "kind": "proc", "file": "../maps/EGLL_STARS.json",         "color": "#007a7a", "line_color": "#006f4e", "active": false, "key": "Alt+3" },
     { "name": "HOLDS",    "kind": "lines", "file": "../maps/EGLL_HOLDS.json",         "color": "#007a7a", "active": false, "key": "Alt+4" },
     { "name": "ILS27R",   "kind": "ils",   "airport": "EGLL", "runway": "27R", "length_nm": 18, "color": "#007a7a", "line_color": "#007a7a", "active": true, "key": "Alt+2" },
-    { "name": "ILS27L",   "kind": "ils",   "airport": "EGLL", "runway": "27L", "length_nm": 18, "color": "#007a7a", "line_color": "#007a7a", "active": false, "key": "Alt+5" }
+    { "name": "ILS27L",   "kind": "ils",   "airport": "EGLL", "runway": "27L", "length_nm": 18, "color": "#007a7a", "line_color": "#007a7a", "active": true, "key": "Alt+2" }
   ]
 }

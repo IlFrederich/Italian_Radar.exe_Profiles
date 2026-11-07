@@ -24,7 +24,10 @@
           "glide_slope_deg": 3.0,
           "intercept_altitude_ft": 2500,
           "approaches": [
-            { "type": "ILS", "go_around": { "altitude_ft": 6000 } }
+            {
+              "type": "ILS",
+              "transitions": []
+            }
           ]
         }
       ]
@@ -46,7 +49,12 @@
           "lon": -0.4341,
           "glide_slope_deg": 3.0,
           "intercept_altitude_ft": 2500,
-          "approaches": []
+          "approaches": [
+            {
+              "type": "ILS",
+              "transitions": []
+            }
+          ]
         }
       ]
     }
