@@ -1,0 +1,12 @@
+{
+ "_comment": "Milano APP split MAR1-17: outline of EuroScope sector LIMM-MAR1-17 (LIXX-Italy 2610 .ese, BORDER 357:364:365:369:367). Floor 0 ft, ceiling 6500 ft. Active with runways LIMC 17L, LIMC 17R (.ese ACTIVE). Owner order (who covers it when it is offline): MAR > ASW > ANE > WS2.",
+ "segments": [
+  [45.819167, 8.6525, 45.736667, 8.507778],
+  [45.736667, 8.507778, 45.593333, 8.535],
+  [45.646389, 8.798889, 45.593333, 8.535],
+  [45.646389, 8.798889, 45.670278, 8.913611],
+  [45.670278, 8.913611, 45.709167, 8.900278],
+  [45.709167, 8.900278, 45.796389, 8.864167],
+  [45.819167, 8.6525, 45.796389, 8.864167]
+ ]
+}
