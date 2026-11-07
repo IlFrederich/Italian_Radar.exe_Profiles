@@ -1,0 +1,136 @@
+{
+  "_comment": "DRAFT. Milano Malpensa. Runway ends from the LIXX-Italy 2610 .sct [RUNWAY] (thresholds as drawn there); magnetic variation 3.1 from its true bearings against its magnetic QFUs (169.1 true, 166 magnetic). Elevation 768 ft from the LIXX vSID airport config (limc.json). Not in the EuroScope files, to check in AIP AD 2 LIMC: glide slopes (3.0 stands in), intercept altitudes (null: 3000 ft stands in), the transitions' level and speed restrictions (the .ese STARs have none) and the go-around routes (none yet: an aircraft goes around without a call). Transitions from the .ese ILS/RNP transitions and the tails of its STARs: INLER (end of the RNAV trombone, ...3E/3G/3P and 3H/3V STARs) and NOBKE (conventional ...4X/3X STARs) for 35L/35R; VAFRA (RNAV 3H/3V) and MMP (conventional 4U/3U) for 17L; the 17R has only RNP approaches in the .ese. The FAFs are the .ese's last fix before the MM point (FI3LZ, FI3LY, FF35R, FI3RY, FI17L, FI1LY); the RNP finals end at the .ese's last RNP fix (MC701, MC802, MC721, MC744). All these fixes must be in cops.json (positions in the .sct).",
+  "_go_around": "Each approach may have a go_around: { \"station\": the players' station the aircraft goes to once the tower sends it back (a short name of simulation.json's stations, or a name only one station has; left out: the station it came from), \"altitude_ft\": what it climbs to (1000 to 20000; never descends to it; left out: 5000), \"route\": the missed approach route written as a STAR's ([\"BENTO/A5000\", \"PALCU\"], fixes of cops.json; flown from 400 ft above the runway, runway heading until then, its level restrictions holding the climb; left out: runway heading), then after its last fix \"heading\": a heading to fly (degrees magnetic), or \"hold\": true, the published hold there (cops.json holds); neither: on along the last leg. The route shown on the radar does not change }. Every key is optional. An aircraft goes around with the approach it was cleared for, else the runway's first. An approach with no go_around: the aircraft goes around without a call (why, its speed and height still in the log) and is removed once past the threshold.",
+  "icao": "LIMC",
+  "name": "Milano Malpensa",
+  "elevation_ft": 768,
+  "magnetic_variation": 3.1,
+  "runways": [
+    {
+      "ends": [
+        {
+          "name": "17L",
+          "lat": 45.642036,
+          "lon": 8.730236,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": null,
+          "approaches": [
+            {
+              "type": "ILS",
+              "letter": "Z",
+              "transitions": [
+                ["VAFRA", "MC905", "FI17L"]
+              ]
+            },
+            {
+              "type": "ILS",
+              "letter": "Y",
+              "transitions": [
+                ["MMP", "CI1LY", "FI1LY"]
+              ]
+            },
+            {
+              "type": "RNP",
+              "letter": "Z",
+              "transitions": [
+                ["VAFRA", "MC905", "MC722", "MC721"]
+              ]
+            },
+            {
+              "type": "RNP",
+              "letter": "Y",
+              "transitions": [
+                ["MMP", "MC724", "MC723", "MC722", "MC721"]
+              ]
+            }
+          ]
+        },
+        {
+          "name": "35R",
+          "lat": 45.61575,
+          "lon": 8.737497,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": null,
+          "approaches": [
+            {
+              "type": "ILS",
+              "letter": "Z",
+              "transitions": [
+                ["INLER", "TODKU", "FF35R"]
+              ]
+            },
+            {
+              "type": "ILS",
+              "letter": "Y",
+              "transitions": [
+                ["NOBKE", "CI3RY", "FI3RY"]
+              ]
+            },
+            {
+              "type": "RNP",
+              "transitions": [
+                ["INLER", "TODKU", "MC802"]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ends": [
+        {
+          "name": "17R",
+          "lat": 45.645453,
+          "lon": 8.718725,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": null,
+          "approaches": [
+            {
+              "type": "RNP",
+              "letter": "Z",
+              "transitions": [
+                ["VAFRA", "MC904", "MC748", "MC744"]
+              ]
+            },
+            {
+              "type": "RNP",
+              "letter": "Y",
+              "transitions": [
+                ["MMP", "MC734", "MC743", "MC742", "MC744"]
+              ]
+            }
+          ]
+        },
+        {
+          "name": "35L",
+          "lat": 45.614406,
+          "lon": 8.727306,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": null,
+          "approaches": [
+            {
+              "type": "ILS",
+              "letter": "Z",
+              "transitions": [
+                ["INLER", "EKPOP", "FI3LZ"]
+              ]
+            },
+            {
+              "type": "ILS",
+              "letter": "Y",
+              "transitions": [
+                ["NOBKE", "CI35L", "FI3LY"]
+              ]
+            },
+            {
+              "type": "RNP",
+              "transitions": [
+                ["INLER", "EKPOP", "MC701"]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

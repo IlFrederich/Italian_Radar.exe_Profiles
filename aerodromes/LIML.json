@@ -1,0 +1,60 @@
+{
+  "_comment": "DRAFT. Milano Linate. Runway end from the LIXX-Italy 2610 .sct [RUNWAY] (thresholds as drawn there); magnetic variation 2.7 from its true bearing against its magnetic QFU (175.7 true, 173 magnetic). Elevation 353 ft from the LIXX vSID airport config (liml.json). Not in the EuroScope files, to check in AIP AD 2 LIML: glide slope (3.0 stands in), intercept altitudes (null: 3000 ft stands in), the transitions' level and speed restrictions (the .ese STARs have none), the go-around routes (none yet: an aircraft goes around without a call) and which ILS letter the RNAV ...1Y/1Z STARs end with (here ILS Z, through DIXER). Transitions from the .ese ILS/RNP transitions and the tails of its STARs to 35: ILS Z from VOG (conventional ...1S/1G/1U/1T STARs, via ML707) and DIXER (RNAV 1Y/1Z STARs), ILS Y from VOG (via D040I) and LIMBA (KALIK1S, KALMO2S); RNP from DIXER. Runway 17 has only the RNP (and VOR/DME, not simulated) in the .ese: from SOROP, the 1Y STARs' tail to 17. The FAF is FI35; the RNP finals end at ML702 (35) and ML709 (17). All these fixes must be in cops.json (positions in the .sct).",
+  "_go_around": "Each approach may have a go_around: { \"station\": the players' station the aircraft goes to once the tower sends it back (a short name of simulation.json's stations, or a name only one station has; left out: the station it came from), \"altitude_ft\": what it climbs to (1000 to 20000; never descends to it; left out: 5000), \"route\": the missed approach route written as a STAR's ([\"BENTO/A5000\", \"PALCU\"], fixes of cops.json; flown from 400 ft above the runway, runway heading until then, its level restrictions holding the climb; left out: runway heading), then after its last fix \"heading\": a heading to fly (degrees magnetic), or \"hold\": true, the published hold there (cops.json holds); neither: on along the last leg. The route shown on the radar does not change }. Every key is optional. An aircraft goes around with the approach it was cleared for, else the runway's first. An approach with no go_around: the aircraft goes around without a call (why, its speed and height still in the log) and is removed once past the threshold.",
+  "icao": "LIML",
+  "name": "Milano Linate",
+  "elevation_ft": 353,
+  "magnetic_variation": 2.7,
+  "runways": [
+    {
+      "ends": [
+        {
+          "name": "17",
+          "lat": 45.456214,
+          "lon": 9.275867,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": null,
+          "approaches": [
+            {
+              "type": "RNP",
+              "transitions": [
+                ["SOROP", "ML791", "ML794", "ML792", "ML793", "ML708", "ML709"]
+              ]
+            }
+          ]
+        },
+        {
+          "name": "35",
+          "lat": 45.434306,
+          "lon": 9.278228,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": null,
+          "approaches": [
+            {
+              "type": "ILS",
+              "letter": "Z",
+              "transitions": [
+                ["VOG", "ML707", "SOROP", "FI35"],
+                ["DIXER", "ML617", "SOROP", "FI35"]
+              ]
+            },
+            {
+              "type": "ILS",
+              "letter": "Y",
+              "transitions": [
+                ["VOG", "D040I", "SOROP", "FI35"],
+                ["LIMBA", "DIXER", "SOROP", "FI35"]
+              ]
+            },
+            {
+              "type": "RNP",
+              "transitions": [
+                ["DIXER", "ML617", "SOROP", "ML702"]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
