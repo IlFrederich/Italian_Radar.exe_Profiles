@@ -1,0 +1,22 @@
+{
+  "_comment": "Radar screen for LIRN. Maps can be switched on and off by typing maps.<name> and Enter, or with their key (F1-F12, NUM0-NUM9 or Alt+ a letter or digit); several maps may share a name or a key and then switch together. Paths are relative to this file. Every map file (lines, text or proc) may give a min_zoom in NM: the map is shown only while the view's range (centre to the nearest edge, .z shows it) is at most this. Kind proc draws procedures (STARs, SIDs): lines of fixes and the fixes, whose names are placed clear of the lines; its files may give one min_zoom for the lines and one for the fixes. Kind ils (airport, runway, length_nm) draws a runway and its extended centreline; kind runway (airport, runway) the runway alone.",
+  "name": "LIRN_US",
+  "center": { "lat": 40.886, "lon": 14.2908 },
+  "range_nm": 68,
+  "radar": { "name": "Central Italy", "lat": 42.45, "lon": 12.85, "rotation_s": 4.0 },
+  "_aerodromes": "Aerodrome files (runways and approaches), relative to this file.",
+  "aerodromes": ["../aerodromes/LIRN.json", "../aerodromes/LIRI.json"],
+  "tags": "../tags/LIRN_US_tags.json",
+  "maps": [
+    { "name": "COAST",   "kind": "lines", "file": "../maps/coastline.json",     "color": "#3e3a34", "active": true, "key": "Alt+1" },
+    { "name": "MVAN", "kind": "lines", "file": "../maps/LIRN_MVA.json", "color": "#4b4b4b", "active": true, "key": "Alt+4" },
+    { "name": "MVAR", "kind": "lines", "file": "../maps/LIRR_MVA.json", "color": "#4b4b4b", "active": true, "key": "Alt+4" },
+    { "name": "MVANLABELS", "kind": "text", "file": "../maps/LIRN_MVA_labels.json", "color": "#7D7D7D", "active": true, "key": "Alt+4" },
+    { "name": "MVARLABELS", "kind": "text", "file": "../maps/LIRR_MVA_labels.json", "color": "#7D7D7D", "active": true, "key": "Alt+4" },
+    { "name": "STARS24", "kind": "proc", "file": "../maps/LIRN_STARS_24.json", "color": "#868686", "line_color": "#868686", "active": true, "key": "Alt+3" },
+    { "name": "STARS05", "kind": "proc", "file": "../maps/LIRI_STARS_05.json", "color": "#868686", "line_color": "#868686", "active": false, "key": "Alt+6" },
+    { "name": "ILS24",   "kind": "ils",   "airport": "LIRN", "runway": "24", "length_nm": 19.4, "color": "#868686", "line_color": "#868686", "active": true, "key": "Alt+2" },
+    { "name": "ILS05",   "kind": "ils",   "airport": "LIRI", "runway": "05", "length_nm": 11.9, "color": "#868686", "line_color": "#868686", "active": true, "key": "Alt+2" },
+    { "name": "USX",     "kind": "lines", "file": "../maps/usx.json", "color": "#E6E689", "active": false, "key": "Alt+5" }
+  ]
+}

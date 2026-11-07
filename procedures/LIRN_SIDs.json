@@ -1,0 +1,167 @@
+{
+  "_note": "SIDs imported from a EuroScope sector file by tools/import_ese_sids.py (the import has fixes only; a fix can carry restrictions written as a STAR's, \"SOSAK/B3000\" (at or below) or \"SOSAK/B3000/220-\" (and 220 kt or less): an at or at-or-below level holds the climb until the fix is passed; the departure stream or its `sids` entry gives the level). Community data of unknown licence: replace from the AIP before a sale (docs/before-a-sale.md). Each SID names its runway(s); simulation.json's `sids` lists the files and a `departures` stream lists the SIDs it flies.",
+  "airport": "LIRN",
+  "sids": [
+    {
+      "name": "AGNIS7G",
+      "runway": "24",
+      "fixes": [
+        "DER24",
+        "D220B",
+        "GEMMA",
+        "SOR",
+        "AGNIS"
+      ]
+    },
+    {
+      "name": "ALAXI1N",
+      "runway": "24",
+      "fixes": [
+        "DER24",
+        "RN612",
+        "RN615",
+        "VOLTU",
+        "TEA",
+        "ALAXI"
+      ]
+    },
+    {
+      "name": "BEDPI7G",
+      "runway": "24",
+      "fixes": [
+        "DER24",
+        "D220B",
+        "GEMMA",
+        "RN605",
+        "BENTO",
+        "BEDPI"
+      ]
+    },
+    {
+      "name": "DELER7G",
+      "runway": "24",
+      "fixes": [
+        "DER24",
+        "D220B",
+        "GEMMA",
+        "SOR",
+        "DELER"
+      ]
+    },
+    {
+      "name": "EDOPA7G",
+      "runway": "24",
+      "fixes": [
+        "DER24",
+        "D220B",
+        "GEMMA",
+        "RN617",
+        "EDOPA"
+      ]
+    },
+    {
+      "name": "GALTI7G",
+      "runway": "24",
+      "fixes": [
+        "DER24",
+        "D220B",
+        "GEMMA",
+        "SOR",
+        "GALTI"
+      ]
+    },
+    {
+      "name": "ISKIA8J",
+      "runway": "24",
+      "fixes": [
+        "DER24",
+        "D220B",
+        "GEMMA",
+        "SOR",
+        "ISKIA"
+      ]
+    },
+    {
+      "name": "MALOG8J",
+      "runway": "24",
+      "fixes": [
+        "DER24",
+        "D220B",
+        "GEMMA",
+        "SOR",
+        "MALOG"
+      ]
+    },
+    {
+      "name": "MOLUX8J",
+      "runway": "24",
+      "fixes": [
+        "DER24",
+        "D220B",
+        "GEMMA",
+        "SOR",
+        "D023J",
+        "MOLUX"
+      ]
+    },
+    {
+      "name": "PEVIR7G",
+      "runway": "24",
+      "fixes": [
+        "DER24",
+        "D220B",
+        "GEMMA",
+        "RN617",
+        "PEVIR"
+      ]
+    },
+    {
+      "name": "POLIT7G",
+      "runway": "24",
+      "fixes": [
+        "DER24",
+        "D220B",
+        "GEMMA",
+        "SOR",
+        "POLIT"
+      ]
+    },
+    {
+      "name": "SIPRO1N",
+      "runway": "24",
+      "fixes": [
+        "DER24",
+        "RN612",
+        "RN615",
+        "VOLTU",
+        "TEA",
+        "SIPRO"
+      ]
+    },
+    {
+      "name": "TEA8J",
+      "runway": "24",
+      "fixes": [
+        "DER24",
+        "D220B",
+        "GEMMA",
+        "SOR",
+        "MALFI",
+        "VUNHO",
+        "TEA"
+      ]
+    },
+    {
+      "name": "VEXUV8G",
+      "runway": "24",
+      "fixes": [
+        "DER24",
+        "D220B",
+        "GEMMA",
+        "RN617",
+        "EDOPA",
+        "VEXUV"
+      ]
+    }
+  ]
+}

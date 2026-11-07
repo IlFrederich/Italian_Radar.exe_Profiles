@@ -1,0 +1,22 @@
+{
+  "_comment": "LIRN MVA altitude labels from TopSkyMaps.txt (units as written there). Drawn by the MVALABELS map (kind text) of LIRN_US.",
+  "labels": [
+    {"text": "6", "lat": 40.28248, "lon": 14.06731},
+    {"text": "TL", "lat": 40.33972, "lon": 14.83045},
+    {"text": "8", "lat": 40.8445, "lon": 14.892},
+    {"text": "4", "lat": 40.93123, "lon": 13.84329},
+    {"text": "4", "lat": 40.51145, "lon": 14.14116},
+    {"text": "3", "lat": 40.77164, "lon": 14.17809},
+    {"text": "2", "lat": 40.9746, "lon": 14.26425},
+    {"text": "37", "lat": 41.06827, "lon": 14.36026},
+    {"text": "7", "lat": 41.15153, "lon": 14.69752},
+    {"text": "75", "lat": 40.96419, "lon": 14.70244},
+    {"text": "6", "lat": 40.82889, "lon": 14.48827},
+    {"text": "75", "lat": 40.62594, "lon": 14.58428},
+    {"text": "5", "lat": 41.20944, "lon": 14.06778},
+    {"text": "TL", "lat": 40.73939, "lon": 13.37694},
+    {"text": "110", "lat": 41.34752, "lon": 14.39773},
+    {"text": "6", "lat": 41.34471, "lon": 14.08583},
+    {"text": "110", "lat": 41.14072, "lon": 15.06005}
+  ]
+}

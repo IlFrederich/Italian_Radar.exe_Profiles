@@ -1,0 +1,123 @@
+{
+  "_note": "SIDs imported from a EuroScope sector file by tools/import_ese_sids.py (the import has fixes only; a fix can carry restrictions written as a STAR's, \"SOSAK/B3000\" (at or below) or \"SOSAK/B3000/220-\" (and 220 kt or less): an at or at-or-below level holds the climb until the fix is passed; the departure stream or its `sids` entry gives the level). Community data of unknown licence: replace from the AIP before a sale (docs/before-a-sale.md). Each SID names its runway(s); simulation.json's `sids` lists the files and a `departures` stream lists the SIDs it flies.",
+  "airport": "LIRA",
+  "sids": [
+      {
+      "name": "OST7ZxTIBER6S",
+      "runway": "15",
+      "fixes": [
+        "RA604/A2500",
+        "RA507/A3500",
+        "OST/A5000",
+        "XIBRI",
+        "DIBVI/A6000",
+        "RMC",
+        "GEGDU/A11000",
+        "TIBER"
+      ]
+    },
+    {
+      "name": "OST7ZxPEMAR6S",
+      "runway": "15",
+      "fixes": [
+        "RA604/A2500",
+        "RA507/A3500",
+        "OST/A5000",
+        "XIBRI",
+        "DIBVI/A6000",
+        "RMC",
+        "RA536",
+        "PEMAR/A11000"
+      ]
+    },
+    {
+      "name": "OST7ZxESINO6V",
+      "runway": "15",
+      "fixes": [
+        "RA604/A2500",
+        "RA507/A3500",
+        "OST/A5000",
+        "TORLI",
+        "ESINO/A10000"
+      ]
+    },
+    {
+      "name": "OST7ZxKONUT6V",
+      "runway": "15",
+      "fixes": [
+        "RA604/A2500",
+        "RA507/A3500",
+        "OST/A5000",
+        "TORLI",
+        "KONUT/A10000"
+      ]
+    },
+    {
+      "name": "OST7ZxPEPIX6V",
+      "runway": "15",
+      "fixes": [
+        "RA604/A2500",
+        "RA507/A3500",
+        "OST/A5000",
+        "XIBRI",
+        "ADMOP",
+        "PEPIX/A10000"
+      ]
+    },
+    {
+      "name": "OST7ZxRIFFI6V",
+      "runway": "15",
+      "fixes": [
+        "RA604/A2500",
+        "RA507/A3500",
+        "OST/A5000",
+        "XIBRI",
+        "ELVIN",
+        "RIFFI/A9000"
+      ]
+    },
+        {
+      "name": "OST7ZxSOVAN6V",
+      "runway": "15",
+      "fixes": [
+        "RA604/A2500",
+        "RA507/A3500",
+        "OST/A5000",
+        "RA531/A11000",
+        "SOVAN"
+      ]
+    },
+    {
+      "name": "OST7ZxGILIO6V",
+      "runway": "15",
+      "fixes": [
+        "RA604/A2500",
+        "RA507/A3500",
+        "OST/A5000",
+        "NENIG",
+        "GILIO/A10000"
+      ]
+    },
+    {
+      "name": "OST7ZxPODOX6V",
+      "runway": "15",
+      "fixes": [
+        "RA604/A2500",
+        "RA507/A3500",
+        "OST/A5000",
+        "XENOL/A4000",
+        "GISPA/A5500",
+        "PODOX/A10000"
+      ]
+    },
+    {
+      "name": "RATIR7ZxRIFFI6U",
+      "runway": "15",
+      "fixes": [
+        "RA603/A2500",
+        "RATIR/A3000/210-",
+        "RIFFI/A9000"
+      ]
+    }
+  ]
+}

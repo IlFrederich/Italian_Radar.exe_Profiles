@@ -1,0 +1,30 @@
+{
+  "_comment": "Procedure map (display only: STARs, SIDs). lines: each a list of fixes joined in order. fixes: every fix is drawn with its symbol (triangle, square or diamond), whether or not a line uses it; text: true shows its name (placed on the side of the fix where it crosses the fewest lines), false only the symbol. A fix is drawn where cops.json places it: each must be in it.",
+  "_min_zoom": "Optional min_zoom: a number hides the whole map while zoomed out further than it, or { \"lines\": 1.5, \"fixes\": 2 } gives the lines and the fixes one each (either may be left out: always shown). Zoom 1 is the sector's range_nm from the centre to the nearest edge (the start-up view), 2 half that; type .z to see it.",
+  "min_zoom": { "fixes": 68 },
+  "lines": [
+    ["AMANO", "RI404", "RI403", "RI402", "RI401", "GIPOR"],
+    ["DIRED", "RI404", "RI403", "RI402", "RI401", "GIPOR"],
+    ["PEVIR", "RI403", "RI402", "RI401", "GIPOR"],
+    ["POLIT", "RI406", "RI402", "RI401", "GIPOR"],
+    ["SOR", "RI407", "RI402", "RI401", "GIPOR"],
+    ["VARAL", "RI405", "RI403", "RI402", "RI401", "GIPOR"]
+  ],
+  "fixes": {
+    "AMANO": {"symbol": "triangle", "text": true},
+    "DIRED": {"symbol": "triangle", "text": true},
+    "PEVIR": {"symbol": "triangle", "text": true},
+    "POLIT": {"symbol": "triangle", "text": true},
+    "SOR": {"symbol": "triangle", "text": true},
+    "VARAL": {"symbol": "triangle", "text": true},
+    "RI401": {"symbol": "diamond", "text": true},
+    "RI402": {"symbol": "diamond", "text": true},
+    "RI403": {"symbol": "diamond", "text": true},
+    "RI404": {"symbol": "diamond", "text": true},
+    "RI405": {"symbol": "diamond", "text": true},
+    "RI406": {"symbol": "diamond", "text": true},
+    "RI407": {"symbol": "diamond", "text": true},
+    "GIPOR": {"symbol": "square", "text": true},
+    "RI501": {"symbol": "diamond", "text": false}
+  }
+}

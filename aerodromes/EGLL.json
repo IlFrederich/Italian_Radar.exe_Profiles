@@ -1,0 +1,54 @@
+{
+  "_comment": "One aerodrome: its runways (each physical runway has two ends, one per landing direction) and, for each end, its approaches. An approach is a type (ILS or RNP: an RNP approach is flown as the ILS, only said differently) and an optional letter (ILS Z, RNP Y); glide_slope_deg and intercept_altitude_ft may be null (or left out) for an end not used for landing: 3 degrees and 3000 ft stand in; its transitions are the fixes it can be joined from: \"via BENTO, cleared ILS Z approach\" is only accepted for a transition of that approach, and the transitions must be fixes of a STAR (none: joined from vectors only). Heathrow arrivals are vectored from the stacks: 27R lists its ILS with no transitions and no letter (joined from vectors) for its go-around, climbing straight ahead to 6000 ft; the other ends list none: without any, \"cleared ILS approach\" is accepted for that end, joined from vectors. From the UK AIP: AD 2.12 (thresholds), AD 2.19 and AD 2.EGLL-8 (ILS, 3 degrees, FAP 2500 ft at D7.5).",
+  "_go_around": "Each approach may have a go_around: { \"station\": the players' station the aircraft goes to once the tower sends it back (a short name of simulation.json's stations, or a name only one station has; left out: the station it came from), \"altitude_ft\": what it climbs to (1000 to 20000; never descends to it; left out: 5000), \"route\": the missed approach route written as a STAR's ([\"BENTO/A5000\", \"PALCU\"], fixes of cops.json; flown from 400 ft above the runway, runway heading until then, its level restrictions holding the climb; left out: runway heading), then after its last fix \"heading\": a heading to fly (degrees magnetic), or \"hold\": true, the published hold there (cops.json holds); neither: on along the last leg. The route shown on the radar does not change }. Every key is optional. An aircraft goes around with the approach it was cleared for, else the runway's first. An approach with no go_around: the aircraft goes around without a call (why, its speed and height still in the log) and is removed once past the threshold.",
+  "icao": "EGLL",
+  "name": "London Heathrow",
+  "elevation_ft": 83,
+  "magnetic_variation": 1.2,
+  "runways": [
+    {
+      "_comment": "Northern runway.",
+      "ends": [
+        {
+          "name": "09L",
+          "lat": 51.4775,
+          "lon": -0.484992,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": 2500,
+          "approaches": []
+        },
+        {
+          "name": "27R",
+          "lat": 51.477675,
+          "lon": -0.433283,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": 2500,
+          "approaches": [
+            { "type": "ILS", "go_around": { "altitude_ft": 6000 } }
+          ]
+        }
+      ]
+    },
+    {
+      "_comment": "Southern runway.",
+      "ends": [
+        {
+          "name": "09R",
+          "lat": 51.464792,
+          "lon": -0.482314,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": 2500,
+          "approaches": []
+        },
+        {
+          "name": "27L",
+          "lat": 51.46495,
+          "lon": -0.4341,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": 2500,
+          "approaches": []
+        }
+      ]
+    }
+  ]
+}

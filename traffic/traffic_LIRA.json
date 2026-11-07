@@ -1,0 +1,24 @@
+{
+  "_comment": "Callsigns and aircraft types the simulation draws Roma Ciampino (LIRA) arrivals from. Each type must be in aircraft.json, which sets how it flies. _from is only a note: where the flight comes from. Ciampino is a Ryanair base (Ryanair, Malta Air and Ryanair UK aircraft; 21 Ciampino routes in Ryanair's winter 2026 Rome plan), with Wizz Air Malta second; Ciampino's flight cap leaves little else. Flight numbers are examples in each airline's style, not a timetable.",
+  "aircraft": [
+    { "callsign": "RYR3412", "type": "B738", "_from": "Brussels Charleroi" },
+    { "callsign": "RYR9CA",  "type": "B38M", "_from": "Barcelona" },
+    { "callsign": "RYR47TW", "type": "B738", "_from": "Seville" },
+    { "callsign": "RYR2BN",  "type": "B38M", "_from": "Valencia" },
+    { "callsign": "RYR5UP",  "type": "B738", "_from": "Porto" },
+    { "callsign": "RYR81KX", "type": "B738", "_from": "Paris Beauvais" },
+    { "callsign": "RYR6HN",  "type": "B38M", "_from": "Eindhoven" },
+    { "callsign": "RYR1JD",  "type": "B738", "_from": "Kraków" },
+    { "callsign": "RYR73LM", "type": "B738", "_from": "Comiso" },
+    { "callsign": "RYR4ZA",  "type": "B38M", "_from": "Málaga" },
+    { "callsign": "MAY8452", "type": "B738", "_from": "Malta" },
+    { "callsign": "MAY63RF", "type": "B738", "_from": "Bratislava" },
+    { "callsign": "MAY2QA",  "type": "B738", "_from": "Athens" },
+    { "callsign": "RUK74PT", "type": "B738", "_from": "London Stansted" },
+    { "callsign": "RUK2NE",  "type": "B738", "_from": "Manchester" },
+    { "callsign": "WMT6481", "type": "A21N", "_from": "Bucharest" },
+    { "callsign": "WMT6219", "type": "A21N", "_from": "Sofia" },
+    { "callsign": "WMT6735", "type": "A321", "_from": "Katowice" },
+    { "callsign": "WMT6067", "type": "A21N", "_from": "Tirana" }
+  ]
+}

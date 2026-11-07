@@ -1,0 +1,88 @@
+{
+  "_comment": "DRAFT. Roma Fiumicino. Runway ends from the LIXX-Italy 2610 .sct [RUNWAY] (thresholds as drawn there); magnetic variation 3.3 from its true bearings against its magnetic QFUs. Elevation 14 ft from the VATITA LIRF pilot briefing v1.8 (July 2025). Not in the EuroScope files, to check in AIP AD 2 LIRF: glide slopes (3.0 stands in) and intercept altitudes (null: 3000 ft stands in). Approaches only for the 16L/16R arrival configuration; transitions (the ways a STAR joins an approach: each a route written as a STAR's, from the fix where it is joined, its name, to the final approach; a STAR flown to the runway is cut at that fix and goes on with the transition): SUVOK (west trombone, A STARs) and EXAMA (east trombone, B/E STARs), from the EuroScope SUVOKxILS / EXAMAxILS transitions and the tails of its STARs to 16L and 16R.",
+  "_go_around": "Each approach may have a go_around: { \"station\": the players' station the aircraft goes to once the tower sends it back (a short name of simulation.json's stations, or a name only one station has; left out: the station it came from), \"altitude_ft\": what it climbs to (1000 to 20000; never descends to it; left out: 5000), \"route\": the missed approach route written as a STAR's ([\"BENTO/A5000\", \"PALCU\"], fixes of cops.json; flown from 400 ft above the runway, runway heading until then, its level restrictions holding the climb; left out: runway heading), then after its last fix \"heading\": a heading to fly (degrees magnetic), or \"hold\": true, the published hold there (cops.json holds); neither: on along the last leg. The route shown on the radar does not change }. Every key is optional. An aircraft goes around with the approach it was cleared for, else the runway's first. None here: the player is the Director, so an aircraft going around makes no call (why, its speed and height still in the log) and is removed once past the threshold.",
+  "icao": "LIRF",
+  "name": "Roma Fiumicino",
+  "elevation_ft": 14,
+  "magnetic_variation": 3.3,
+  "runways": [
+    {
+      "ends": [
+        {
+          "name": "07",
+          "lat": 41.800617,
+          "lon": 12.236819,
+          "glide_slope_deg": null,
+          "intercept_altitude_ft": null,
+          "approaches": []
+        },
+        {
+          "name": "25",
+          "lat": 41.809628,
+          "lon": 12.269475,
+          "glide_slope_deg": null,
+          "intercept_altitude_ft": null,
+          "approaches": []
+        }
+      ]
+    },
+    {
+      "ends": [
+        {
+          "name": "16L",
+          "lat": 41.845969,
+          "lon": 12.261494,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": 2500,
+          "approaches": [
+            {
+              "type": "ILS",
+              "letter": "W",
+              "transitions": [
+                ["SUVOK/A4000/200", "MAVEN", "OXERU/A2500", "FL16L"],
+                ["EXAMA/A4000/200", "IRBES/3000", "OXERU/A2500", "FL16L"]
+              ]
+            }
+          ]
+        },
+        {
+          "name": "34R",
+          "lat": 41.812444,
+          "lon": 12.275525,
+          "glide_slope_deg": null,
+          "intercept_altitude_ft": null,
+          "approaches": []
+        }
+      ]
+    },
+    {
+      "ends": [
+        {
+          "name": "16R",
+          "lat": 41.815517,
+          "lon": 12.226364,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": 2500,
+          "approaches": [
+            {
+              "type": "ILS",
+              "letter": "Z",
+              "transitions": [
+                ["SUVOK/A4000/200", "MAVEN", "CI16R", "FI16R"],
+                ["EXAMA/A4000/200", "MAVEN", "CI16R", "FI16R"]
+              ]
+            }
+          ]
+        },
+        {
+          "name": "34L",
+          "lat": 41.781994,
+          "lon": 12.240403,
+          "glide_slope_deg": null,
+          "intercept_altitude_ft": null,
+          "approaches": []
+        }
+      ]
+    }
+  ]
+}
