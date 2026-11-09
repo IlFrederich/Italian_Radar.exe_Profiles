@@ -52,6 +52,13 @@
     }
   },
   "said": {
-    "_note": "How pilots say a word of a readback (a fix, a STAR, a station or an airline's telephony word), in plain lower-case words their voices know: \"MOPUV\": \"mo poov\", \"BNN\": \"bovingdon\". Put in its place before it is said. Only for a word that sounds wrong: one in no list is guessed (g2p_en) and listed as a warning at start. The default scenarios need none: their words are in voices/kokoro_words.json."
+        "MMP": "malpensa",
+        "SRN": "saronno",
+        "LIN": "linate",
+        "BRL": "bergamo",
+        "TOP": "torino",
+        "VOG": "voghera",
+        "SES": "sestri",
+        "TZO": "trezzo"
   }
 }
