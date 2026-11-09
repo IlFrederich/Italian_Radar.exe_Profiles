@@ -27,7 +27,15 @@
       "HON": ["honiley"],
       "LAM": ["lambourne"],
       "OCK": ["ockham"],
-      "WOD": ["woodley"]
+      "WOD": ["woodley"],
+      "TZO": ["trezzo", "trezo"],
+      "MMP": ["maplensa", "malpenza"],
+      "SRN": ["saronno"],
+      "LIN": ["linate"],
+      "BRL": ["bergamo", "bergamow"],
+      "TOP": ["torino"],
+      "VOG": ["voghera"],
+      "SES": ["sestri", "sestree"]
     },
     "airlines": {
       "RYR": ["ryanair", "rein air", "rhein air", "rainier"],

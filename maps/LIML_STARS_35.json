@@ -1,0 +1,341 @@
+{
+    "_comment": "LIML STARs (display only): entry fixes as triangles, coded MLxxx points as diamonds, other fixes as squares. A fix is drawn where cops.json places it: each must be in it.",
+    "min_zoom": {
+        "fixes": 40,
+        "lines": 96
+    },
+    "lines": [
+        [
+            "ODINA",
+            "ML992",
+            "ML786",
+            "ML771",
+            "ML766",
+            "ML753",
+            "ML749",
+            "UXHAS",
+            "ML739",
+            "ML733",
+            "ML627",
+            "DIXER",
+            "ML617",
+            "SOROP"
+        ],
+        [
+            "ODINA",
+            "ML971",
+            "ML966",
+            "ML953",
+            "ML949",
+            "PUKCI",
+            "ML939",
+            "ML933",
+            "ML627",
+            "DIXER",
+            "ML617",
+            "SOROP"
+        ],
+        [
+            "LUSIL",
+            "ML387",
+            "LEGLO",
+            "ML371",
+            "TUCOZ",
+            "ML953",
+            "ML949",
+            "PUKCI",
+            "ML939",
+            "ML933",
+            "ML627",
+            "DIXER",
+            "ML617",
+            "SOROP"
+        ],
+        [
+            "OSKOR",
+            "LEGLO",
+            "ML371",
+            "TUCOZ",
+            "ML953",
+            "ML949",
+            "PUKCI",
+            "ML939",
+            "ML933",
+            "ML627",
+            "DIXER",
+            "ML617",
+            "SOROP"
+        ],
+        [
+            "TUCOZ",
+            "ML953",
+            "ML949",
+            "PUKCI",
+            "ML939",
+            "ML933",
+            "ML627",
+            "DIXER",
+            "ML617",
+            "SOROP"
+        ],
+        [
+            "TOP",
+            "MIRAX",
+            "ASTIG",
+            "UDFIP",
+            "ML871",
+            "ML864",
+            "OLHEC",
+            "ML852",
+            "ML845",
+            "ML839",
+            "ML627",
+            "DIXER",
+            "ML617",
+            "SOROP"
+        ],
+        [
+            "ITCAP",
+            "ML571",
+            "ML864",
+            "OLHEC",
+            "ML852",
+            "ML845",
+            "ML839",
+            "ML627",
+            "DIXER",
+            "ML617",
+            "SOROP"
+        ],
+        [
+            "IDONA",
+            "ML478",
+            "AMOXI",
+            "ML465",
+            "OLHEC",
+            "ML852",
+            "ML845",
+            "ML839",
+            "ML627",
+            "DIXER",
+            "ML617",
+            "SOROP"
+        ],
+        [
+            "KALMO",
+            "ML278",
+            "AMOXI",
+            "ML465",
+            "OLHEC",
+            "ML852",
+            "ML845",
+            "ML839",
+            "ML627",
+            "DIXER",
+            "ML617",
+            "SOROP"
+        ],
+        [
+            "KALIK",
+            "ML472",
+            "OLHEC",
+            "ML852",
+            "ML845",
+            "ML839",
+            "ML627",
+            "DIXER",
+            "ML617",
+            "SOROP"
+        ]
+    ],
+    "fixes": {
+        "ODINA": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "ML992": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ML786": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ML771": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ML766": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ML753": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ML749": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "UXHAS": {
+            "symbol": "square",
+            "text": true
+        },
+        "ML739": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ML733": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ML627": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "DIXER": {
+            "symbol": "square",
+            "text": true
+        },
+        "ML617": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "SOROP": {
+            "symbol": "square",
+            "text": true
+        },
+        "ML971": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ML966": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ML953": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ML949": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "PUKCI": {
+            "symbol": "square",
+            "text": true
+        },
+        "ML939": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ML933": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "LUSIL": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "ML387": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "LEGLO": {
+            "symbol": "square",
+            "text": true
+        },
+        "ML371": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "TUCOZ": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "OSKOR": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "TOP": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "MIRAX": {
+            "symbol": "square",
+            "text": true
+        },
+        "ASTIG": {
+            "symbol": "square",
+            "text": true
+        },
+        "UDFIP": {
+            "symbol": "square",
+            "text": true
+        },
+        "ML871": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ML864": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "OLHEC": {
+            "symbol": "square",
+            "text": true
+        },
+        "ML852": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ML845": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ML839": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ITCAP": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "ML571": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "IDONA": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "ML478": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "AMOXI": {
+            "symbol": "square",
+            "text": true
+        },
+        "ML465": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "KALMO": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "ML278": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "KALIK": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "ML472": {
+            "symbol": "diamond",
+            "text": true
+        }
+    }
+}

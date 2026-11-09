@@ -11,85 +11,32 @@
         {
           "name": "10",
           "lat": 45.670528,
-          "lon": 9.692506,
-          "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": null,
-          "approaches": [
-            {
-              "type": "RNP",
-              "transitions": [
-                ["TIXUM", "ME531", "ME532", "ME533", "ME534"],
-                ["OBFUL", "ME531", "ME532", "ME533", "ME534"],
-                ["ELBOD", "ME531", "ME532", "ME533", "ME534"]
-              ]
-            }
-          ]
+          "lon": 9.692506
         },
         {
           "name": "28",
           "lat": 45.664717,
           "lon": 9.723789,
           "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": null,
+          "intercept_altitude_ft": 3500,
           "approaches": [
             {
               "type": "ILS",
               "letter": "Z",
               "transitions": [
-                ["TIXUM", "LASAV", "FI28"],
-                ["LASAV", "FI28"]
+                ["TIXUM/6000/210", "LASAV/4000/185-", "FI28/3500/175-"],
+                ["LASAV/4000/185-", "FI28/3500/175-"]
               ]
             },
             {
               "type": "ILS",
               "letter": "V",
               "transitions": [
-                ["TIXUM", "AVHEB", "BONXE", "FI28V"]
-              ]
-            },
-            {
-              "type": "ILS",
-              "letter": "T",
-              "transitions": [
-                ["ELBOD", "ME551", "ME552", "LASAV", "FI28"]
-              ]
-            },
-            {
-              "type": "ILS",
-              "letter": "S",
-              "transitions": [
-                ["BRL", "D137L", "D137N", "D120N", "D110N", "LASAV", "FI28"]
-              ]
-            },
-            {
-              "type": "RNP",
-              "letter": "Y",
-              "transitions": [
-                ["TIXUM", "LASAV", "ME541"],
-                ["LASAV", "ME541"]
+                ["TIXUM/6000/210-", "AVHEB/4000/200", "BONXE/3400/185-", "FI28V/3000/175-"],
+                ["AVHEB/4000/200", "BONXE/3400/185-", "FI28V/3000/175-"]
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "ends": [
-        {
-          "name": "12",
-          "lat": 45.677925,
-          "lon": 9.702228,
-          "glide_slope_deg": null,
-          "intercept_altitude_ft": null,
-          "approaches": []
-        },
-        {
-          "name": "30",
-          "lat": 45.674869,
-          "lon": 9.709375,
-          "glide_slope_deg": null,
-          "intercept_altitude_ft": null,
-          "approaches": []
         }
       ]
     }

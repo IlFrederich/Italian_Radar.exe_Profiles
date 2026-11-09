@@ -1,0 +1,256 @@
+{
+    "airport": "LIME",
+    "sids": [
+    {
+        "name": "LEGLO1PxOSKOR1F",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME611/A5000/200-",
+            "TZO/A6000/220-",
+            "LEGLO/A9500/200-",
+            "OSKOR/A12500"
+        ]
+    },
+    {
+        "name": "LEGLO1PxPEPAG1D",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME611/A5000/200-",
+            "TZO/A6000/220-",
+            "LEGLO/A9500/200-",
+            "BRL",
+            "OSVIC/A14000",
+            "PEPAG/A15000"
+        ]
+    },
+    {
+        "name": "LEGLO1PxDILEB1D",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME611/A5000/200-",
+            "TZO/A6000/220-",
+            "LEGLO/A12000/200-",
+            "ME612/A13000",
+            "DILEB/A16000"
+        ]
+    },
+    {
+        "name": "LEGLO1PxARLES1D",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME611/A5000/200-",
+            "TZO/A6000/220-",
+            "LEGLO/A9500/200-",
+            "SRN/A10000",
+            "IXORA/A14500",
+            "ARLES/A19000"
+        ]
+    },
+    {
+        "name": "LEGLO1PxOMETO1D",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME611/A5000/200-",
+            "TZO/A6000/220-",
+            "LEGLO/A9500/200-",
+            "SRN/A10000",
+            "ME613/A15000",
+            "OMETO/A19000"
+        ]
+    },
+    {
+        "name": "LEGLO1QxOSKOR1F",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME684/220-",
+            "ME685/A6000/220-",
+            "ME606/220-",
+            "LEGLO/A9500/220-",
+            "OSKOR/A12500"
+        ]
+    },
+    {
+        "name": "LEGLO1QxPEPAG1D",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME684/220-",
+            "ME685/A6000/220-",
+            "ME606/220-",
+            "LEGLO/A9500/220-",
+            "BRL",
+            "OSVIC/A14000",
+            "PEPAG/A15000"
+        ]
+    },
+    {
+        "name": "LEGLO1QxDILEB1D",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME684/220-",
+            "ME685/A6000/220-",
+            "ME606/220-",
+            "LEGLO/A12000/220-",
+            "ME612/A13000",
+            "DILEB/A16000"
+        ]
+    },
+    {
+        "name": "LEGLO1QxARLES1D",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME684/220-",
+            "ME685/A6000/220-",
+            "ME606/220-",
+            "LEGLO/A9500/220-",
+            "SRN/A10000",
+            "IXORA/A14500",
+            "ARLES/A19000"
+        ]
+    },
+    {
+        "name": "LEGLO1QxOMETO1D",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME684/220-",
+            "ME685/A6000/220-",
+            "ME606/220-",
+            "LEGLO/A9500/220-",
+            "SRN/A10000",
+            "ME613/A15000",
+            "OMETO/A19000"
+        ]
+    },
+    {
+        "name": "ILFUG1PxLOGDI1S",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME611",
+            "TZO/A6000/220-",
+            "ILFUG/220-",
+            "PABRO/A9500",
+            "LOGDI/A11500"
+        ]
+    },
+    {
+        "name": "ILFUG1PxEKPAL1S",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME611",
+            "TZO/A6000/220-",
+            "ILFUG/220-",
+            "TOVSA/A9500",
+            "APRIV/A10500",
+            "EKPAL/A19500"
+        ]
+    },
+    {
+        "name": "ILFUG1PxITCAP1U",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME611",
+            "TZO/A6000/220-",
+            "ILFUG/220-",
+            "TOVSA/A9500",
+            "APRIV/A10500",
+            "ITCAP"
+        ]
+    },
+    {
+        "name": "ILFUG1PxVOG1S",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME611",
+            "TZO/A6000/220-",
+            "ILFUG/220-",
+            "TOVSA/A9500",
+            "VOG/A10000"
+        ]
+    },
+    {
+        "name": "ILFUG1QxLOGDI1S",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME684/220-",
+            "ME685/A6000/220-",
+            "ILFUG/220-",
+            "PABRO/A9500",
+            "LOGDI/A11500"
+        ]
+    },
+    {
+        "name": "ILFUG1QxEKPAL1S",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME684/220-",
+            "ME685/A6000/220-",
+            "ILFUG/220-",
+            "TOVSA/A9500",
+            "APRIV/A10500",
+            "EKPAL/A19500"
+        ]
+    },
+    {
+        "name": "ILFUG1QxITCAP1U",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME684/220-",
+            "ME685/A6000/220-",
+            "ILFUG/220-",
+            "TOVSA/A9500",
+            "APRIV/A10500",
+            "ITCAP"
+        ]
+    },
+    {
+        "name": "ILFUG1QxVOG1S",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME684/220-",
+            "ME685/A6000/220-",
+            "ILFUG/220-",
+            "TOVSA/A9500",
+            "VOG/A10000"
+        ]
+    },
+    {
+        "name": "TZO7PxVOG7U",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME611",
+            "TZO/A6000/220-",
+            "VOG/A10000"
+        ]
+    },
+    {
+        "name": "TZO7PxEKPAL7V",
+        "runway": "28",
+        "fixes": [
+            "ME609/A4000/180-",
+            "ME611",
+            "TZO/A6000/220-",
+            "TOVSA/A9500",
+            "APRIV/A10500",
+            "EKPAL/A19500"
+        ]
+    }
+]
+}

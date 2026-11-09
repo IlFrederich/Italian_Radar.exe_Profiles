@@ -1,0 +1,163 @@
+{
+    "_comment": "LIME STARs (display only): entry fixes as triangles, coded MExxx points as diamonds, other fixes as squares. A fix is drawn where cops.json places it: each must be in it.",
+    "min_zoom": {
+        "fixes": 40,
+        "lines": 96
+    },
+    "lines": [
+        [
+            "ODINA",
+            "ME872",
+            "ME860",
+            "OBFUL",
+            "OGVON",
+            "ME632",
+            "ME628",
+            "ME624",
+            "ME620",
+            "ME616",
+            "ULVUN",
+            "TIXUM"
+        ],
+        [
+            "EKLIB",
+            "ME768",
+            "ME760",
+            "OBFUL",
+            "OGVON",
+            "ME632",
+            "ME628",
+            "ME624",
+            "ME620",
+            "ME616",
+            "ULVUN",
+            "TIXUM"
+        ],
+        [
+            "OSKOR",
+            "ME760",
+            "OBFUL",
+            "OGVON",
+            "ME632",
+            "ME628",
+            "ME624",
+            "ME620",
+            "ME616",
+            "ULVUN",
+            "TIXUM"
+        ],
+        [
+            "DIXER",
+            "ITVUN",
+            "ME740",
+            "ME632",
+            "ME628",
+            "ME624",
+            "ME620",
+            "ME616",
+            "ULVUN",
+            "TIXUM"
+        ],
+        [
+            "OSBUL",
+            "ATMIP",
+            "ME732",
+            "ME628",
+            "ME624",
+            "ME620",
+            "ME616",
+            "ULVUN",
+            "TIXUM"
+        ]
+    ],
+    "fixes": {
+        "ODINA": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "ME872": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ME860": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "OBFUL": {
+            "symbol": "square",
+            "text": true
+        },
+        "OGVON": {
+            "symbol": "square",
+            "text": true
+        },
+        "ME632": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ME628": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ME624": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ME620": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ME616": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ULVUN": {
+            "symbol": "square",
+            "text": true
+        },
+        "TIXUM": {
+            "symbol": "square",
+            "text": true
+        },
+        "EKLIB": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "ME768": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ME760": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "OSKOR": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "DIXER": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "ITVUN": {
+            "symbol": "square",
+            "text": true
+        },
+        "ME740": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "OSBUL": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "ATMIP": {
+            "symbol": "square",
+            "text": true
+        },
+        "ME732": {
+            "symbol": "diamond",
+            "text": true
+        }
+    }
+}

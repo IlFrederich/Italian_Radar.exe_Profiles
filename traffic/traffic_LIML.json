@@ -1,0 +1,210 @@
+{
+  "_comment": "Callsigns and aircraft types the simulation draws arrivals from. Each type must be in aircraft.json, which sets how it flies. _from is only a note: where the flight comes from. Airlines that serve Milano Linate (LIML; ITA Airways hub, Lufthansa, Air France, British Airways, KLM, Iberia, etc.); flight numbers are examples in each airline's style, not a timetable.",
+  "aircraft": [
+    {
+      "callsign": "ITY1431",
+      "type": "A20N",
+      "_from": "Roma Fiumicino"
+    },
+    {
+      "callsign": "ITY1435",
+      "type": "A20N",
+      "_from": "Roma Fiumicino"
+    },
+    {
+      "callsign": "ITY1441",
+      "type": "A320",
+      "_from": "Roma Fiumicino"
+    },
+    {
+      "callsign": "ITY1702",
+      "type": "A320",
+      "_from": "Catania"
+    },
+    {
+      "callsign": "ITY1706",
+      "type": "A20N",
+      "_from": "Catania"
+    },
+    {
+      "callsign": "ITY1744",
+      "type": "A320",
+      "_from": "Palermo"
+    },
+    {
+      "callsign": "ITY1748",
+      "type": "A320",
+      "_from": "Palermo"
+    },
+    {
+      "callsign": "ITY1610",
+      "type": "A319",
+      "_from": "Bari"
+    },
+    {
+      "callsign": "ITY1624",
+      "type": "A319",
+      "_from": "Brindisi"
+    },
+    {
+      "callsign": "ITY1602",
+      "type": "A319",
+      "_from": "Cagliari"
+    },
+    {
+      "callsign": "ITY1650",
+      "type": "A319",
+      "_from": "Olbia"
+    },
+    {
+      "callsign": "ITY1654",
+      "type": "A319",
+      "_from": "Alghero"
+    },
+    {
+      "callsign": "ITY1572",
+      "type": "E190",
+      "_from": "Reggio Calabria"
+    },
+    {
+      "callsign": "ITY1556",
+      "type": "E190",
+      "_from": "Trieste"
+    },
+    {
+      "callsign": "ITY1564",
+      "type": "E190",
+      "_from": "Pescara"
+    },
+    {
+      "callsign": "ITY314",
+      "type": "A21N",
+      "_from": "Paris CDG"
+    },
+    {
+      "callsign": "ITY318",
+      "type": "A20N",
+      "_from": "Paris CDG"
+    },
+    {
+      "callsign": "ITY504",
+      "type": "A20N",
+      "_from": "London City"
+    },
+    {
+      "callsign": "ITY510",
+      "type": "A20N",
+      "_from": "London Heathrow"
+    },
+    {
+      "callsign": "ITY402",
+      "type": "A320",
+      "_from": "Frankfurt"
+    },
+    {
+      "callsign": "ITY436",
+      "type": "A319",
+      "_from": "Munich"
+    },
+    {
+      "callsign": "ITY250",
+      "type": "A320",
+      "_from": "Brussels"
+    },
+    {
+      "callsign": "ITY610",
+      "type": "A20N",
+      "_from": "Amsterdam"
+    },
+    {
+      "callsign": "ITY480",
+      "type": "A20N",
+      "_from": "Madrid"
+    },
+    {
+      "callsign": "ITY490",
+      "type": "A320",
+      "_from": "Barcelona"
+    },
+    {
+      "callsign": "DLH1856",
+      "type": "A320",
+      "_from": "Frankfurt"
+    },
+    {
+      "callsign": "DLH1860",
+      "type": "A321",
+      "_from": "Frankfurt"
+    },
+    {
+      "callsign": "DLA2088",
+      "type": "E195",
+      "_from": "Munich"
+    },
+    {
+      "callsign": "AFR1228",
+      "type": "A319",
+      "_from": "Paris CDG"
+    },
+    {
+      "callsign": "AFR1428",
+      "type": "A320",
+      "_from": "Paris Orly"
+    },
+    {
+      "callsign": "KLM1621",
+      "type": "E195",
+      "_from": "Amsterdam"
+    },
+    {
+      "callsign": "KLM1625",
+      "type": "B738",
+      "_from": "Amsterdam"
+    },
+    {
+      "callsign": "BAW564",
+      "type": "A320",
+      "_from": "London Heathrow"
+    },
+    {
+      "callsign": "BAW568",
+      "type": "A321",
+      "_from": "London Heathrow"
+    },
+    {
+      "callsign": "BAW2582",
+      "type": "E190",
+      "_from": "London City"
+    },
+    {
+      "callsign": "IBE3250",
+      "type": "A320",
+      "_from": "Madrid"
+    },
+    {
+      "callsign": "SWR1644",
+      "type": "BCS3",
+      "_from": "Zurich"
+    },
+    {
+      "callsign": "AUA541",
+      "type": "A320",
+      "_from": "Vienna"
+    },
+    {
+      "callsign": "BEL3171",
+      "type": "A319",
+      "_from": "Brussels"
+    },
+    {
+      "callsign": "EJU2801",
+      "type": "A320",
+      "_from": "Paris Orly"
+    },
+    {
+      "callsign": "EZS1342",
+      "type": "A320",
+      "_from": "Geneva"
+    }
+  ]
+}

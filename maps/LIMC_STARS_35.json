@@ -1,0 +1,344 @@
+{
+    "_comment": "LIMC STARs RWYS 35L/R (display only): entry fixes as triangles, coded MCxxx points as diamonds, other fixes as squares. A fix is drawn where cops.json places it: each must be in it.",
+    "min_zoom": {
+        "fixes": 40,
+        "lines": 96
+    },
+    "lines": [
+        [
+            "ODINA",
+            "MC695",
+            "MC690",
+            "MC680",
+            "EVGIR",
+            "MC768",
+            "MC761",
+            "MC756",
+            "ESITE",
+            "MC746",
+            "MC741",
+            "MC435",
+            "MC430",
+            "MC425",
+            "MC420",
+            "INLER"
+        ],
+        [
+            "RIXUV",
+            "MC685",
+            "MC680",
+            "EVGIR",
+            "MC768",
+            "MC761",
+            "MC756",
+            "ESITE",
+            "MC746",
+            "MC741",
+            "MC435",
+            "MC430",
+            "MC425",
+            "MC420",
+            "INLER"
+        ],
+        [
+            "EVRIP",
+            "MC895",
+            "MC885",
+            "MC880",
+            "EVGIR",
+            "MC768",
+            "MC761",
+            "MC756",
+            "ESITE",
+            "MC746",
+            "MC741",
+            "MC435",
+            "MC430",
+            "MC425",
+            "MC420",
+            "INLER"
+        ],
+        [
+            "PEXUG",
+            "MC795",
+            "MC785",
+            "MC880",
+            "EVGIR",
+            "MC768",
+            "MC761",
+            "MC756",
+            "ESITE",
+            "MC746",
+            "MC741",
+            "MC435",
+            "MC430",
+            "MC425",
+            "MC420",
+            "INLER"
+        ],
+        [
+            "SRN",
+            "MC768",
+            "MC761",
+            "MC756",
+            "ESITE",
+            "MC746",
+            "MC741",
+            "MC435",
+            "MC430",
+            "MC425",
+            "MC420",
+            "INLER"
+        ],
+        [
+            "RIXUV",
+            "MC985",
+            "XELGA",
+            "MC968",
+            "MC561",
+            "MC556",
+            "IKREZ",
+            "MC546",
+            "MC541",
+            "MC435",
+            "MC430",
+            "MC425",
+            "MC420",
+            "INLER"
+        ],
+        [
+            "EGFOL",
+            "MC561",
+            "MC556",
+            "IKREZ",
+            "MC546",
+            "MC541",
+            "MC435",
+            "MC430",
+            "MC425",
+            "MC420",
+            "INLER"
+        ],
+        [
+            "ASTIG",
+            "MC588",
+            "MC583",
+            "IBSAP",
+            "MC568",
+            "MC561",
+            "MC556",
+            "IKREZ",
+            "MC546",
+            "MC541",
+            "MC435",
+            "MC430",
+            "MC425",
+            "MC420",
+            "INLER"
+        ],
+        [
+            "DEVOX",
+            "MC588",
+            "MC583",
+            "IBSAP",
+            "MC568",
+            "MC561",
+            "MC556",
+            "IKREZ",
+            "MC546",
+            "MC541",
+            "MC435",
+            "MC430",
+            "MC425",
+            "MC420",
+            "INLER"
+        ],
+        [
+            "MEBUR",
+            "MC588",
+            "MC583",
+            "IBSAP",
+            "MC568",
+            "MC561",
+            "MC556",
+            "IKREZ",
+            "MC546",
+            "MC541",
+            "MC435",
+            "MC430",
+            "MC425",
+            "MC420",
+            "INLER"
+        ]
+    ],
+    "fixes": {
+        "ODINA": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "MC695": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MC690": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MC680": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "EVGIR": {
+            "symbol": "square",
+            "text": true
+        },
+        "MC768": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MC761": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MC756": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ESITE": {
+            "symbol": "square",
+            "text": true
+        },
+        "MC746": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MC741": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MC435": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MC430": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MC425": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MC420": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "INLER": {
+            "symbol": "square",
+            "text": true
+        },
+        "RIXUV": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "MC685": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "EVRIP": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "MC895": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MC885": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MC880": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "PEXUG": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "MC795": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MC785": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "SRN": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "MC985": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "XELGA": {
+            "symbol": "square",
+            "text": true
+        },
+        "MC968": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MC561": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MC556": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "IKREZ": {
+            "symbol": "square",
+            "text": true
+        },
+        "MC546": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MC541": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "EGFOL": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "ASTIG": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "MC588": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MC583": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "IBSAP": {
+            "symbol": "square",
+            "text": true
+        },
+        "MC568": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "DEVOX": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "MEBUR": {
+            "symbol": "triangle",
+            "text": true
+        }
+    }
+}
