@@ -219,10 +219,10 @@
           "per_hour": 5,
           "spawns": [
             {
-              "fix": "EVRIP",
-              "inbound": "MC895",
-              "min_nm": 8,
-              "max_nm": 10,
+              "fix": "ATPED",
+              "inbound": "EVRIP",
+              "min_nm": 20,
+              "max_nm": 25,
               "station": "ANE"
             }
           ],
@@ -239,10 +239,10 @@
           "per_hour": 3,
           "spawns": [
             {
-              "fix": "OSKOR",
+              "fix": "NOBMI",
               "inbound": "PEXUG",
-              "min_nm": 7,
-              "max_nm": 10,
+              "min_nm": 18,
+              "max_nm": 25,
               "station": "ANE"
             }
           ],
@@ -629,10 +629,10 @@
           "per_hour": 3,
           "spawns": [
             {
-              "fix": "NOBMI",
+              "fix": "ADOSA",
               "inbound": "OSKOR",
-              "min_nm": 5,
-              "max_nm": 10,
+              "min_nm": 25,
+              "max_nm": 30,
               "station": "ANE"
             }
           ],
@@ -669,10 +669,10 @@
           "per_hour": 3,
           "spawns": [
             {
-              "fix": "OSBUL",
-              "inbound": "ATMIP",
-              "min_nm": 5,
-              "max_nm": 10,
+              "fix": "LUPOS",
+              "inbound": "OSBUL",
+              "min_nm": 10,
+              "max_nm": 13,
               "station": "ADE"
             }
           ],
