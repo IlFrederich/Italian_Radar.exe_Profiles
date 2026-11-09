@@ -11,46 +11,22 @@
         {
           "name": "17",
           "lat": 45.456214,
-          "lon": 9.275867,
-          "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": null,
-          "approaches": [
-            {
-              "type": "RNP",
-              "transitions": [
-                ["SOROP", "ML791", "ML794", "ML792", "ML793", "ML708", "ML709"]
-              ]
-            }
-          ]
+          "lon": 9.275867
         },
         {
           "name": "35",
           "lat": 45.434306,
           "lon": 9.278228,
           "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": null,
+          "intercept_altitude_ft": 3000,
           "approaches": [
             {
               "type": "ILS",
               "letter": "Z",
               "transitions": [
-                ["VOG", "ML707", "SOROP", "FI35"],
-                ["DIXER", "ML617", "SOROP", "FI35"]
-              ]
-            },
-            {
-              "type": "ILS",
-              "letter": "Y",
-              "transitions": [
-                ["VOG", "D040I", "SOROP", "FI35"],
-                ["LIMBA", "DIXER", "SOROP", "FI35"]
-              ]
-            },
-            {
-              "type": "RNP",
-              "transitions": [
-                ["DIXER", "ML617", "SOROP", "ML702"]
-              ]
+                ["SOROP/3000/200", "FI35/3000"]
+              ],
+              "go_around": {"station": "LAR", "altitude_ft": 5000, "route": ["ML704/1000/210-", "TUCOZ/3000/210-"], "hold":true}
             }
           ]
         }

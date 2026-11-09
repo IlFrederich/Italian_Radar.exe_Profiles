@@ -1,0 +1,220 @@
+{
+  "_comment": "Callsigns and aircraft types the simulation draws arrivals from. Each type must be in aircraft.json, which sets how it flies. _from is only a note: where the flight comes from. Airlines that serve Milano Bergamo / Orio al Serio (LIME; major Ryanair hub, DHL cargo base, Wizz Air and others); flight numbers are examples in each airline's style, not a timetable.",
+  "aircraft": [
+    {
+      "callsign": "RYR8001",
+      "type": "B738",
+      "_from": "London Stansted"
+    },
+    {
+      "callsign": "RYR4582",
+      "type": "B38M",
+      "_from": "Dublin"
+    },
+    {
+      "callsign": "RYR5201",
+      "type": "B738",
+      "_from": "Barcelona El Prat"
+    },
+    {
+      "callsign": "RYR3012",
+      "type": "B738",
+      "_from": "Catania"
+    },
+    {
+      "callsign": "RYR1104",
+      "type": "B38M",
+      "_from": "Palermo"
+    },
+    {
+      "callsign": "RYR6924",
+      "type": "B738",
+      "_from": "Bari"
+    },
+    {
+      "callsign": "RYR8815",
+      "type": "B738",
+      "_from": "Cagliari"
+    },
+    {
+      "callsign": "RYR2471",
+      "type": "B38M",
+      "_from": "Brindisi"
+    },
+    {
+      "callsign": "RYR9023",
+      "type": "B738",
+      "_from": "Lamezia Terme"
+    },
+    {
+      "callsign": "RYR4108",
+      "type": "B738",
+      "_from": "Madrid"
+    },
+    {
+      "callsign": "RYR7742",
+      "type": "B38M",
+      "_from": "Malaga"
+    },
+    {
+      "callsign": "RYR3309",
+      "type": "B738",
+      "_from": "Oporto"
+    },
+    {
+      "callsign": "RYR1420",
+      "type": "B738",
+      "_from": "Lisbon"
+    },
+    {
+      "callsign": "RYR6117",
+      "type": "B738",
+      "_from": "Athens"
+    },
+    {
+      "callsign": "RYR8354",
+      "type": "B738",
+      "_from": "Berlin"
+    },
+    {
+      "callsign": "RYR5002",
+      "type": "B38M",
+      "_from": "Copenhagen"
+    },
+    {
+      "callsign": "RYR9341",
+      "type": "B738",
+      "_from": "Warsaw Modlin"
+    },
+    {
+      "callsign": "RYR6703",
+      "type": "B738",
+      "_from": "Budapest"
+    },
+    {
+      "callsign": "RYR1088",
+      "type": "B738",
+      "_from": "Brussels Charleroi"
+    },
+    {
+      "callsign": "RYR7421",
+      "type": "B738",
+      "_from": "Valencia"
+    },
+    {
+      "callsign": "RYR8291",
+      "type": "B38M",
+      "_from": "Seville"
+    },
+    {
+      "callsign": "RYR3604",
+      "type": "B738",
+      "_from": "Palma de Mallorca"
+    },
+    {
+      "callsign": "RYR2140",
+      "type": "B738",
+      "_from": "Marrakech"
+    },
+    {
+      "callsign": "RYR6002",
+      "type": "B38M",
+      "_from": "Prague"
+    },
+    {
+      "callsign": "RYR4912",
+      "type": "B738",
+      "_from": "Stockholm Arlanda"
+    },
+    {
+      "callsign": "RYR9501",
+      "type": "B738",
+      "_from": "Helsinki"
+    },
+    {
+      "callsign": "RYR2804",
+      "type": "B38M",
+      "_from": "Manchester"
+    },
+    {
+      "callsign": "RYR1818",
+      "type": "B738",
+      "_from": "Edinburgh"
+    },
+    {
+      "callsign": "WZZ3125",
+      "type": "A21N",
+      "_from": "Budapest"
+    },
+    {
+      "callsign": "WZZ3461",
+      "type": "A321",
+      "_from": "Bucharest"
+    },
+    {
+      "callsign": "WZZ4307",
+      "type": "A21N",
+      "_from": "Warsaw Chopin"
+    },
+    {
+      "callsign": "WMT6611",
+      "type": "A21N",
+      "_from": "Tirana"
+    },
+    {
+      "callsign": "WZZ1182",
+      "type": "A320",
+      "_from": "Cluj-Napoca"
+    },
+    {
+      "callsign": "WZZ2901",
+      "type": "A21N",
+      "_from": "Iasi"
+    },
+    {
+      "callsign": "WZZ5104",
+      "type": "A320",
+      "_from": "Belgrade"
+    },
+    {
+      "callsign": "AJY451",
+      "type": "A320",
+      "_from": "Istanbul Sabiha Gokcen"
+    },
+    {
+      "callsign": "ABR511",
+      "type": "B738",
+      "_from": "Paris CDG"
+    },
+    {
+      "callsign": "BCS412",
+      "type": "B738",
+      "_from": "Leipzig"
+    },
+    {
+      "callsign": "BCS782",
+      "type": "A333",
+      "_from": "East Midlands"
+    },
+    {
+      "callsign": "BCS910",
+      "type": "A333",
+      "_from": "Brussels"
+    },
+    {
+      "callsign": "BCS210",
+      "type": "B77W",
+      "_from": "Bahrain"
+    },
+    {
+      "callsign": "DHK314",
+      "type": "B738",
+      "_from": "Cologne/Bonn"
+    },
+    {
+      "callsign": "SWN501",
+      "type": "AT72",
+      "_from": "Brescia"
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "_comment": "Callsigns and aircraft types the simulation draws arrivals from. Each type must be in aircraft.json, which sets how it flies. _from is only a note: where the flight comes from. Airlines that serve Milano Malpensa (LIMC); flight numbers are examples in each airline's style, not a timetable.",
+  "aircraft": [
+    {
+      "callsign": "ITY604",
+      "type": "A333",
+      "_from": "New York JFK"
+    },
+    {
+      "callsign": "ITY605",
+      "type": "A333",
+      "_from": "Tokyo Haneda"
+    },
+    {
+      "callsign": "ITY612",
+      "type": "A333",
+      "_from": "Miami"
+    },
+    {
+      "callsign": "EZY2874",
+      "type": "A320",
+      "_from": "London Gatwick"
+    },
+    {
+      "callsign": "EZY4421",
+      "type": "A20N",
+      "_from": "Paris CDG"
+    },
+    {
+      "callsign": "EZY3318",
+      "type": "A320",
+      "_from": "Berlin"
+    },
+    {
+      "callsign": "EZY1982",
+      "type": "A319",
+      "_from": "Napoli"
+    },
+    {
+      "callsign": "EZY2504",
+      "type": "A320",
+      "_from": "Catania"
+    },
+    {
+      "callsign": "EZY4812",
+      "type": "A20N",
+      "_from": "Barcelona"
+    },
+    {
+      "callsign": "EZY2641",
+      "type": "A320",
+      "_from": "Amsterdam"
+    },
+    {
+      "callsign": "EZY3819",
+      "type": "A319",
+      "_from": "Palermo"
+    },
+    {
+      "callsign": "EZY4502",
+      "type": "A20N",
+      "_from": "Madrid"
+    },
+    {
+      "callsign": "RYR3114",
+      "type": "B738",
+      "_from": "London Stansted"
+    },
+    {
+      "callsign": "RYR4122",
+      "type": "B38M",
+      "_from": "Dublin"
+    },
+    {
+      "callsign": "RYR5591",
+      "type": "B738",
+      "_from": "Palermo"
+    },
+    {
+      "callsign": "RYR6204",
+      "type": "B738",
+      "_from": "Porto"
+    },
+    {
+      "callsign": "RYR7811",
+      "type": "B38M",
+      "_from": "Catania"
+    },
+    {
+      "callsign": "WZZ4401",
+      "type": "A21N",
+      "_from": "Warsaw Chopin"
+    },
+    {
+      "callsign": "WMT5281",
+      "type": "A21N",
+      "_from": "Tirana"
+    },
+    {
+      "callsign": "WZZ2411",
+      "type": "A21N",
+      "_from": "Skopje"
+    },
+    {
+      "callsign": "WZZ1904",
+      "type": "A321",
+      "_from": "Sofia"
+    },
+    {
+      "callsign": "UAE205",
+      "type": "A388",
+      "_from": "Dubai"
+    },
+    {
+      "callsign": "UAE91",
+      "type": "B77W",
+      "_from": "Dubai"
+    },
+    {
+      "callsign": "QTR127",
+      "type": "B77W",
+      "_from": "Doha"
+    },
+    {
+      "callsign": "ETD81",
+      "type": "B789",
+      "_from": "Abu Dhabi"
+    },
+    {
+      "callsign": "SWR1071",
+      "type": "BCS3",
+      "_from": "Zurich"
+    },
+    {
+      "callsign": "DLH1042",
+      "type": "A320",
+      "_from": "Frankfurt"
+    },
+    {
+      "callsign": "DLH248",
+      "type": "A321",
+      "_from": "Munich"
+    },
+    {
+      "callsign": "AFR1214",
+      "type": "A320",
+      "_from": "Paris CDG"
+    },
+    {
+      "callsign": "KLM1631",
+      "type": "B738",
+      "_from": "Amsterdam"
+    },
+    {
+      "callsign": "BAW572",
+      "type": "A320",
+      "_from": "London Heathrow"
+    },
+    {
+      "callsign": "BAW578",
+      "type": "A321",
+      "_from": "London Heathrow"
+    },
+    {
+      "callsign": "IBE3170",
+      "type": "A320",
+      "_from": "Madrid"
+    },
+    {
+      "callsign": "TAP824",
+      "type": "A20N",
+      "_from": "Lisbon"
+    },
+    {
+      "callsign": "THY1873",
+      "type": "A321",
+      "_from": "Istanbul"
+    },
+    {
+      "callsign": "SQC368",
+      "type": "A359",
+      "_from": "Singapore"
+    },
+    {
+      "callsign": "CPA261",
+      "type": "B77W",
+      "_from": "Hong Kong"
+    },
+    {
+      "callsign": "EVA71",
+      "type": "B789",
+      "_from": "Taipei"
+    },
+    {
+      "callsign": "CCA949",
+      "type": "A359",
+      "_from": "Beijing Capital"
+    },
+    {
+      "callsign": "CES709",
+      "type": "A359",
+      "_from": "Shanghai Pudong"
+    },
+    {
+      "callsign": "DAL184",
+      "type": "A333",
+      "_from": "New York JFK"
+    },
+    {
+      "callsign": "DAL286",
+      "type": "B789",
+      "_from": "Atlanta"
+    },
+    {
+      "callsign": "UAL18",
+      "type": "B789",
+      "_from": "Newark"
+    },
+    {
+      "callsign": "UAL102",
+      "type": "A333",
+      "_from": "Chicago O'Hare"
+    },
+    {
+      "callsign": "AAL198",
+      "type": "B77W",
+      "_from": "New York JFK"
+    },
+    {
+      "callsign": "ACA894",
+      "type": "B789",
+      "_from": "Toronto Pearson"
+    },
+    {
+      "callsign": "MSR705",
+      "type": "A320",
+      "_from": "Cairo"
+    },
+    {
+      "callsign": "MEA235",
+      "type": "A321",
+      "_from": "Beirut"
+    },
+    {
+      "callsign": "RAM940",
+      "type": "B738",
+      "_from": "Casablanca"
+    },
+    {
+      "callsign": "FDX5010",
+      "type": "B77W",
+      "_from": "Memphis"
+    },
+    {
+      "callsign": "FDX5040",
+      "type": "B77W",
+      "_from": "Paris CDG"
+    },
+    {
+      "callsign": "UPS214",
+      "type": "A333",
+      "_from": "Cologne/Bonn"
+    },
+    {
+      "callsign": "DHL812",
+      "type": "A321",
+      "_from": "Leipzig"
+    },
+    {
+      "callsign": "CGC510",
+      "type": "B77W",
+      "_from": "Zhengzhou"
+    },
+    {
+      "callsign": "CPA088",
+      "type": "B77W",
+      "_from": "Hong Kong"
+    }
+  ]
+}

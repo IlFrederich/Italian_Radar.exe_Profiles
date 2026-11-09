@@ -1,0 +1,211 @@
+{
+  "_note": "LIML SIDs from runway 35, each with its transition (PEPAG1A has none), from the LIXX-Italy EuroScope sector file (package 261101). Fixes only, as the .ese has them: no levels or speeds; a fix can carry restrictions written as a STAR's, \"SOSAK/B3000\" (at or below) or \"SOSAK/B3000/220-\" (and 220 kt or less): an at or at-or-below level holds the climb until the fix is passed; the departure stream or its `sids` entry gives the level. Community data of unknown licence: replace from the AIP before a sale (docs/before-a-sale.md). simulation.json's `sids` lists the files and a `departures` stream lists the SIDs it flies.",
+  "airport": "LIML",
+  "sids": [
+    {
+      "name": "ABSEM6AxLOGDI7A",
+      "runway": "35",
+      "fixes": [
+        "LIN",
+        "ML461",
+        "ML462/A2000",
+        "ML463",
+        "ML464",
+        "ABSEM/A4000",
+        "ML403/A5000",
+        "TUVIB/A6000",
+        "LOGDI/A11500"
+      ]
+    },
+    {
+      "name": "ABSEM6AxOSKOR6D",
+      "runway": "35",
+      "fixes": [
+        "LIN",
+        "ML461",
+        "ML462/A2000",
+        "ML463",
+        "ML464",
+        "ABSEM/A4000",
+        "ML403/A5000",
+        "TUVIB/A6000",
+        "ELBOD/A8500",
+        "VAKON/A10500",
+        "OSKOR/A12500"
+      ]
+    },
+    {
+      "name": "PEPAG1A",
+      "runway": "35",
+      "fixes": [
+        "LIN",
+        "D338F/A3500",
+        "D342N/A8500",
+        "PEPAG/A15000"
+      ]
+    },
+    {
+      "name": "RUVAB7AxELTAR6B",
+      "runway": "35",
+      "fixes": [
+        "LIN",
+        "ML462/A2000",
+        "ML468/A3000",
+        "RODRU/A6000",
+        "RUVAB/A10500",
+        "EKBUV/A11000",
+        "ELTAR"
+      ]
+    },
+    {
+      "name": "RUVAB7AxNESTI6A",
+      "runway": "35",
+      "fixes": [
+        "LIN",
+        "ML462/A2000",
+        "ML468/A3000",
+        "RODRU/A6000",
+        "RUVAB/A10500",
+        "EKBUV/A12000",
+        "NESTI/A13500"
+      ]
+    },
+    {
+      "name": "SRN6AxARLES2A",
+      "runway": "35",
+      "fixes": [
+        "LIN",
+        "D338F/A3500",
+        "D338H/A4000",
+        "D097C/A8500",
+        "SRN/A8500",
+        "IXORA/A14500",
+        "ARLES/A19000"
+      ]
+    },
+    {
+      "name": "SRN6AxLAGEN5A",
+      "runway": "35",
+      "fixes": [
+        "LIN",
+        "D338F/A3500",
+        "D338H/A4000",
+        "D097C/A8500",
+        "SRN/A8500",
+        "MMP",
+        "FARAK",
+        "TONDA",
+        "LAGEN/A11000"
+      ]
+    },
+    {
+      "name": "SRN6AxNEDED5A",
+      "runway": "35",
+      "fixes": [
+        "LIN",
+        "D338F/A3500",
+        "D338H/A4000",
+        "D097C/A8500",
+        "SRN/A8500",
+        "MMP",
+        "FARAK",
+        "TONDA",
+        "NEDED/A20000"
+      ]
+    },
+    {
+      "name": "SRN6AxOMETO6A",
+      "runway": "35",
+      "fixes": [
+        "LIN",
+        "D338F/A3500",
+        "D338H/A4000",
+        "D097C/A8500",
+        "SRN/A8500",
+        "BAVMI/A15000",
+        "OMETO/A19000"
+      ]
+    },
+    {
+      "name": "TOVSA7AxDEVOX6B",
+      "runway": "35",
+      "fixes": [
+        "LIN",
+        "D048B/A1500",
+        "D095C/A2500",
+        "ATGAM/A3500",
+        "UVNIB/A5000",
+        "TOVSA/A6000",
+        "ML401/A10000",
+        "DEVOX"
+      ]
+    },
+    {
+      "name": "TOVSA7AxEKPAL6A",
+      "runway": "35",
+      "fixes": [
+        "LIN",
+        "D048B/A1500",
+        "D095C/A2500",
+        "ATGAM/A3500",
+        "UVNIB/A5000",
+        "TOVSA/A6000",
+        "APRIV/A10000",
+        "EKPAL/A19500"
+      ]
+    },
+    {
+      "name": "TOVSA7AxITCAP1Q",
+      "runway": "35",
+      "fixes": [
+        "LIN",
+        "D048B/A1500",
+        "D095C/A2500",
+        "ATGAM/A3500",
+        "UVNIB/A5000",
+        "TOVSA/A6000",
+        "APRIV/A10000",
+        "ITCAP"
+      ]
+    },
+    {
+      "name": "TOVSA7AxITCAP1V",
+      "runway": "35",
+      "fixes": [
+        "LIN",
+        "D048B/A1500",
+        "D095C/A2500",
+        "ATGAM/A3500",
+        "UVNIB/A5000",
+        "TOVSA/A6000",
+        "ML402/A10000",
+        "ITCAP"
+      ]
+    },
+    {
+      "name": "TZO8CxOSKOR8B",
+      "runway": "35",
+      "fixes": [
+        "LIN",
+        "D003D/A2800",
+        "TZO/A8500",
+        "D075O/A9500",
+        "OSKOR/A12500"
+      ]
+    },
+    {
+      "name": "TZO8CxPEPAG1B",
+      "runway": "35",
+      "fixes": [
+        "LIN",
+        "D003D/A2800",
+        "TZO/A8500",
+        "OLPUR",
+        "D303H/A12000",
+        "D303K/A13000",
+        "OSVIC/A14000",
+        "PEPAG/A15000"
+      ]
+    }
+  ]
+}

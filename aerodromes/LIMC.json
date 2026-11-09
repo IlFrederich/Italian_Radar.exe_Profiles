@@ -11,66 +11,23 @@
         {
           "name": "17L",
           "lat": 45.642036,
-          "lon": 8.730236,
-          "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": null,
-          "approaches": [
-            {
-              "type": "ILS",
-              "letter": "Z",
-              "transitions": [
-                ["VAFRA", "MC905", "FI17L"]
-              ]
-            },
-            {
-              "type": "ILS",
-              "letter": "Y",
-              "transitions": [
-                ["MMP", "CI1LY", "FI1LY"]
-              ]
-            },
-            {
-              "type": "RNP",
-              "letter": "Z",
-              "transitions": [
-                ["VAFRA", "MC905", "MC722", "MC721"]
-              ]
-            },
-            {
-              "type": "RNP",
-              "letter": "Y",
-              "transitions": [
-                ["MMP", "MC724", "MC723", "MC722", "MC721"]
-              ]
-            }
-          ]
+          "lon": 8.730236
         },
         {
           "name": "35R",
           "lat": 45.61575,
           "lon": 8.737497,
           "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": null,
+          "intercept_altitude_ft": 3000,
           "approaches": [
             {
               "type": "ILS",
               "letter": "Z",
               "transitions": [
-                ["INLER", "TODKU", "FF35R"]
-              ]
-            },
-            {
-              "type": "ILS",
-              "letter": "Y",
-              "transitions": [
-                ["NOBKE", "CI3RY", "FI3RY"]
-              ]
-            },
-            {
-              "type": "RNP",
-              "transitions": [
-                ["INLER", "TODKU", "MC802"]
-              ]
+                ["INLER/4000/190", "TODKU/3000", "FF35R/3000/170"],
+                ["TODKU/3000/180", "FF35R/3000/170"]
+              ],
+              "go_around": {"station": "ANW", "altitude_ft": 3000, "route": ["MC801/200-", "MC804/3500/200-", "SRN/A4000/190"], "hold": true}
             }
           ]
         }
@@ -81,52 +38,23 @@
         {
           "name": "17R",
           "lat": 45.645453,
-          "lon": 8.718725,
-          "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": null,
-          "approaches": [
-            {
-              "type": "RNP",
-              "letter": "Z",
-              "transitions": [
-                ["VAFRA", "MC904", "MC748", "MC744"]
-              ]
-            },
-            {
-              "type": "RNP",
-              "letter": "Y",
-              "transitions": [
-                ["MMP", "MC734", "MC743", "MC742", "MC744"]
-              ]
-            }
-          ]
+          "lon": 8.718725
         },
         {
           "name": "35L",
           "lat": 45.614406,
           "lon": 8.727306,
           "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": null,
+          "intercept_altitude_ft": 3000,
           "approaches": [
             {
               "type": "ILS",
               "letter": "Z",
               "transitions": [
-                ["INLER", "EKPOP", "FI3LZ"]
-              ]
-            },
-            {
-              "type": "ILS",
-              "letter": "Y",
-              "transitions": [
-                ["NOBKE", "CI35L", "FI3LY"]
-              ]
-            },
-            {
-              "type": "RNP",
-              "transitions": [
-                ["INLER", "EKPOP", "MC701"]
-              ]
+                ["INLER/4000/190", "EKPOP/3000/180", "FI3LZ/3000/170"],
+                ["EKPOP/3000/180", "FI3LZ/3000/170" ]
+             ],
+             "go_around": {"station": "ANW", "altitude_ft": 4000, "route": ["MC702/210-", "EGFOL/A4000"], "hold": true}
             }
           ]
         }
