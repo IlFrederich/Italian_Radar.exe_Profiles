@@ -566,10 +566,10 @@
     "UTAME": {"lat": 43.483889, "lon": 14.232778},
     "VAMTU": {"lat": 44.145556, "lon": 7.625278},
     "ATPED": {"lat": 46.154167, "lon": 10.430278},
-    "LUPOS": {"lat": 44.504722, "lon": 10.581389}
-
-
+    "LUPOS": {"lat": 44.504722, "lon": 10.581389},
+    "ADOSA": {"lat": 45.644444, "lon": 11.026389}
   },
+
   "_holds": "Published holding patterns, by airport ICAO, then by fix: inbound is the inbound course in degrees magnetic (with that airport's magnetic variation), turn is left or right. A STAR to that airport whose last fix has a hold ends in it: the crew enters it (direct, offset or parallel entry as ICAO) and holds until given a heading or a direct. ATC can also send an aircraft to any hold of its airport on its route (\"hold BENTO as published\"), and a go-around with \"hold\": true holds at its route's last fix. Legs are 1 minute at or below FL140, 1.5 above. Only airports with an active runway in the simulation are used; every entry is checked. Sources: EGLL from the RNAV hold coding tables, AD 2.EGLL-7-18 and 7-19; LIRI TO BE COMPLETED from the LIRI RNP STARs RWY 05 chart (HP boxes); LIRN from the Lido RNAV STARs RWY 24 chart (HP boxes); LIRF CMP and IKNIF from the 16L and 16R missed approaches (user); their levels and speeds are not used.",
   "holds": {
     "EGLL": {
