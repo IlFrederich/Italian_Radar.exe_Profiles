@@ -54,6 +54,7 @@
         {
             "name": "DIXER4E",
             "route": [
+                "ASTIG",
                 "DIXER/250-",
                 "ITVUN/A6000/230-",
                 "ME740/A6000/B12000",
