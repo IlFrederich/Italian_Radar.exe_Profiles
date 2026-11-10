@@ -139,5 +139,10 @@
   "element_colors": {
     "ncfl": "node_orange",
     "alv": "node_orange"
-  }
+  },
+    "_history_dots": "History dots drawn behind each target (its last radar plots), 0 to 20; 0 draws none.",
+  "history_dots": 3,
+  "_history_size": "Each history dot's size in radar pixels across, 1 to 9 (3 is 3x3).",
+  "history_size": 3,
+  "move_tag": "right"
 }
