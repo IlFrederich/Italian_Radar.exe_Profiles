@@ -54,34 +54,6 @@
             ]
         },
         {
-            "name": "FARAK6AxVAKON6M",
-            "runway": "35L",
-            "fixes": [
-                "MC623/A1800",
-                "MC624/A3000",
-                "MC628/220-",
-                "NELAB/220-",
-                "FARAK/A9000",
-                "SRN",
-                "TZO",
-                "VAKON/A11000"
-            ]
-        },
-        {
-            "name": "FARAK6AxOSKOR5M",
-            "runway": "35L",
-            "fixes": [
-                "MC623/A1800",
-                "MC624/A3000",
-                "MC628/220-",
-                "NELAB/220-",
-                "FARAK/A9000",
-                "SRN",
-                "OLPUR/A9500",
-                "OSKOR/A12500"
-            ]
-        },
-        {
             "name": "FARAK6BxTOP5U",
             "runway": "35L",
             "fixes": [
@@ -130,34 +102,6 @@
                 "NELAB/220-",
                 "FARAK/A9000",
                 "ROBAS/A11000"
-            ]
-        },
-        {
-            "name": "FARAK6BxVAKON6M",
-            "runway": "35L",
-            "fixes": [
-                "MC622/A1800",
-                "MC626/A3100",
-                "MC629/220-",
-                "NELAB/220-",
-                "FARAK/A9000",
-                "SRN",
-                "TZO",
-                "VAKON/A11000"
-            ]
-        },
-        {
-            "name": "FARAK6BxOSKOR5M",
-            "runway": "35L",
-            "fixes": [
-                "MC622/A1800",
-                "MC626/A3100",
-                "MC629/220-",
-                "NELAB/220-",
-                "FARAK/A9000",
-                "SRN",
-                "OLPUR/A9500",
-                "OSKOR/A12500"
             ]
         },
         {
@@ -216,36 +160,6 @@
             ]
         },
         {
-            "name": "FARAK6NxVAKON6M",
-            "runway": "35L",
-            "fixes": [
-                "TP6N/A1200/200-",
-                "TP6N2/200-",
-                "MC627/A4500/200-",
-                "MC631/210-",
-                "NELAB/210-",
-                "FARAK/A9000",
-                "SRN",
-                "TZO",
-                "VAKON/A11000"
-            ]
-        },
-        {
-            "name": "FARAK6NxOSKOR5M",
-            "runway": "35L",
-            "fixes": [
-                "TP6N/A1200/200-",
-                "TP6N2/200-",
-                "MC627/A4500/200-",
-                "MC631/210-",
-                "NELAB/210-",
-                "FARAK/A9000",
-                "SRN",
-                "OLPUR/A9500",
-                "OSKOR/A12500"
-            ]
-        },
-        {
             "name": "NELAB6AxAOSTA7L",
             "runway": "35L",
             "fixes": [
@@ -289,21 +203,6 @@
             ]
         },
         {
-            "name": "IBCUC6AxAOSTA7Y",
-            "runway": "35L",
-            "fixes": [
-                "MC623/A1800",
-                "MC624/A3000",
-                "MC628/220-",
-                "NELAB/220-",
-                "MC633/A10000",
-                "IBCUC/A12000",
-                "MC523/A14500",
-                "MC524/A18000",
-                "AOSTA/A19000"
-            ]
-        },
-        {
             "name": "IBCUC6AxAOSTA7M",
             "runway": "35L",
             "fixes": [
@@ -321,21 +220,6 @@
             ]
         },
         {
-            "name": "IBCUC6BxAOSTA7Y",
-            "runway": "35L",
-            "fixes": [
-                "MC622/A1800",
-                "MC626/A3100",
-                "MC629/220-",
-                "NELAB/220-",
-                "MC633/A10000",
-                "IBCUC/A12000",
-                "MC523/A14500",
-                "MC524/A18000",
-                "AOSTA/A19000"
-            ]
-        },
-        {
             "name": "IBCUC6BxAOSTA7M",
             "runway": "35L",
             "fixes": [
@@ -349,22 +233,6 @@
                 "MC512/A13500",
                 "MC504/A15000",
                 "MC506/A18000",
-                "AOSTA/A19000"
-            ]
-        },
-        {
-            "name": "IBCUC6NxAOSTA7Y",
-            "runway": "35L",
-            "fixes": [
-                "TP6N/A1200/200-",
-                "TP6N2/200-",
-                "MC627/A4500/200-",
-                "MC631/210-",
-                "NELAB/210-",
-                "MC633/A10000",
-                "IBCUC/A12000",
-                "MC523/A14500",
-                "MC524/A18000",
                 "AOSTA/A19000"
             ]
         },
@@ -387,7 +255,7 @@
             ]
         },
         {
-            "name": "IRKED7AxPEPAG2Y",
+            "name": "IRKED7AxPEPAG2X",
             "runway": "35L",
             "fixes": [
                 "MC623/A1800",
