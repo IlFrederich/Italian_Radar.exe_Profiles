@@ -386,8 +386,8 @@
             {
               "fix": "DEGAD",
               "inbound": "ODINA",
-              "min_nm": 5,
-              "max_nm": 10,
+              "min_nm": 8,
+              "max_nm": 12,
               "station": "ANE"
             }
           ],
@@ -406,8 +406,8 @@
             {
               "fix": "DEGAD",
               "inbound": "ODINA",
-              "min_nm": 5,
-              "max_nm": 10,
+              "min_nm": 8,
+              "max_nm": 12,
               "station": "ANE"
             }
           ],
@@ -424,10 +424,10 @@
           "per_hour": 5,
           "spawns": [
             {
-              "fix": "LUSIL",
-              "inbound": "ML371",
-              "min_nm": 14,
-              "max_nm": 17,
+              "fix": "RENTA",
+              "inbound": "LUSIL",
+              "min_nm": 8,
+              "max_nm": 13,
               "station": "ANE"
             }
           ],
@@ -486,8 +486,8 @@
             {
               "fix": "TOP",
               "inbound": "ASTIG",
-              "min_nm": 5,
-              "max_nm": 10,
+              "min_nm": 10,
+              "max_nm": 15,
               "station": "ASW"
             }
           ],
@@ -504,10 +504,10 @@
           "per_hour": 3,
           "spawns": [
             {
-              "fix": "OTMUV",
+              "fix": "UNITA",
               "inbound": "ITCAP",
-              "min_nm": 5,
-              "max_nm": 10,
+              "min_nm": 10,
+              "max_nm": 15,
               "station": "LAR"
             }
           ],
@@ -524,10 +524,10 @@
           "per_hour": 3,
           "spawns": [
             {
-              "fix": "IDONA",
-              "inbound": "ML478",
-              "min_nm": 15,
-              "max_nm": 20,
+              "fix": "SPEZI",
+              "inbound": "IDONA",
+              "min_nm": 3,
+              "max_nm": 8,
               "station": "LAR"
             }
           ],
@@ -544,7 +544,7 @@
           "per_hour": 3,
           "spawns": [
             {
-              "fix": "MIVKI",
+              "fix": "EMBOS",
               "inbound": "KALMO",
               "min_nm": 10,
               "max_nm": 15,
@@ -564,10 +564,10 @@
           "per_hour": 3,
           "spawns": [
             {
-              "fix": "EKPAL",
+              "fix": "NIGSO",
               "inbound": "KALIK",
-              "min_nm": 5,
-              "max_nm": 10,
+              "min_nm": 10,
+              "max_nm": 15,
               "station": "LAR"
             }
           ],
@@ -609,10 +609,10 @@
           "per_hour": 2,
           "spawns": [
             {
-              "fix": "LUSIL",
+              "fix": "RENTA",
               "inbound": "EKLIB",
-              "min_nm": 7,
-              "max_nm": 10,
+              "min_nm": 25,
+              "max_nm": 30,
               "station": "ANE"
             }
           ],
@@ -631,8 +631,8 @@
             {
               "fix": "ADOSA",
               "inbound": "OSKOR",
-              "min_nm": 25,
-              "max_nm": 30,
+              "min_nm": 32,
+              "max_nm": 37,
               "station": "ANE"
             }
           ],
@@ -650,9 +650,9 @@
           "spawns": [
             {
               "fix": "TOP",
-              "inbound": "DIXER",
-              "min_nm": 5,
-              "max_nm": 10,
+              "inbound": "ASTIG",
+              "min_nm": 8,
+              "max_nm": 13,
               "station": "ASW"
             }
           ],
@@ -719,8 +719,7 @@
               ],
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "AMGEL",
-                "VAMTU"
+                "RONOP"
               ]
             },
             {
@@ -734,8 +733,7 @@
               ],
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "OTOKE",
-                "PETUR"
+                "VAMTU"
               ]
             },
             {
@@ -749,8 +747,7 @@
               ],
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "OTOKE",
-                "PETUR"
+                "BAKRO"
               ]
             },
             {
@@ -764,38 +761,8 @@
               ],
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "UTAME",
-                "ERITU"
-              ]
-            },
-            {
-              "name": "FARAK6AxVAKON6M",
-              "final_xfl": 190,
-              "then_climb": true,
-              "exit_station": "EN2",
-              "wake_categories": [
-                "H",
-                "J"
-              ],
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "EDUGI",
-                "IBENI"
-              ]
-            },
-            {
-              "name": "FARAK6AxOSKOR5M",
-              "final_xfl": 200,
-              "then_climb": true,
-              "exit_station": "EN2",
-              "wake_categories": [
-                "H",
-                "J"
-              ],
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "KIJEW",
-                "FORJO"
+                "TINKU",
+                "EKDIR"
               ]
             },
             {
@@ -809,8 +776,7 @@
               ],
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "AMGEL",
-                "VAMTU"
+                "RONOP"
               ]
             },
             {
@@ -824,8 +790,7 @@
               ],
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "OTOKE",
-                "PETUR"
+                "VAMTU"
               ]
             },
             {
@@ -839,8 +804,7 @@
               ],
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "OTOKE",
-                "PETUR"
+                "BAKRO"
               ]
             },
             {
@@ -854,38 +818,8 @@
               ],
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "UTAME",
-                "ERITU"
-              ]
-            },
-            {
-              "name": "FARAK6BxVAKON6M",
-              "final_xfl": 190,
-              "then_climb": true,
-              "exit_station": "EN2",
-              "wake_categories": [
-                "H",
-                "J"
-              ],
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "EDUGI",
-                "IBENI"
-              ]
-            },
-            {
-              "name": "FARAK6BxOSKOR5M",
-              "final_xfl": 200,
-              "then_climb": true,
-              "exit_station": "EN2",
-              "wake_categories": [
-                "H",
-                "J"
-              ],
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "KIJEW",
-                "FORJO"
+                "BAKRO",
+                "EKDIR"
               ]
             },
             {
@@ -899,8 +833,7 @@
               ],
               "initial_altitude_ft": 5000,
               "outbound_to": [
-                "AMGEL",
-                "VAMTU"
+                "RONOP"
               ]
             },
             {
@@ -914,8 +847,7 @@
               ],
               "initial_altitude_ft": 5000,
               "outbound_to": [
-                "OTOKE",
-                "PETUR"
+                "VAMTU"
               ]
             },
             {
@@ -929,8 +861,7 @@
               ],
               "initial_altitude_ft": 5000,
               "outbound_to": [
-                "OTOKE",
-                "PETUR"
+                "BAKRO"
               ]
             },
             {
@@ -944,38 +875,8 @@
               ],
               "initial_altitude_ft": 5000,
               "outbound_to": [
-                "UTAME",
-                "ERITU"
-              ]
-            },
-            {
-              "name": "FARAK6NxVAKON6M",
-              "final_xfl": 190,
-              "then_climb": true,
-              "exit_station": "EN2",
-              "wake_categories": [
-                "L",
-                "M"
-              ],
-              "initial_altitude_ft": 5000,
-              "outbound_to": [
-                "EDUGI",
-                "IBENI"
-              ]
-            },
-            {
-              "name": "FARAK6NxOSKOR5M",
-              "final_xfl": 200,
-              "then_climb": true,
-              "exit_station": "EN2",
-              "wake_categories": [
-                "L",
-                "M"
-              ],
-              "initial_altitude_ft": 5000,
-              "outbound_to": [
-                "KIJEW",
-                "FORJO"
+                "TINKU",
+                "EKDIR"
               ]
             },
             {
@@ -989,8 +890,7 @@
               ],
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "MOBLO",
-                "ORSUD"
+                "MOLUS"
               ]
             },
             {
@@ -1004,8 +904,7 @@
               ],
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "MOBLO",
-                "ORSUD"
+                "MOLUS"
               ]
             },
             {
@@ -1019,23 +918,7 @@
               ],
               "initial_altitude_ft": 5000,
               "outbound_to": [
-                "MOBLO",
-                "ORSUD"
-              ]
-            },
-            {
-              "name": "IBCUC6AxAOSTA7Y",
-              "final_xfl": 200,
-              "then_climb": true,
-              "exit_station": "EN2",
-              "wake_categories": [
-                "H",
-                "J"
-              ],
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "MOBLO",
-                "ORSUD"
+                "MOLUS"
               ]
             },
             {
@@ -1049,23 +932,7 @@
               ],
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "MOBLO",
-                "ORSUD"
-              ]
-            },
-            {
-              "name": "IBCUC6BxAOSTA7Y",
-              "final_xfl": 200,
-              "then_climb": true,
-              "exit_station": "EN2",
-              "wake_categories": [
-                "H",
-                "J"
-              ],
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "MOBLO",
-                "ORSUD"
+                "MOLUS"
               ]
             },
             {
@@ -1079,23 +946,7 @@
               ],
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "MOBLO",
-                "ORSUD"
-              ]
-            },
-            {
-              "name": "IBCUC6NxAOSTA7Y",
-              "final_xfl": 200,
-              "then_climb": true,
-              "exit_station": "EN2",
-              "wake_categories": [
-                "L",
-                "M"
-              ],
-              "initial_altitude_ft": 5000,
-              "outbound_to": [
-                "MOBLO",
-                "ORSUD"
+                "MOLUS"
               ]
             },
             {
@@ -1109,12 +960,11 @@
               ],
               "initial_altitude_ft": 5000,
               "outbound_to": [
-                "MOBLO",
-                "ORSUD"
+                "MOLUS"
               ]
             },
             {
-              "name": "IRKED7AxPEPAG2Y",
+              "name": "IRKED7AxPEPAG2X",
               "final_xfl": 200,
               "then_climb": true,
               "exit_station": "EN2",
@@ -1126,14 +976,13 @@
               ],
               "initial_altitude_ft": 5000,
               "release": {
-                "min_nm": 3,
+                "min_nm": 2,
                 "blocked_by": [
                   "35R"
                 ]
               },
               "outbound_to": [
-                "NATAG",
-                "SAFFA"
+                "PIXOS"
               ]
             },
             {
@@ -1155,8 +1004,8 @@
                 ]
               },
               "outbound_to": [
-                "KIJEW",
-                "FORJO"
+                "MALUG",
+                "VIC"
               ]
             },
             {
@@ -1178,8 +1027,7 @@
                 ]
               },
               "outbound_to": [
-                "EDUGI",
-                "IBENI"
+                "IBUPU"
               ]
             },
             {
@@ -1195,14 +1043,14 @@
               ],
               "initial_altitude_ft": 5000,
               "release": {
-                "min_nm": 3,
+                "min_nm": 1,
                 "blocked_by": [
                   "35R"
                 ]
               },
               "outbound_to": [
-                "UTAME",
-                "ERITU"
+                "EKDIR",
+                "TINKU"
               ]
             }
           ]
@@ -1234,20 +1082,7 @@
               "exit_station": "ES2",
               "initial_altitude_ft": 5000,
               "outbound_to": [
-                "MOGPU",
-                "IMMAF"
-              ]
-            },
-            {
-              "name": "ABSEM6AxOSKOR6D",
-              "contacts": "ADE",
-              "final_xfl": 200,
-              "then_climb": true,
-              "exit_station": "EN2",
-              "initial_altitude_ft": 5000,
-              "outbound_to": [
-                "KIJEW",
-                "GIMIX"
+                "LURUT"
               ]
             },
             {
@@ -1258,20 +1093,7 @@
               "exit_station": "EN2",
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "CANNE",
-                "ABESI"
-              ]
-            },
-            {
-              "name": "RUVAB7AxELTAR6B",
-              "contacts": "ANE",
-              "final_xfl": 200,
-              "then_climb": true,
-              "exit_station": "EN2",
-              "initial_altitude_ft": 10000,
-              "outbound_to": [
-                "KIJEW",
-                "FORJO"
+                "PIXOS"
               ]
             },
             {
@@ -1282,8 +1104,7 @@
               "exit_station": "EN2",
               "initial_altitude_ft": 10000,
               "outbound_to": [
-                "GIMIX",
-                "PESUT"
+                "MALUG"
               ]
             },
             {
@@ -1294,32 +1115,7 @@
               "exit_station": "WN2",
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "ORSUD",
-                "BASGO"
-              ]
-            },
-            {
-              "name": "SRN6AxLAGEN5A",
-              "contacts": "ANW",
-              "final_xfl": 190,
-              "then_climb": true,
-              "exit_station": "WN2",
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "PETUR",
-                "AMGEL"
-              ]
-            },
-            {
-              "name": "SRN6AxNEDED5A",
-              "contacts": "ANW",
-              "final_xfl": 190,
-              "then_climb": true,
-              "exit_station": "WN2",
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "PETUR",
-                "AMGEL"
+                "PUNSA"
               ]
             },
             {
@@ -1327,23 +1123,10 @@
               "contacts": "ANW",
               "final_xfl": 200,
               "then_climb": true,
-              "exit_station": "WS2",
+              "exit_station": "WN2",
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "MOBLO",
-                "ORSUD"
-              ]
-            },
-            {
-              "name": "TOVSA7AxDEVOX6B",
-              "contacts": "LAR",
-              "final_xfl": 190,
-              "then_climb": true,
-              "exit_station": "WN2",
-              "initial_altitude_ft": 5000,
-              "outbound_to": [
-                "PETUR",
-                "AMGEL"
+                "BANKO"
               ]
             },
             {
@@ -1354,8 +1137,7 @@
               "exit_station": "ES2",
               "initial_altitude_ft": 5000,
               "outbound_to": [
-                "IMMAF",
-                "GONGA"
+                "GINAR"
               ]
             },
             {
@@ -1363,11 +1145,10 @@
               "contacts": "LAR",
               "final_xfl": 190,
               "then_climb": true,
-              "exit_station": "WN2",
+              "exit_station": "WS2",
               "initial_altitude_ft": 5000,
               "outbound_to": [
-                "BAKRO",
-                "NORNI"
+                "BORDI"
               ]
             }
           ]
@@ -1391,66 +1172,7 @@
           "remove_above_ceiling_ft": 3000,
           "initial_altitude_ft": 6000,
           "sids": [
-            {
-              "name": "LEGLO1PxOSKOR1F",
-              "contacts": "ADE",
-              "final_xfl": 200,
-              "then_climb": true,
-              "exit_station": "EN2",
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "KIJEW",
-                "FORJO"
-              ]
-            },
-            {
-              "name": "LEGLO1PxPEPAG1D",
-              "contacts": "ADE",
-              "final_xfl": 200,
-              "then_climb": true,
-              "exit_station": "EN2",
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "BASGO",
-                "ODINA"
-              ]
-            },
-            {
-              "name": "LEGLO1PxDILEB1D",
-              "contacts": "ADE",
-              "final_xfl": 200,
-              "then_climb": true,
-              "exit_station": "EN2",
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "ULGOD",
-                "RESIA"
-              ]
-            },
-            {
-              "name": "LEGLO1PxARLES1D",
-              "contacts": "ADE",
-              "final_xfl": 200,
-              "then_climb": true,
-              "exit_station": "EN2",
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "MOBLO",
-                "ORSUD"
-              ]
-            },
-            {
-              "name": "LEGLO1PxOMETO1D",
-              "contacts": "ADE",
-              "final_xfl": 200,
-              "then_climb": true,
-              "exit_station": "EN2",
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "MOBLO",
-                "MEDAM"
-              ]
-            },
+            
             {
               "name": "LEGLO1QxOSKOR1F",
               "contacts": "ADE",
@@ -1459,8 +1181,8 @@
               "exit_station": "EN2",
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "KIJEW",
-                "FORJO"
+                "MALUG",
+                "VIC"
               ]
             },
             {
@@ -1471,8 +1193,7 @@
               "exit_station": "EN2",
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "BASGO",
-                "ODINA"
+                "PIXOS"
               ]
             },
             {
@@ -1483,8 +1204,7 @@
               "exit_station": "EN2",
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "ULGOD",
-                "RESIA"
+                "ABREG"
               ]
             },
             {
@@ -1495,8 +1215,7 @@
               "exit_station": "EN2",
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "MOBLO",
-                "ORSUD"
+                "PUNSA"
               ]
             },
             {
@@ -1507,8 +1226,7 @@
               "exit_station": "EN2",
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "MOBLO",
-                "MEDAM"
+                "BANKO"
               ]
             },
             {
@@ -1519,8 +1237,7 @@
               "exit_station": "ES2",
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "SIZOF",
-                "IMMAF"
+                "LURUT"
               ]
             },
             {
@@ -1531,8 +1248,7 @@
               "exit_station": "ES2",
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "BAKRO",
-                "NORNI"
+                "GINAR"
               ]
             },
             {
@@ -1540,11 +1256,10 @@
               "contacts": "ADE",
               "final_xfl": 190,
               "then_climb": true,
-              "exit_station": "WN2",
+              "exit_station": "WS2",
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "PETUR",
-                "BAKRO"
+                "BORDI"
               ]
             },
             {
@@ -1552,83 +1267,10 @@
               "contacts": "ADE",
               "final_xfl": 190,
               "then_climb": true,
-              "exit_station": "WN2",
+              "exit_station": "WS2",
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "PETUR",
-                "AMGEL"
-              ]
-            },
-            {
-              "name": "ILFUG1QxLOGDI1S",
-              "contacts": "ADE",
-              "final_xfl": 190,
-              "then_climb": true,
-              "exit_station": "ES2",
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "SIZOF",
-                "IMMAF"
-              ]
-            },
-            {
-              "name": "ILFUG1QxEKPAL1S",
-              "contacts": "ADE",
-              "final_xfl": 190,
-              "then_climb": true,
-              "exit_station": "ES2",
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "BAKRO",
-                "NORNI"
-              ]
-            },
-            {
-              "name": "ILFUG1QxITCAP1U",
-              "contacts": "ADE",
-              "final_xfl": 190,
-              "then_climb": true,
-              "exit_station": "WN2",
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "PETUR",
-                "BAKRO"
-              ]
-            },
-            {
-              "name": "ILFUG1QxVOG1S",
-              "contacts": "ADE",
-              "final_xfl": 190,
-              "then_climb": true,
-              "exit_station": "WN2",
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "PETUR",
-                "AMGEL"
-              ]
-            },
-            {
-              "name": "TZO7PxVOG7U",
-              "contacts": "ADE",
-              "final_xfl": 190,
-              "then_climb": true,
-              "exit_station": "WN2",
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "PETUR",
-                "AMGEL"
-              ]
-            },
-            {
-              "name": "TZO7PxEKPAL7V",
-              "contacts": "ADE",
-              "final_xfl": 190,
-              "then_climb": true,
-              "exit_station": "EN2",
-              "initial_altitude_ft": 6000,
-              "outbound_to": [
-                "BAKRO",
-                "NORNI"
+                "VEVAR"
               ]
             }
           ]
