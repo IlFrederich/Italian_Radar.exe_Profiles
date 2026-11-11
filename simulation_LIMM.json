@@ -111,6 +111,7 @@
       "name": "Milano Radar",
       "frequency": "126.300",
       "short": "ADE",
+      "final": true,
       "area": [
         {
           "lines": "maps/LIMM_ADE.json",
