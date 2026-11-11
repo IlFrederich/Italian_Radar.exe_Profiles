@@ -37,27 +37,29 @@
   "arrival": {
     "lines": [
       "callsign hdgdct",
-      "alt+trend+efx! rwy!",
-      "gsasp+wtc+alv"
+      "alt+trend+efx rwy",
+      "gsasp+wtc+alv",
+      "xfl@4!?"
     ],
     "lines_detailed": [
       "callsign hdgdct",
-      "alt+trend+efx! rwy!",
+      "alt+trend+efx rwy! vs",
       "gsasp+wtc+alv",
-      "nxs@10!"
+      "xfl@4 nxs@10!"
     ]
   },
   "departure": {
     "lines": [
       "callsign hdgdct",
-      "alt+trend+efx! rwy!",
-      "gsasp+wtc+alv"
+      "alt+trend+efx vs",
+      "gsasp+wtc+alv",
+      "xfl@4!?"
     ],
     "lines_detailed": [
       "callsign hdgdct",
-      "alt+trend+efx! rwy!",
+      "alt+trend+efx vs",
       "gsasp+wtc+alv",
-      "nxs@10!"
+      "xfl@4 nxs@10!"
     ]
   },
   "left": {
