@@ -320,7 +320,7 @@
           "per_hour": 5,
           "spawns": [
             {
-              "fix": "ASTOR",
+              "fix": "KUMIN",
               "inbound": "ASTIG",
               "min_nm": 10,
               "max_nm": 15,
