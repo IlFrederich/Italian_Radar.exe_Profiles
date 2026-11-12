@@ -1,0 +1,209 @@
+{
+  "_comment": "Roma Approach, Fiumicino (LIRF), south configuration: arrivals on runways 16L and 16R. Start with: radar data/scenarios/LIRF-AEM/simulation.json. Paths are relative to this file. Sectors, STARs and fixes from the VATITA LIXX-Italy EuroScope files (AIRAC 2610); elevation, transition altitude and frequencies cross-checked against the VATITA LIRF pilot briefing v1.8.",
+  "sector": "sectors/LIRF_AEM.json",
+  "airlines": "../../shared/airlines.json",
+  "_pronunciations": "How controllers say fix names (shared by every simulation): speech recognition matches what it heard to the sector's fixes by their names and these spellings. Optional; without it a fix is heard as its name.",
+  "pronunciations": "../../shared/pronunciations.json",
+  "_cops": "Every fix's position (shared by every simulation): the procedures, approach transitions, STAR maps and spawns name their fixes, placed by this file.",
+  "cops": "../../shared/cops.json",
+  "_procedures": "One procedures file per aerodrome (or a single file): each names its airport, and each of its STARs is flown to the active runways it names (active_runways; every one of its airport if it names none; a STAR naming no runway in use is left out), ending with that runway's approach transition.",
+  "procedures": [
+    "procedures/LIRF_RWY16_STARs.json"
+  ],
+  "_active_runways": "South configuration: arrivals on 16L (most) and 16R (non-Schengen and heavies); Ciampino (LIRA) lands on 15. Each arrival in the LIRF scenario's simulation.json names the runway it lands on; ATC moves one to the other in the tag's runway list (rwy: the route shown becomes the same STAR to 16R), then \"expect ILS\" (typed EI16R moves the runway flown alone).",
+  "active_runways": [ { "airport": "LIRF", "runway": "16L" }, { "airport": "LIRF", "runway": "16R" } ],
+  "settings": "settings/settings.json",
+  "_aircraft": "Performance of each aircraft type the traffic flies: speeds, climb and descent rates.",
+  "aircraft": "../../shared/aircraft.json",
+  "_transition_level": "Lowest flight level (90 = FL90) and highest altitude in feet. Readbacks say FL090 at or above the transition level and feet below it; the cleared-level list offers flight levels down to the transition level and altitudes from the transition altitude down, nothing in the transition layer between.",
+  "_transition_level_lirf": "Roma: transition altitude 6000 ft (VATITA LIRF briefing); transition level from TopSky's QNH table for LIRF: FL70 with QNH 1013 to 1050 (FL75 from 995, FL80 from 977, FL85 below).",
+  "transition_level": 70,
+  "transition_altitude": 6000,
+  "_qnh": "Altimeter setting in hPa (fixed for now). Clear an aircraft to an altitude (below the transition level) or for the approach with the QNH (descend 6000 ft, QNH 1013 / typed Q or Q1013): without it the crew asks for it and levels off at the transition level. They read back the QNH they were given.",
+  "qnh": 1015,
+  "_hmi_settings": "Optional. Values for the HMI pack's scripts, read with radar.setting(\"name\") (docs/hmi-packs.md); the game itself never reads them, and a pack that does not know a key leaves it alone. Keys starting with _ are notes.",
+  "hmi_settings": {
+    "_stca": "The Italian pack's STCA (hmi/Italian/scripts/stca.luau): regions, each a shape (circle or square by its centre [lat, lon], any or all of shapes; none: everywhere), a floor and a ceiling (flight levels, the ceiling out) and its descriptor; a flight is in the first region listed it is in, and one in no region (below FL30) is in no pair. Roma ACC's own regions are not known yet: Milano's 5 NM descriptors by level band everywhere, no 3 NM area.",
+    "stca": {
+      "_descriptors": "The look-ahead (seconds) and the protection limits of each descriptor: vertical_ft (VerSepConv) and lateral_nm (PlaSepConv) while the two tracks close, vertical_div_ft (VerSepDiv) and lateral_div_nm (PlaSepDiv) while they draw apart. ENAV's descriptors 1 to 4. RVSM is not modelled (every aircraft is RVSM approved): descriptor 3's 800 ft stands for all.",
+      "descriptors": {
+        "1": { "look_ahead_s": 70, "vertical_ft": 800, "vertical_div_ft": 700, "lateral_nm": 3.0, "lateral_div_nm": 3.01 },
+        "2": { "look_ahead_s": 90, "vertical_ft": 800, "vertical_div_ft": 700, "lateral_nm": 5.0, "lateral_div_nm": 4.98 },
+        "3": { "look_ahead_s": 110, "vertical_ft": 800, "vertical_div_ft": 700, "lateral_nm": 5.0, "lateral_div_nm": 4.98 },
+        "4": { "look_ahead_s": 110, "vertical_ft": 1800, "vertical_div_ft": 1700, "lateral_nm": 5.0, "lateral_div_nm": 4.98 }
+      },
+      "regions": [
+        { "name": "1", "descriptor": "2", "floor": 30, "ceiling": 290 },
+        { "name": "2", "descriptor": "3", "floor": 290, "ceiling": 410 },
+        { "name": "3", "descriptor": "4", "floor": 410, "ceiling": 600 }
+      ]
+    }
+  },
+  "_stations": "The stations players hold (the splits), the primary first: arrivals call it unless their spawn names another station. Alone you hold them all; in a multiplayer session (--host / --join) each player logs in as one and may take others (.st), and a station nobody else holds is the primary holder's. Each has a name (what pilots call: every word needs phonemes), an optional frequency (read back after contact, e.g. \"127.350\") and short, how tags show it as the next sector (nxs, up to 6 characters): what tags, menus and multiplayer (--station, .st) know it by. Short names are unique across stations and other_stations; names may repeat (two sectors pilots both call \"Roma Radar\", told apart by their short names and frequencies).",
+  "_area": "Optional split boundary: one or more volumes, each a lines map file of the split's outline (segments of [lat1, lon1, lat2, lon2] joined end to end into closed shapes; relative to this file) with a floor and a ceiling in feet. The floor is part of the volume, the ceiling is not. With areas, a tag's nxs (unless noted by hand) is the first other station whose volume the aircraft's path enters, along the route the system shows (never its heading: a DCT picked in the tag changes it, a vector does not) and to its cleared level; when it enters none, its airport's tower. Where volumes of two stations overlap, the smaller volume (ground area times level band) is its station's there, the one listed first if equal: a box carved out of a bigger split is the box's. To see a split's outline, list its file as a lines map in the sector file.",
+  "_final": "Optional, false if not given: a final approach split (the Directors). Its arrivals' tags never hand back outward: their automatic nxs is another final split their path enters, else the airport's tower, whatever other splits the route crosses; departures are handed on as from any other station. Players' stations only. Here AEM and AWL: final lies outside their boxes.",
+  "stations": [
+    {
+      "name": "Roma Arrivals",
+      "frequency": "131.250",
+      "short": "AEM",
+      "final": true,
+      "area": [
+        {
+          "lines": "maps/LIRF_AEM16L.json",
+          "floor": 4500,
+          "ceiling": 8500
+        },
+        {
+          "lines": "maps/LIRF_AEM16R.json",
+          "floor": 4500,
+          "ceiling": 8500
+        }
+      ]
+    }
+  ],
+  "_other_stations": "Stations the sim plays itself: a tag can be transferred to any station of either list (click the callsign, Transfer), and one transferred here assumes the tag when the pilot is told to contact it (until then the nxs of the controller who transferred it shows its frequency). Fields as in stations; tower: the airport (ICAO) whose tower it is, one tower per airport with an active runway: arrivals to that airport cleared for the approach are sent there next (their automatic nxs), and contact there gets the landing clearance.",
+  "other_stations": [
+    {
+      "name": "Fiume Tower",
+      "frequency": "118.700",
+      "short": "RFT",
+      "tower": "LIRF"
+    },
+    {
+      "name": "Roma Arrivals",
+      "frequency": "127.950",
+      "short": "AET"
+    },
+    {
+      "name": "Roma Arrivals",
+      "frequency": "125.500",
+      "short": "TW1"
+    }
+  ],
+  "_arrivals": "By destination airport (ICAO, one with an active runway): traffic, the file its aircraft are drawn from (callsigns and types, relative to this file; airports may share one, and a callsign in two files must have the same type), and arrivals, a list per STAR leading there: runway, the active runway it lands on (needed only when the STAR leads to several, e.g. LIRF 16L and 16R; ATC changes it in the tag's runway list, flown once told \"expect ILS\"), transition, the approach transition its STAR ends with, by name (its first fix, e.g. \"SUVOK\"; one of the runway's approaches' in the aerodrome file): the STAR's waypoints from that fix on are dropped and the transition's flown, also to another runway it is moved to (that runway's transition of the same name); if not given, the first transition whose first fix the STAR passes, else the STAR as published; one transition per STAR, per_hour arrivals (0: none for now), at altitude (ft). spawns: where they appear, one picked at random each time: fix is any fix of cops.json (add one there to appear off the STAR), inbound the STAR fix they head for first (the STAR's first fix if not given), station the one they call first (of stations, by its short name, or by its name when no other station has it; the primary if not given). They are transferred to it (and call it) a random distance between min_nm and max_nm before reaching the inbound fix (straight away when they appear closer than that); when fix and inbound are the same, after flying that distance along the STAR. Until then they are on another frequency and do not answer. e.g. { \"fix\": \"ALAXI\", \"min_nm\": 5, \"max_nm\": 10, \"station\": \"Napoli Radar\" }. expect: true if the crews were already told to expect the approach before reaching you; false and you must tell them (EI / expect ILS approach, ER / expect RNP approach) before clearing them, or they answer that they were not told to expect an approach.",
+  "_from": "Per arrival, optional: the station the sim plays (other_stations, by its short name) that has the tag of a new arrival. Until the arrival reaches its transfer point (min_nm to max_nm) the tag is that station's, locked (nobody can assume it), with the spawn's station as its next sector (shown in the inbound colour to whoever holds it); then that station transfers the tag to the spawn's station and the pilot calls it a few seconds later. Without from, the tag is simply incoming to the spawn's station.",
+  "_first_call": "Per arrival, optional: how its pilots first call. callsign_only: true makes the first call the callsign alone (the controller then asks for the rest); default false. star_name: false leaves the STAR's name out of the first call (\"ITY1232, FL120, expecting ILS runway 24\"); default true. Both apply to a first call made straight away and to the call after the centre's transfer.",
+  "_wake_categories": "In every arrival (per STAR) and departure stream, and optionally a SID object of a stream: the wake categories (L, M, H, J; from aircraft.json) that may spawn there, e.g. [\"M\", \"H\"]. Empty: no filter. A SID's own list, if not empty, replaces its stream's. A list that leaves no aircraft of the traffic file is a start-up error.",
+  "arrivals": {
+    "LIRF": {
+      "traffic": "traffic/traffic_LIRF.json",
+      "arrivals": [
+        {
+          "star": "XIBIL3A",
+          "wake_categories": [],
+          "callsign_only": true,
+          "star_name": false,
+          "transition": "SUVOK",
+          "runway": "16L",
+          "from": "TW1",
+          "per_hour": 7,
+          "spawns": [
+            {
+              "fix": "GIXOM",
+              "inbound": "USIRU",
+              "min_nm": 5,
+              "max_nm": 10,
+              "station": "AEM"
+            }
+          ],
+          "altitude": 8000,
+          "expect": true
+        },
+        {
+          "star": "VALMA3A",
+          "wake_categories": [],
+          "callsign_only": true,
+          "star_name": false,
+          "transition": "SUVOK",
+          "runway": "16L",
+          "from": "TW1",
+          "per_hour": 7,
+          "spawns": [
+            {
+              "fix": "BITNI",
+              "inbound": "GIPAP",
+              "min_nm": 10,
+              "max_nm": 15,
+              "station": "AEM"
+            }
+          ],
+          "altitude": 7000,
+          "expect": true
+        },
+        {
+          "star": "RITEB4A",
+          "wake_categories": [],
+          "callsign_only": true,
+          "star_name": false,
+          "transition": "EXAMA",
+          "runway": "16L",
+          "from": "AET",
+          "per_hour": 7,
+          "spawns": [
+            {
+              "fix": "LIGBU",
+              "inbound": "ESALU",
+              "min_nm": 4,
+              "max_nm": 7,
+              "station": "AEM"
+            }
+          ],
+          "altitude": 7000,
+          "expect": true
+        },
+        {
+          "star": "LAT3A",
+          "wake_categories": [],
+          "callsign_only": true,
+          "star_name": false,
+          "transition": "EXAMA",
+          "runway": "16L",
+          "from": "AET",
+          "per_hour": 7,
+          "spawns": [
+            {
+              "fix": "RMC",
+              "inbound": "TUVEL",
+              "min_nm": 4,
+              "max_nm": 8,
+              "station": "AEM"
+            }
+          ],
+          "altitude": 6000,
+          "expect": true
+        }
+      ]
+    }
+  },
+  "_voices": "Pilot voices: each new aircraft gets a random one, a different one while any are free. Kokoro-82M (hexgrad, Apache 2.0) in voices/kokoro, next to the exe (or in the project folder for a dev build): a name is one of its English voices, voices/<name>.bin; af_ and am_ are American (female, male), bf_ and bm_ British. Leave out any you do not like: af_nicole whispers, so it is not listed. Kokoro grades its voices (VOICES.md on its model page): best af_heart, af_bella, then bf_emma, af_nicole; am_adam, am_santa, af_jessica, af_river, bf_alice, bf_lily, bm_daniel, bm_lewis and most other am_ voices are graded D or lower.",
+  "voices": [
+    "af_alloy",
+    "af_aoede",
+    "af_bella",
+    "af_heart",
+    "af_jessica",
+    "af_kore",
+    "af_nova",
+    "af_river",
+    "af_sarah",
+    "af_sky",
+    "am_adam",
+    "am_echo",
+    "am_eric",
+    "am_fenrir",
+    "am_liam",
+    "am_michael",
+    "am_onyx",
+    "am_puck",
+    "am_santa",
+    "bf_alice",
+    "bf_emma",
+    "bf_isabella",
+    "bf_lily",
+    "bm_daniel",
+    "bm_fable",
+    "bm_george",
+    "bm_lewis"
+  ]
+}
