@@ -24,7 +24,7 @@
   "qnh": 1015,
   "_hmi_settings": "Optional. Values for the HMI pack's scripts, read with radar.setting(\"name\") (docs/hmi-packs.md); the game itself never reads them, and a pack that does not know a key leaves it alone. Keys starting with _ are notes.",
   "hmi_settings": {
-    "_stca": "The Italian pack's STCA (hmi/Italian/scripts/stca.luau): regions, each a shape (circle or square by its centre [lat, lon], any or all of shapes; none: everywhere), a floor and a ceiling (flight levels, the ceiling out) and its descriptor; a flight is in the first region listed it is in, and one in no region (below FL30) is in no pair. Roma ACC's own regions are not known yet: Milano's 5 NM descriptors by level band everywhere, no 3 NM area.",
+    "_stca": "The Italian pack's STCA (hmi/Italian/scripts/stca.luau): regions, each a shape (circle or square by its centre [lat, lon], any or all of shapes; none: everywhere), a floor and a ceiling (flight levels, the ceiling out) and its descriptor; a flight is in the first region listed it is in, and one in no region (below FL30) is in no pair. Roma ACC's: region 0, where the 3 NM minimum applies (a 60 NM circle around the OST VOR, below FL195), descriptor 1; then Milano's 5 NM descriptors by level band everywhere (Roma's own are not known yet).",
     "stca": {
       "_descriptors": "The look-ahead (seconds) and the protection limits of each descriptor: vertical_ft (VerSepConv) and lateral_nm (PlaSepConv) while the two tracks close, vertical_div_ft (VerSepDiv) and lateral_div_nm (PlaSepDiv) while they draw apart. ENAV's descriptors 1 to 4. RVSM is not modelled (every aircraft is RVSM approved): descriptor 3's 800 ft stands for all.",
       "descriptors": {
@@ -34,6 +34,7 @@
         "4": { "look_ahead_s": 110, "vertical_ft": 1800, "vertical_div_ft": 1700, "lateral_nm": 5.0, "lateral_div_nm": 4.98 }
       },
       "regions": [
+        { "name": "0", "descriptor": "1", "floor": 30, "ceiling": 195, "shape": { "circle": [41.803778, 12.237528], "radius_nm": 60 } },
         { "name": "1", "descriptor": "2", "floor": 30, "ceiling": 290 },
         { "name": "2", "descriptor": "3", "floor": 290, "ceiling": 410 },
         { "name": "3", "descriptor": "4", "floor": 410, "ceiling": 600 }

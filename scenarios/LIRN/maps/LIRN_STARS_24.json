@@ -1,7 +1,7 @@
 {
   "_comment": "Procedure map (display only: STARs, SIDs). lines: each a list of fixes joined in order. fixes: every fix is drawn with its symbol (triangle, square or diamond), whether or not a line uses it; text: true shows its name (placed on the side of the fix where it crosses the fewest lines), false only the symbol. A fix is drawn where cops.json places it: each must be in it.",
   "_min_zoom": "Optional min_zoom, in NM: the map is shown only while the view's range (centre to the nearest edge) is at most this, the same in every sector. A number for the whole map, or { \"lines\": 60, \"fixes\": 30 } for the lines and the fixes (either may be left out: always shown). Type .z to see the current range.",
-  "min_zoom": { "fixes": 68 },
+  "_min_zoom_off": { "fixes": 68 },
   "lines": [
     ["ALAXI", "RN901", "PAZUB", "RN671", "RN664", "UCCOV", "ALDAF", "KUFED", "PALCU", "RN727", "BENTO"],
     ["EKTOL", "RN777", "RN767", "OTAFI", "CERCO", "ANZOM", "ENZEP", "RN727", "BENTO"],
