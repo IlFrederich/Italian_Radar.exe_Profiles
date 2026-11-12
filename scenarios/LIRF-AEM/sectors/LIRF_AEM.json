@@ -1,0 +1,20 @@
+{
+  "_comment": "Radar screen for Roma Approach, Fiumicino, runways 16L/16R (south configuration). Maps can be switched on and off by typing maps.<name> and Enter, or with their key (F1-F12, NUM0-NUM9 or Alt+ a letter or digit); several maps may share a name or a key and then switch together. Paths are relative to this file. Every map file (lines, text or proc) may give a min_zoom in NM: the map is shown only while the view's range (centre to the nearest edge, .z shows it) is at most this. Kind proc draws procedures (STARs, SIDs): lines of fixes and the fixes, whose names are placed clear of the lines; its files may give one min_zoom for the lines and one for the fixes. Kind ils (airport, runway, length_nm) draws a runway and its extended centreline; kind runway (airport, runway) the runway alone.",
+  "name": "LIRF_AEM_APP",
+  "center": { "lat": 41.95, "lon": 12.2 },
+  "range_nm": 40,
+  "radar": { "name": "Central Italy", "lat": 42.45, "lon": 12.85, "rotation_s": 4.0 },
+  "_aerodromes": "Aerodrome files (runways and approaches), relative to this file.",
+  "aerodromes": ["../aerodromes/LIRF_AEM.json"],
+  "_style": "Every map says what it is, its style: coast, mva, mva_labels, procedure, ils, runway, airspace, sector_boundary or text. The HMI pack the player chose gives a colour per style (its colors.json, \"maps\"), which wins over the map's own color (and line_color); a style the pack leaves out keeps the map's own. Here: kind ils is ils, runway is runway, proc is procedure (the holds too); the MVA labels are mva_labels, other text maps text; the coastline is coast, the MVA lines mva, a sector or split outline sector_boundary, CTRs, ATZs, CTAs, TMAs and every NODE map airspace.",
+  "maps": [
+    { "name": "COAST",      "kind": "lines", "style": "coast", "file": "../maps/coastline.json",         "color": "#3e3a34", "active": true,  "key": "Alt+1" },
+    { "name": "MVAR",       "kind": "lines", "style": "mva", "file": "../maps/LIRR_MVA.json",          "color": "#4b4b4b", "active": true,  "key": "Alt+4" },
+    { "name": "MVARLABELS", "kind": "text",  "style": "mva_labels", "file": "../maps/LIRR_MVA_labels.json",   "color": "#7D7D7D", "active": true,  "key": "Alt+4" },
+    { "name": "STARS16",    "kind": "proc", "style": "procedure", "file": "../maps/LIRF_STARS_16.json",     "color": "#868686", "line_color": "#868686", "active": true, "key": "Alt+3" },
+    { "name": "ILS16L",     "kind": "ils",   "style": "ils", "airport": "LIRF", "runway": "16L", "length_nm": 25, "color": "#868686", "line_color": "#868686", "active": true, "key": "Alt+2" },
+    { "name": "ILS16R",     "kind": "ils",   "style": "ils", "airport": "LIRF", "runway": "16R", "length_nm": 25, "color": "#868686", "line_color": "#868686", "active": true, "key": "Alt+2" },
+    { "name": "DIR16L",     "kind": "lines", "style": "sector_boundary", "file": "../maps/LIRF_AEM16L.json",       "color": "#E6E689", "active": false,  "key": "Alt+5" },
+    { "name": "DIR16R",     "kind": "lines", "style": "sector_boundary", "file": "../maps/LIRF_AEM16R.json",       "color": "#E6E689", "active": false,  "key": "Alt+5" }
+  ]
+}
