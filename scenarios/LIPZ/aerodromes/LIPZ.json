@@ -1,0 +1,50 @@
+{
+  "icao": "LIPZ",
+  "name": "Venezia Marco Polo",
+  "elevation_ft": 7,
+  "magnetic_variation": 4.0,
+  "runways": [
+    {
+      "ends": [
+        {
+          "name": "04L",
+          "lat": 45.495433,
+          "lon": 12.335914
+        },
+        {
+          "name": "22R",
+          "lat": 45.513706,
+          "lon": 12.359406
+        }
+      ]
+    },
+    {
+      "ends": [
+        {
+          "name": "04R",
+          "lat": 45.494128,
+          "lon": 12.337719,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": 3000,
+          "approaches": [
+            {
+              "type": "ILS",
+              "letter": "Z",
+              "transitions": [
+                ["LAREN/4000", "KIZAF/3000", "FF04R/3000"]
+              ],
+            "go_around": {"station": "SE0", "altitude_ft": 5000, "route": ["PZ702/200-", "PZ703/200-", "AKADO/A5000/210-"], "hold": true}
+            }
+          ]
+        },
+        {
+          "name": "22L",
+          "lat": 45.516156,
+          "lon": 12.366047,
+          "glide_slope_deg": null,
+          "intercept_altitude_ft": null
+        }
+      ]
+    }
+  ]
+}

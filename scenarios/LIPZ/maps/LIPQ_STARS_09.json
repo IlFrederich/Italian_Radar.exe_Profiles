@@ -1,0 +1,89 @@
+{
+    "_min_zoom": {
+        "fixes": 40,
+        "lines": 96
+    },
+    "lines": [
+        [
+            "CHI",
+            "TULIK",
+            "ROSKA",
+            "PQ403",
+            "PQ402",
+            "PQ401",
+            "LEIRA"
+        ],
+        [
+            "RIFEN",
+            "RCH",
+            "ELPEZ",
+            "LEIRA"
+        ],
+        [
+            "LUPIN",
+            "PQ409",
+            "RCH",
+            "ELPEZ",
+            "LEIRA"
+        ],
+        [
+            "NIORR",
+            "ELPEZ",
+            "LEIRA"
+        ]
+    ],
+    "fixes": {
+        "CHI": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "TULIK": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "ROSKA": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PQ403": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PQ402": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PQ401": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "LEIRA": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "RIFEN": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "RCH": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "ELPEZ": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "LUPIN": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PQ409": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "NIORR": {
+            "symbol": "triangle",
+            "text": true
+        }
+    }
+}

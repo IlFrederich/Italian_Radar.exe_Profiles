@@ -1,0 +1,131 @@
+{
+    "_min_zoom": {
+        "fixes": 40,
+        "lines": 96
+    },
+    "lines": [
+        [
+            "ALBET",
+            "PZ768",
+            "PZ760",
+            "PZ755",
+            "PZ750",
+            "PZ745",
+            "PZ740",
+            "PZ735",
+            "PZ730",
+            "PZ725"
+        ],
+        [
+            "BASOG",
+            "PZ862",
+            "PZ855",
+            "PZ850",
+            "PZ845",
+            "PZ840",
+            "PZ735",
+            "PZ730",
+            "PZ725"
+        ],
+        [
+            "OTGIG",
+            "PZ655",
+            "PZ850",
+            "PZ845",
+            "PZ840",
+            "PZ735",
+            "PZ730",
+            "PZ725"
+        ]
+    ],
+    "fixes": {
+        "AKADO": {
+            "symbol": "triangle",
+            "text": false
+        },
+        "ALBET": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "BASOG": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "KIZAF": {
+            "symbol": "triangle",
+            "text": false
+        },
+        "LAREN": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "OTGIG": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PZ655": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PZ704": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PZ725": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PZ730": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PZ735": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PZ740": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PZ745": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PZ750": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PZ755": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PZ760": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PZ768": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PZ840": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PZ845": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PZ850": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PZ855": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PZ862": {
+            "symbol": "triangle",
+            "text": true
+        }
+    }
+}
