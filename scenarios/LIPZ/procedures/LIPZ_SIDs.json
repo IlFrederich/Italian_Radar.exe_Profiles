@@ -1,0 +1,61 @@
+{
+  "_note": "SIDs transcribed from the Lido VCE-LIPZ RNAV SIDs charts (RWYs 04L/R South, and RWYs 04L/R North filtered to VIC9X and ROKIB9X). A fix can carry restrictions written as a STAR's, \"SOSAK/A3000\" (at or above), \"SOSAK/B3000\" (at or below) or \"SOSAK/A3000/220-\" (at or above, and 220 kt or less): an at-or-above or at-or-below level holds the climb until the fix is passed; the departure stream or its `sids` entry gives the level. Altitudes are marked A when the chart shows the bar below the value, B when the bar is above it. The 9X routes include the fixes the chart shares with runway 7L (PZ488, PZ489). The 9X departures may be authorised only when no intense military traffic is present within the Treviso CTR (chart note). The 7L-only parts of the charts are not included. Community data of unknown licence: replace from the AIP before a sale (docs/before-a-sale.md). Each SID names its runway(s); simulation.json's `sids` lists the files and a `departures` stream lists the SIDs it flies.",
+  "airport": "LIPZ",
+  "sids": [
+    {
+      "name": "AKADO7L",
+      "runway": ["04L", "04R"],
+      "fixes": [
+        "PZ488/A750/200-",
+        "PZ489/A3400/200-",
+        "AKADO/A10000"
+      ]
+    },
+    {
+      "name": "CHI7L",
+      "runway": ["04L", "04R"],
+      "fixes": [
+        "PZ488/A750/200-",
+        "PZ489/A3400/200-",
+        "AKADO/A10000",
+        "CHI/A6000"
+      ]
+    },
+    {
+      "name": "ROSKA8L",
+      "runway": ["04L", "04R"],
+      "fixes": [
+        "PZ488/A750/200-",
+        "PZ489/A3400/200-",
+        "PZ497/A5000",
+        "ROSKA/A9000"
+      ]
+    },
+    {
+      "name": "ROKIB9X",
+      "runway": ["04L", "04R"],
+      "fixes": [
+        "PZ488/A750/200-",
+        "PZ489/A3400/200-",
+        "PZ490/A4000/200-",
+        "PZ481/A10000",
+        "PZ484",
+        "ARLUK/A11000",
+        "PZ485/A13000",
+        "ROKIB/A14000"
+      ]
+    },
+    {
+      "name": "VIC9X",
+      "runway": ["04L", "04R"],
+      "fixes": [
+        "PZ488/A750/200-",
+        "PZ489/A3400/200-",
+        "PZ490/A4000/200-",
+        "PZ481/A10000",
+        "PZ484",
+        "VIC/A12000"
+      ]
+    }
+  ]
+}

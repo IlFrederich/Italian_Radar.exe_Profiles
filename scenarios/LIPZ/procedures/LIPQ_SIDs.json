@@ -1,0 +1,51 @@
+{
+  "_note": "SIDs transcribed from the Lido TRS-LIPQ RNAV SIDs RWY 09 chart. A fix can carry restrictions written as a STAR's, \"SOSAK/A3000\" (at or above), \"SOSAK/B3000\" (at or below) or \"SOSAK/A3000/220-\" (at or above, and 220 kt or less): an at-or-above or at-or-below level holds the climb until the fix is passed; the departure stream or its `sids` entry gives the level. Altitudes are marked A when the chart shows the bar below the value, B when the bar is above it. The chart's climb boxes at RCH (FL90 for CHI 1G and ROSKA 6E, FL75 for RCH 1G and RIFEN 1G) are not written on the fixes; apply them from the chart or the AIP. Community data of unknown licence: replace from the AIP before a sale (docs/before-a-sale.md). Each SID names its runway(s); simulation.json's `sids` lists the files and a `departures` stream lists the SIDs it flies.",
+  "airport": "LIPQ",
+  "sids": [
+    {
+      "name": "LUPIN1M",
+      "runway": "09",
+      "fixes": [
+        "ELPEZ/A7500",
+        "LUPIN/A10500"
+      ]
+    },
+    {
+      "name": "RCH1G",
+      "runway": "09",
+      "fixes": [
+        "ELPEZ/A5000",
+        "RCH/A7500"
+      ]
+    },
+    {
+      "name": "RIFEN1G",
+      "runway": "09",
+      "fixes": [
+        "ELPEZ/A5000",
+        "RCH",
+        "RIFEN/A8500"
+      ]
+    },
+    {
+      "name": "CHI1G",
+      "runway": "09",
+      "fixes": [
+        "ELPEZ/A5000",
+        "IPINO",
+        "OSLOP",
+        "CHI"
+      ]
+    },
+    {
+      "name": "ROSKA6E",
+      "runway": "09",
+      "fixes": [
+        "ELPEZ/A5000",
+        "IPINO",
+        "OSLOP",
+        "ROSKA/A11000/B21000"
+      ]
+    }
+  ]
+}

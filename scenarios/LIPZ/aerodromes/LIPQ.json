@@ -1,0 +1,36 @@
+{
+  "icao": "LIPQ",
+  "name": "Ronchi dei Legionari",
+  "elevation_ft": 7,
+  "magnetic_variation": 4.0,
+  "runways": [
+    {
+      "ends": [
+        {
+          "name": "09",
+          "lat": 45.827953,
+          "lon": 13.449925,
+          "glide_slope_deg": 3,
+          "intercept_altitude_ft": 3000,
+          "approaches": [
+            {
+              "type": "ILS",
+              "letter": "Z",
+              "transitions": [
+                ["LEIRA/2230"]
+              ],
+            "go_around": {"station": "CE0", "altitude_ft": 3000, "route": ["NIORR/3000"], "hold": true}
+            }
+          ]
+        },
+        {
+          "name": "27",
+          "lat": 45.827764,
+          "lon": 13.485969,
+          "glide_slope_deg": null,
+          "intercept_altitude_ft": null
+        }
+      ]
+    }
+  ]
+}

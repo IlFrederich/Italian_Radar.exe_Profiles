@@ -1,0 +1,371 @@
+{
+  "_comment": "Start with: radar simulation.json. Paths are relative to this file.",
+  "sector": "sectors/LIPP.json",
+  "airlines": "../../shared/airlines.json",
+  "_pronunciations": "How controllers say fix names (shared by every simulation): speech recognition matches what it heard to the sector's fixes by their names and these spellings. Optional; without it a fix is heard as its name.",
+  "pronunciations": "../../shared/pronunciations.json",
+  "_cops": "Every fix's position (shared by every simulation): the procedures, approach transitions, STAR maps and spawns name their fixes, placed by this file.",
+  "cops": "../../shared/cops.json",
+  "_procedures": "One procedures file per aerodrome (or a single file): each names its airport, and each of its STARs is flown to the active runways it names (active_runways; every one of its airport if it names none; a STAR naming no runway in use is left out), ending with that runway's approach transition.",
+  "procedures": [
+    "procedures/LIPZ_RWY04R_STARs.json",
+    "procedures/LIPQ_RWY09_STARs.json"
+  ],
+  "_active_runways": "The runways in use at each airport of the sector's aerodromes, one or more per airport (LIRF 16L and 16R), for landing or departing; the scenario's choice, not the map's (a sector file with active_runways is an error): each arrival lands on its STAR's runway and flies that runway's approach; ATC can move it to another active runway at the same airport (the tag's runway list, rwy: the route shown follows; the aircraft flies it once told \"expect ILS\"; typed EI16R moves the runway flown alone). The first is the screen's (bearing lines are magnetic there).",
+  "active_runways": [
+    {
+      "airport": "LIPZ",
+      "runway": "04R"
+    },
+    {
+      "airport": "LIPQ",
+      "runway": "09"
+    }
+  ],
+  "settings": "settings/settings.json",
+  "_aircraft": "Performance of each aircraft type the traffic flies: speeds, climb and descent rates.",
+  "aircraft": "../../shared/aircraft.json",
+  "_transition_level": "Lowest flight level (90 = FL90) and highest altitude in feet. Readbacks say FL090 at or above the transition level and feet below it; the cleared-level list offers flight levels down to the transition level and altitudes from the transition altitude down, nothing in the transition layer between.",
+  "transition_level": 70,
+  "transition_altitude": 6000,
+  "_qnh": "Altimeter setting in hPa (fixed for now). Clear an aircraft to an altitude (below the transition level) or for the approach with the QNH (descend 6000 ft, QNH 1013 / typed Q or Q1013): without it the crew asks for it and levels off at the transition level. They read back the QNH they were given.",
+  "qnh": 1015,
+  "_stations": "The stations players hold (the splits), the primary first: arrivals call it unless their spawn names another station. Alone you hold them all; in a multiplayer session (--host / --join) each player logs in as one and may take others (.st), and a station nobody else holds is the primary holder's. Each has a name (what pilots call: every word needs phonemes), an optional frequency (read back after contact, e.g. \"127.350\") and short, how tags show it as the next sector (nxs, up to 6 characters): what tags, menus and multiplayer (--station, .st) know it by. Short names are unique across stations and other_stations; names may repeat (two sectors pilots both call \"Roma Radar\", told apart by their short names and frequencies).",
+  "_area": "Optional split boundary: one or more volumes, each a lines map file of the split's outline (segments of [lat1, lon1, lat2, lon2] joined end to end into closed shapes; relative to this file) with a floor and a ceiling in feet. The floor is part of the volume, the ceiling is not. With areas, a tag's nxs (unless noted by hand) is the first other station whose volume the aircraft's path enters, along the route the system shows (never its heading: a DCT picked in the tag changes it, a vector does not) and to its cleared level; when it enters none, its airport's tower. Where volumes of two stations overlap, the smaller volume (ground area times level band) is its station's there, the one listed first if equal: a box carved out of a bigger split is the box's. To see a split's outline, list its file as a lines map in the sector file.",
+  "stations": [
+    {
+      "name": "Padova Radar",
+      "frequency": "118.900",
+      "short": "SE0",
+      "area": [
+        {
+          "lines": "maps/LIPZ_SE0.json",
+          "floor": 0,
+          "ceiling": 13500
+        }
+      ]
+    },
+    {
+      "name": "Padova Radar",
+      "frequency": "119.175",
+      "short": "CE0",
+      "area": [
+        {
+          "lines": "maps/LIPQ_CE0.json",
+          "floor": 0,
+          "ceiling": 13500
+        }
+      ]
+    }
+  ],
+  "_other_stations": "Stations the sim plays itself: a tag can be transferred to any station of either list (click the callsign, Transfer), and one transferred here assumes the tag when the pilot is told to contact it (until then the nxs of the controller who transferred it shows its frequency). Fields as in stations; tower: the airport (ICAO) whose tower it is, one tower per airport with an active runway: arrivals to that airport cleared for the approach are sent there next (their automatic nxs), and contact there gets the landing clearance.",
+  "other_stations": [
+    {
+      "name": "Venezia Tower",
+      "frequency": "120.200",
+      "short": "PZT",
+      "tower": "LIPZ"
+    },
+    {
+      "name": "Ronchi Tower",
+      "frequency": "119.175",
+      "short": "PQT",
+      "tower": "LIPQ"
+    },
+    {
+      "name": "Padova Radar",
+      "short": "CW3",
+      "frequency": "125.485"
+    },
+    {
+      "name": "Padova Radar",
+      "short": "CE1",
+      "frequency": "120.725"
+    },
+    {
+      "name": "Ljubljana Radar",
+      "short": "LJLA",
+      "frequency": "128.880"
+    }
+  ],
+  "_arrivals": "By destination airport (ICAO, one with an active runway): traffic, the file its aircraft are drawn from (callsigns and types, relative to this file; airports may share one, and a callsign in two files must have the same type), and arrivals, a list per STAR leading there: runway, the active runway it lands on (needed only when the STAR leads to several, e.g. LIRF 16L and 16R; ATC changes it in the tag's runway list, flown once told \"expect ILS\"), transition, the approach transition its STAR ends with, by name (its first fix, e.g. \"SUVOK\"; one of the runway's approaches' in the aerodrome file): the STAR's waypoints from that fix on are dropped and the transition's flown, also to another runway it is moved to (that runway's transition of the same name); if not given, the first transition whose first fix the STAR passes, else the STAR as published; one transition per STAR, per_hour arrivals (0: none for now), at altitude (ft). spawns: where they appear, one picked at random each time: fix is any fix of cops.json (add one there to appear off the STAR), inbound the STAR fix they head for first (the STAR's first fix if not given), station the one they call first (of stations, by its short name, or by its name when no other station has it; the primary if not given). They are transferred to it (and call it) a random distance between min_nm and max_nm before reaching the inbound fix (straight away when they appear closer than that); when fix and inbound are the same, after flying that distance along the STAR. Until then they are on another frequency and do not answer. e.g. { \"fix\": \"ALAXI\", \"min_nm\": 5, \"max_nm\": 10, \"station\": \"Napoli Radar\" }. expect: true if the crews were already told to expect the approach before reaching you; false and you must tell them (EI / expect ILS approach, ER / expect RNP approach) before clearing them, or they answer that they were not told to expect an approach.",
+  "_from": "Per arrival, optional: the station the sim plays (other_stations, by its short name) that has the tag of a new arrival. Until the arrival reaches its transfer point (min_nm to max_nm) the tag is that station's, locked (nobody can assume it), with the spawn's station as its next sector (shown in the inbound colour to whoever holds it); then that station transfers the tag to the spawn's station and the pilot calls it a few seconds later. Without from, the tag is simply incoming to the spawn's station.",
+  "_first_call": "Per arrival, optional: how its pilots first call. callsign_only: true makes the first call the callsign alone (the controller then asks for the rest); default false. star_name: false leaves the STAR's name out of the first call (\"ITY1232, FL120, expecting ILS runway 24\"); default true. Both apply to a first call made straight away and to the call after the centre's transfer.",
+  "_transfer_sound": "Optional: a WAV file (16-bit PCM or 32-bit float), relative to this file, played whenever a tag starts being transferred to a station you hold (not between two of yours), e.g. \"transfer_sound\": \"sounds/transfer.wav\". A host sends it to the players who join.",
+  "arrivals": {
+    "LIPZ": {
+      "traffic": "traffic/traffic_LIPZ.json",
+      "arrivals": [
+        {
+          "star": "ALBET3E",
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "LAREN",
+          "from": "CW3",
+          "per_hour": 8,
+          "spawns": [
+            {
+              "fix": "UPXUF",
+              "inbound": "ALBET",
+              "min_nm": 10,
+              "max_nm": 15,
+              "station": "SE0"
+            }
+          ],
+          "altitude": 11000,
+          "expect": false
+        },
+        {
+          "star": "OTGIG3E",
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "LAREN",
+          "from": "CW3",
+          "per_hour": 8,
+          "spawns": [
+            {
+              "fix": "NIMUM",
+              "inbound": "OTGIG",
+              "min_nm": 5,
+              "max_nm": 10,
+              "station": "SE0"
+            }
+          ],
+          "altitude": 14000,
+          "expect": false
+        },
+        {
+          "star": "BASOG3E",
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "LAREN",
+          "from": "CE1",
+          "per_hour": 8,
+          "spawns": [
+            {
+              "fix": "ROSKA",
+              "inbound": "BASOG",
+              "min_nm": 5,
+              "max_nm": 10,
+              "station": "SE0"
+            }
+          ],
+          "altitude": 14000,
+          "expect": false
+        }
+      ]
+    },
+    "LIPQ": {
+      "traffic": "traffic/traffic_LIPQ.json",
+      "arrivals": [
+        {
+          "star": "CHI1E",
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "LEIRA",
+          "from": "CE1",
+          "per_hour": 3,
+          "spawns": [
+            {
+              "fix": "GOREP",
+              "inbound": "CHI",
+              "min_nm": 5,
+              "max_nm": 10,
+              "station": "SE0"
+            }
+          ],
+          "altitude": 14000,
+          "expect": false
+        },
+        {
+          "star": "RIFEN1D",
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "LEIRA",
+          "from": "LJLA",
+          "per_hour": 2,
+          "spawns": [
+            {
+              "fix": "OGODI",
+              "inbound": "RIFEN",
+              "min_nm": 5,
+              "max_nm": 10,
+              "station": "CE0"
+            }
+          ],
+          "altitude": 9000,
+          "expect": false
+        },
+        {
+          "star": "LUPIN1D",
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "LEIRA",
+          "from": "LJLA",
+          "per_hour": 2,
+          "spawns": [
+            {
+              "fix": "TIBRO",
+              "inbound": "LUPIN",
+              "min_nm": 10,
+              "max_nm": 15,
+              "station": "CE0"
+            }
+          ],
+          "altitude": 11000,
+          "expect": false
+        },
+        {
+          "star": "NIORR1D",
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "LEIRA",
+          "from": "CE1",
+          "per_hour": 0,
+          "spawns": [
+            {
+              "fix": "NIORR",
+              "inbound": "NIORR",
+              "min_nm": 0,
+              "max_nm": 5,
+              "station": "CE0"
+            }
+          ],
+          "altitude": 7000,
+          "expect": false
+        }
+      ]
+    }
+  },
+  "sids": [
+    "procedures/LIPZ_SIDs.json",
+    "procedures/LIPQ_SIDs.json"
+  ],
+  "departures": {
+    "LIPZ": {
+      "contacts": "SE0",
+      "release": [
+        {
+          "runway": "04R",
+          "min_nm": 4,
+          "blocked_by": [
+            "04R"
+          ]
+        }
+      ],
+      "streams": [
+        {
+          "runway": "04R",
+          "per_hour": 17,
+          "remove_above_ceiling_ft": 3000,
+          "initial_altitude_ft": 4000,
+          "exit_station": "CE1",
+          "sids": [
+            {
+              "name": "AKADO7L",
+              "final_xfl": 130,
+              "then_climb": true,
+              "outbound_to": ["ROTAR"]
+            },
+            {
+              "name": "CHI7L",
+              "final_xfl": 130,
+              "then_climb": true,
+              "outbound_to": ["DIPVO", "BELOV"]
+            },
+            {
+              "name": "ROSKA8L",
+              "final_xfl": 130,
+              "then_climb": true,
+              "outbound_to": ["BARPI"]
+            },
+            {
+              "name": "ROKIB9X",
+              "final_xfl": 100,
+              "then_climb": true,
+              "outbound_to": ["BRENO"]
+            },
+            {
+              "name": "VIC9X",
+              "final_xfl": 100,
+              "then_climb": true,
+              "outbound_to": ["IDREK"]
+            }
+          ]
+        }
+      ]
+    },
+  "LIPQ": {
+    "contacts": "CE0",
+    "release": [
+      {
+        "runway": "09",
+        "min_nm": 7,
+        "blocked_by": [
+          "09"
+        ]
+      }
+    ],
+    "streams": [
+      {
+        "runway": "09",
+        "per_hour": 5,
+        "initial_altitude_ft": 4000,
+        "sids": [
+          {
+            "name": "LUPIN1M",
+            "final_xfl": 120,
+            "then_climb": true,
+            "exit_station": "CE1",
+            "outbound_to": ["URAVA"]
+          },
+          {
+            "name": "RIFEN1G",
+            "final_xfl": 120,
+            "then_climb": true,
+            "exit_station": "LJLA",
+            "outbound_to": ["GIMIX", "KOPRY"]
+          },
+          {
+            "name": "ROSKA6E",
+            "final_xfl": 130,
+            "then_climb": true,
+            "exit_station": "CE1",
+            "outbound_to": ["BELOV", "AGOMO"]
+          }
+        ]
+      }
+    ]
+  }
+},
+  "_voices": "Pilot voices: each new aircraft gets a random one, a different one while any are free. Kokoro-82M (hexgrad, Apache 2.0) in voices/kokoro, next to the exe (or in the project folder for a dev build): a name is one of its English voices, voices/<name>.bin; af_ and am_ are American (female, male), bf_ and bm_ British. Leave out any you do not like: af_nicole whispers, so it is not listed. Kokoro grades its voices (VOICES.md on its model page): best af_heart, af_bella, then bf_emma, af_nicole; am_adam, am_santa, af_jessica, af_river, bf_alice, bf_lily, bm_daniel, bm_lewis and most other am_ voices are graded D or lower.",
+  "voices": [
+    "af_alloy",
+    "af_aoede",
+    "af_bella",
+    "af_heart",
+    "af_jessica",
+    "af_kore",
+    "af_nova",
+    "af_river",
+    "af_sarah",
+    "af_sky",
+    "am_adam",
+    "am_echo",
+    "am_eric",
+    "am_fenrir",
+    "am_liam",
+    "am_michael",
+    "am_onyx",
+    "am_puck",
+    "am_santa",
+    "bf_alice",
+    "bf_emma",
+    "bf_isabella",
+    "bf_lily",
+    "bm_daniel",
+    "bm_fable",
+    "bm_george",
+    "bm_lewis"
+  ]
+}
