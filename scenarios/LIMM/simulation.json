@@ -998,12 +998,6 @@
                 "J"
               ],
               "initial_altitude_ft": 5000,
-              "release": {
-                "min_nm": 2,
-                "blocked_by": [
-                  "35R"
-                ]
-              },
               "outbound_to": [
                 "PIXOS"
               ]
@@ -1019,13 +1013,6 @@
                 "H",
                 "J"
               ],
-              "initial_altitude_ft": 5000,
-              "release": {
-                "min_nm": 3,
-                "blocked_by": [
-                  "35R"
-                ]
-              },
               "outbound_to": [
                 "MALUG",
                 "VIC"
@@ -1043,12 +1030,6 @@
                 "J"
               ],
               "initial_altitude_ft": 5000,
-              "release": {
-                "min_nm": 3,
-                "blocked_by": [
-                  "35R"
-                ]
-              },
               "outbound_to": [
                 "IBUPU"
               ]
@@ -1065,12 +1046,6 @@
                 "J"
               ],
               "initial_altitude_ft": 5000,
-              "release": {
-                "min_nm": 1,
-                "blocked_by": [
-                  "35R"
-                ]
-              },
               "outbound_to": [
                 "EKDIR",
                 "TINKU"
