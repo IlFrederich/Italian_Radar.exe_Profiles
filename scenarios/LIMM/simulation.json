@@ -1149,7 +1149,7 @@
               "exit_station": "WN2",
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "BANKO"
+                "AOSTA"
               ]
             },
             {
@@ -1249,7 +1249,7 @@
               "exit_station": "EN2",
               "initial_altitude_ft": 6000,
               "outbound_to": [
-                "BANKO"
+                "AOSTA"
               ]
             },
             {
