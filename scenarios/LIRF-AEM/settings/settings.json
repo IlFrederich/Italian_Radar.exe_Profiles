@@ -2,7 +2,7 @@
   "_comment": "What is not the look of the radar: push to talk, recording, the speech model, the multiplayer port. Colours, the UI scale, speed vectors, target_owner_color and history_fade are the HMI pack's (hmi\\<pack>\\colors.json and pack.json): one of them left here is an error saying where it went.",
   "_push_to_talk": "Not set here: held to talk is Left Ctrl, unless the launcher's Settings choose another key. A scenario of your own may set \"push_to_talk\" (the launcher's choice still wins): Ctrl (either), LeftCtrl, RightCtrl, Shift, LeftShift, RightShift, Alt, LeftAlt, RightAlt, F1-F12, NUM0-NUM9, Insert, CapsLock or MouseMiddle.",
   "_record_transmissions": "Folder (next to the exe, beside voices and models; in the project folder for a dev build) where your transmissions are saved as a labelled corpus like tests/voice/alex: each WAV, a line in index.jsonl, and an item in corpus-v1.json with what the speech recognition understood (\"checked\": false until you correct it). '' to turn off.",
-  "record_transmissions": "recordings",
+  "record_transmissions": "",
   "_voice_model": "Speech recognition model, a file in the models folder next to the exe. 'auto': ggml-large-v2-atco2-asr-atcosim-q8_0.bin on a GPU with 3.5 GB free, ggml-small.en-atcosim.bin on the CPU. A missing file falls back to the next smaller model; the console and the message log say which model runs where.",
   "voice_model": "auto",
   "_voice_device": "Where speech recognition runs. 'auto': a dedicated GPU with 2 GB free (through Vulkan), else the CPU. 'gpu': any GPU found, even an integrated one. 'cpu': never the GPU (try this if recognition misbehaves with your graphics driver).",
