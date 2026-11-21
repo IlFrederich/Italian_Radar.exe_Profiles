@@ -652,7 +652,7 @@
     "procedures/LIRF_SIDs.json",
     "procedures/LIRA_SIDs.json"
   ],
-  "_departures": "Departures, as in simulation.json. Fiumicino's depart from runway 25 only, which crosses the arrival runways 16L and 16R: its release rule lists them as `crossing`, so a departure waits while an arrival to either is within `crossing_nm` of its threshold. Ciampino's runway 15 is held back by its own arrivals. Fiumicino's call Roma Departures PN1, Ciampino's PS1. No `exit_station` is given yet: out of the APP areas every departure goes to NW1 (the first non-tower of other_stations); give a SID its own `next` (NE1, TS1) for exits another ACC sector takes. No `final_xfl` either: the nxs looks only as high as the level a departure is cleared to.",
+  "_departures": "Departures, as in simulation.json. Fiumicino's depart from runway 25 only, which crosses the arrival runways 16L and 16R: its release rule lists them as `crossing`, so a departure waits while an arrival to either is within `crossing_nm` of its threshold. Ciampino's runway 15 is held back by its own arrivals. Fiumicino's call Roma Departures PN1, Ciampino's PS1. No `exit_station` is given yet: out of the APP areas every departure goes to NW1 (the first non-tower of other_stations); give a SID its own `next` (NE1, TS1) for exits another ACC sector takes. No `final_xfl` either: the nxs looks only as high as the level a departure is cleared to. `outbound_to` (a SID entry's): a list of routes, one picked at random per departure and flown after the SID's last fix, each a list of fixes of cops.json written as a STAR's, restrictions too: `[[\"ROXAN\"], [\"PIDUL/B17000/250-\", \"XIBRI\"]]`.",
   "departures": {
     "LIRF": {
       "contacts": "PN1",
@@ -677,18 +677,18 @@
           "initial_altitude_ft": 4000,
           "remove_above_ceiling_ft": 3000,
           "sids": [
-            { "name": "SOSAK5AxESINO8H", "exit_station": "OV1", "final_xfl": 170, "then_climb":true, "outbound_to": ["ROXAN", "PIDUL"] },
-            { "name": "SOSAK5AxKONUT8A", "exit_station": "OV1", "final_xfl": 230, "then_climb":true, "outbound_to": ["TURMO", "POKAV"] },
-            { "name": "SOSIV5AxSOVAN1E", "exit_station": "NE1", "final_xfl": 240, "then_climb":true, "outbound_to": ["LOMED", "GAVRA", "DIPVO"] },
-            { "name": "XIBRI5AxOKUNO5R", "exit_station": "US2", "final_xfl": 140, "then_climb":true, "outbound_to": ["NUTRO", "INKIM", "ETRIN"] },
-            { "name": "XIBRI5AxSIPRO5R", "exit_station": "US2", "final_xfl": 150, "then_climb":true, "outbound_to": ["SOR", "EKTOL", "AFCAM"]},
-            { "name": "XIBRI5AxTIBER5R", "exit_station": "US2", "final_xfl": 140, "then_climb":true, "outbound_to": ["NIKOL", "TORPO"] },
-            { "name": "XIBRI5AxPEPIX9A", "exit_station": "TS1", "final_xfl": 230, "then_climb":true, "outbound_to": ["VELEX", "RONAB"] },
-            { "name": "XIBRI5AxROTUN8A", "exit_station": "TS1", "final_xfl": 230, "then_climb":true, "outbound_to": ["BEROL"] },
-            { "name": "XIBRI5AxRIFFI9G", "exit_station": "TS1", "final_xfl": 170, "then_climb":true, "outbound_to": ["DELER"] },
-            { "name": "XENOL5AxNEMBO7A", "exit_station": "NW1", "final_xfl": 240, "then_climb":true, "outbound_to": ["DOBIM", "MIRSA"] },
-            { "name": "XENOL5AxPODOX9E", "exit_station": "NW1", "final_xfl": 240, "then_climb":true, "outbound_to": ["DOKAR", "ASKAG"] },
-            { "name": "NENIG5AxGILIO9G", "exit_station": "NW1", "final_xfl": 240, "then_climb":true, "outbound_to": ["EVROG", "JESSY"] }
+            { "name": "SOSAK5AxESINO8H", "exit_station": "OV1", "final_xfl": 170, "then_climb":true, "outbound_to": [["ROXAN"], ["PIDUL"]] },
+            { "name": "SOSAK5AxKONUT8A", "exit_station": "OV1", "final_xfl": 230, "then_climb":true, "outbound_to": [["TURMO"], ["POKAV"]] },
+            { "name": "SOSIV5AxSOVAN1E", "exit_station": "NE1", "final_xfl": 240, "then_climb":true, "outbound_to": [["LOMED"], ["GAVRA"], ["DIPVO"]] },
+            { "name": "XIBRI5AxOKUNO5R", "exit_station": "US2", "final_xfl": 140, "then_climb":true, "outbound_to": [["NUTRO"], ["INKIM"], ["ETRIN"]] },
+            { "name": "XIBRI5AxSIPRO5R", "exit_station": "US2", "final_xfl": 150, "then_climb":true, "outbound_to": [["SOR"], ["EKTOL"], ["AFCAM"]]},
+            { "name": "XIBRI5AxTIBER5R", "exit_station": "US2", "final_xfl": 140, "then_climb":true, "outbound_to": [["NIKOL"], ["TORPO"]] },
+            { "name": "XIBRI5AxPEPIX9A", "exit_station": "TS1", "final_xfl": 230, "then_climb":true, "outbound_to": [["VELEX"], ["RONAB"]] },
+            { "name": "XIBRI5AxROTUN8A", "exit_station": "TS1", "final_xfl": 230, "then_climb":true, "outbound_to": [["BEROL"]] },
+            { "name": "XIBRI5AxRIFFI9G", "exit_station": "TS1", "final_xfl": 170, "then_climb":true, "outbound_to": [["DELER"]] },
+            { "name": "XENOL5AxNEMBO7A", "exit_station": "NW1", "final_xfl": 240, "then_climb":true, "outbound_to": [["DOBIM"], ["MIRSA"]] },
+            { "name": "XENOL5AxPODOX9E", "exit_station": "NW1", "final_xfl": 240, "then_climb":true, "outbound_to": [["DOKAR"], ["ASKAG"]] },
+            { "name": "NENIG5AxGILIO9G", "exit_station": "NW1", "final_xfl": 240, "then_climb":true, "outbound_to": [["EVROG"], ["JESSY"]] }
           ]
         }
       ]
@@ -712,16 +712,16 @@
           "initial_altitude_ft": 5000,
           "remove_above_ceiling_ft": 3000,
           "sids": [
-            { "name": "OST7ZxSOVAN6V", "exit_station": "NE1", "final_xfl": 240, "then_climb":true, "outbound_to": ["LOMED", "GAVRA", "DIPVO"] },
-            { "name": "OST7ZxGILIO6V", "exit_station": "NW1", "final_xfl": 260, "then_climb":true, "outbound_to": ["EVROG", "JESSY"] },
-            { "name": "OST7ZxPODOX6V", "exit_station": "NW1", "final_xfl": 260, "then_climb":true, "outbound_to": ["DOKAR", "ASKAG"] },
-            { "name": "OST7ZxTIBER6S", "exit_station": "US2", "final_xfl": 140, "then_climb":true, "outbound_to": ["NIKOL", "TORPO"] },
-            { "name": "OST7ZxPEMAR6S", "exit_station": "US2", "final_xfl": 140, "then_climb":true, "outbound_to": ["EKMIL", "SUXUB"]},
-            { "name": "OST7ZxESINO6V", "exit_station": "OV1", "final_xfl": 170, "then_climb":true, "outbound_to": ["ROXAN", "PIDUL"] },
-            { "name": "OST7ZxKONUT6V", "exit_station": "OV1", "final_xfl": 240, "then_climb":true, "outbound_to": ["TURMO", "POKAV"] },
-            { "name": "OST7ZxPEPIX6V", "exit_station": "TS1", "final_xfl": 230, "then_climb":true, "outbound_to": ["VELEX", "RONAB"] },
-            { "name": "OST7ZxRIFFI6V", "exit_station": "TS1", "final_xfl": 170, "then_climb":true, "outbound_to": ["DELER"] },
-            { "name": "RATIR7ZxRIFFI6U", "exit_station": "TS1", "final_xfl": 170, "then_climb":true, "outbound_to": ["DELER"] }
+            { "name": "OST7ZxSOVAN6V", "exit_station": "NE1", "final_xfl": 240, "then_climb":true, "outbound_to": [["LOMED"], ["GAVRA"], ["DIPVO"]] },
+            { "name": "OST7ZxGILIO6V", "exit_station": "NW1", "final_xfl": 260, "then_climb":true, "outbound_to": [["EVROG"], ["JESSY"]] },
+            { "name": "OST7ZxPODOX6V", "exit_station": "NW1", "final_xfl": 260, "then_climb":true, "outbound_to": [["DOKAR"], ["ASKAG"]] },
+            { "name": "OST7ZxTIBER6S", "exit_station": "US2", "final_xfl": 140, "then_climb":true, "outbound_to": [["NIKOL"], ["TORPO"]] },
+            { "name": "OST7ZxPEMAR6S", "exit_station": "US2", "final_xfl": 140, "then_climb":true, "outbound_to": [["EKMIL"], ["SUXUB"]]},
+            { "name": "OST7ZxESINO6V", "exit_station": "OV1", "final_xfl": 170, "then_climb":true, "outbound_to": [["ROXAN"], ["PIDUL"]] },
+            { "name": "OST7ZxKONUT6V", "exit_station": "OV1", "final_xfl": 240, "then_climb":true, "outbound_to": [["TURMO"], ["POKAV"]] },
+            { "name": "OST7ZxPEPIX6V", "exit_station": "TS1", "final_xfl": 230, "then_climb":true, "outbound_to": [["VELEX"], ["RONAB"]] },
+            { "name": "OST7ZxRIFFI6V", "exit_station": "TS1", "final_xfl": 170, "then_climb":true, "outbound_to": [["DELER"]] },
+            { "name": "RATIR7ZxRIFFI6U", "exit_station": "TS1", "final_xfl": 170, "then_climb":true, "outbound_to": [["DELER"]] }
           ]
         }
       ]

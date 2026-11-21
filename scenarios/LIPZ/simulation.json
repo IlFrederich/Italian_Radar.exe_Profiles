@@ -30,6 +30,24 @@
   "transition_altitude": 6000,
   "_qnh": "Altimeter setting in hPa (fixed for now). Clear an aircraft to an altitude (below the transition level) or for the approach with the QNH (descend 6000 ft, QNH 1013 / typed Q or Q1013): without it the crew asks for it and levels off at the transition level. They read back the QNH they were given.",
   "qnh": 1015,
+  "hmi_settings": {
+  "_stca": "The Italian pack's STCA (hmi/Italian/scripts/stca.luau): regions, each a shape (circle or square by its centre [lat, lon], any or all of shapes; none: everywhere), a floor and a ceiling (flight levels, the ceiling out) and its descriptor; a flight is in the first region listed it is in, and one in no region (below FL30) is in no pair. Roma ACC's: region 0, where the 3 NM minimum applies (a 60 NM circle around the OST VOR, below FL195), descriptor 1; then Milano's 5 NM descriptors by level band everywhere (Roma's own are not known yet).",
+  "stca": {
+    "_descriptors": "The look-ahead (seconds) and the protection limits of each descriptor: vertical_ft (VerSepConv) and lateral_nm (PlaSepConv) while the two tracks close, vertical_div_ft (VerSepDiv) and lateral_div_nm (PlaSepDiv) while they draw apart. ENAV's descriptors 1 to 4. RVSM is not modelled (every aircraft is RVSM approved): descriptor 3's 800 ft stands for all.",
+    "descriptors": {
+      "1": { "look_ahead_s": 70, "vertical_ft": 800, "vertical_div_ft": 700, "lateral_nm": 3.0, "lateral_div_nm": 3.01 },
+      "2": { "look_ahead_s": 90, "vertical_ft": 800, "vertical_div_ft": 700, "lateral_nm": 5.0, "lateral_div_nm": 4.98 },
+      "3": { "look_ahead_s": 110, "vertical_ft": 800, "vertical_div_ft": 700, "lateral_nm": 5.0, "lateral_div_nm": 4.98 },
+      "4": { "look_ahead_s": 110, "vertical_ft": 1800, "vertical_div_ft": 1700, "lateral_nm": 5.0, "lateral_div_nm": 4.98 }
+    },
+    "regions": [
+      { "name": "0", "descriptor": "1", "floor": 30, "ceiling": 195, "shape": { "circle": [41.803778, 12.237528], "radius_nm": 60 } },
+      { "name": "1", "descriptor": "2", "floor": 30, "ceiling": 290 },
+      { "name": "2", "descriptor": "3", "floor": 290, "ceiling": 410 },
+      { "name": "3", "descriptor": "4", "floor": 410, "ceiling": 600 }
+    ]
+  }
+},
   "_stations": "The stations players hold (the splits), the primary first: arrivals call it unless their spawn names another station. Alone you hold them all; in a multiplayer session (--host / --join) each player logs in as one and may take others (.st), and a station nobody else holds is the primary holder's. Each has a name (what pilots call: every word needs phonemes), an optional frequency (read back after contact, e.g. \"127.350\") and short, how tags show it as the next sector (nxs, up to 6 characters): what tags, menus and multiplayer (--station, .st) know it by. Short names are unique across stations and other_stations; names may repeat (two sectors pilots both call \"Roma Radar\", told apart by their short names and frequencies).",
   "_area": "Optional split boundary: one or more volumes, each a lines map file of the split's outline (segments of [lat1, lon1, lat2, lon2] joined end to end into closed shapes; relative to this file) with a floor and a ceiling in feet. The floor is part of the volume, the ceiling is not. With areas, a tag's nxs (unless noted by hand) is the first other station whose volume the aircraft's path enters, along the route the system shows (never its heading: a DCT picked in the tag changes it, a vector does not) and to its cleared level; when it enters none, its airport's tower. Where volumes of two stations overlap, the smaller volume (ground area times level band) is its station's there, the one listed first if equal: a box carved out of a bigger split is the box's. To see a split's outline, list its file as a lines map in the sector file.",
   "stations": [
@@ -265,31 +283,31 @@
               "name": "AKADO7L",
               "final_xfl": 130,
               "then_climb": true,
-              "outbound_to": ["ROTAR"]
+              "outbound_to": [["ROTAR"]]
             },
             {
               "name": "CHI7L",
               "final_xfl": 130,
               "then_climb": true,
-              "outbound_to": ["DIPVO", "BELOV"]
+              "outbound_to": [["DIPVO"], ["BELOV"]]
             },
             {
               "name": "ROSKA8L",
               "final_xfl": 130,
               "then_climb": true,
-              "outbound_to": ["BARPI"]
+              "outbound_to": [["BARPI"]]
             },
             {
               "name": "ROKIB9X",
               "final_xfl": 100,
               "then_climb": true,
-              "outbound_to": ["BRENO"]
+              "outbound_to": [["BRENO"]]
             },
             {
               "name": "VIC9X",
               "final_xfl": 100,
               "then_climb": true,
-              "outbound_to": ["IDREK"]
+              "outbound_to": [["IDREK"]]
             }
           ]
         }
@@ -317,21 +335,21 @@
             "final_xfl": 120,
             "then_climb": true,
             "exit_station": "CE1",
-            "outbound_to": ["URAVA"]
+            "outbound_to": [["URAVA"]]
           },
           {
             "name": "RIFEN1G",
             "final_xfl": 120,
             "then_climb": true,
             "exit_station": "LJLA",
-            "outbound_to": ["GIMIX", "KOPRY"]
+            "outbound_to": [["GIMIX"], ["KOPRY"]]
           },
           {
             "name": "ROSKA6E",
             "final_xfl": 130,
             "then_climb": true,
             "exit_station": "CE1",
-            "outbound_to": ["BELOV", "AGOMO"]
+            "outbound_to": [["BELOV"], ["AGOMO"]]
           }
         ]
       }

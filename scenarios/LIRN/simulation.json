@@ -324,7 +324,7 @@
     "procedures/LIRN_SIDs.json",
     "procedures/LIRI_SIDs.json"
   ],
-  "_departures": "Departures, by airport (one that has arrivals above too: its traffic file flies them). The sim plays the tower: a departure appears on the runway rolling and takes off, starts its SID at 400 ft, and at 1000 ft above the field the tower transfers its tag to `contacts` (the station the pilot then calls: a short name or a name only one station has; the primary if not given; the old name `station` is an error). `tower`: the short name of the airport's tower in other_stations (default: its tower). `release`: a rule per runway used, checked once, when a departure is about to appear: it waits (retrying every 15 s) while an arrival on a `blocked_by` runway (\"24\", or \"LIRF/16R\" at another airport) is nearer its threshold than `min_nm`, an arrival on a `crossing` runway nearer than `crossing_nm` (default min_nm), or the last departure from it lifted off less than `min_interval_s` ago (default 90). A stream, or a SID entry of `sids`, may give its own `release` (the same keys, without `runway`): a SID's replaces its stream's, and a stream's the airport's for its runway; the airport's is then needed only by what has none of its own. The SID is chosen first and waits for its own rule. `streams`: `per_hour` (0 to 60, scaled by .rate), `initial_altitude_ft` (the level it climbs to, unless the SID's file or its entry in `sids` gives one; optional when every SID has its own, needed without SIDs), `sids` (picked at random; SIDs it names must exist for the runway; each is a name, or `{ \"name\": \"AGNIS8J\", \"contacts\": \"US0\", \"initial_altitude_ft\": 5000 }` for its own station to call and its own level, over `contacts` and the stream's level, and `\"next\": \"NE1\"`, `\"final_xfl\": 150` for its own next station and final level, over the stream's; the pilot's first call never names the SID) or, without SIDs, an `exit` fix (runway heading, then direct to it), and `next`: the station a departure goes to once its path enters no other controller's area (its automatic nxs then; a short name or a name only one station has, not a tower; default: the first station of other_stations that is not a tower), and `final_xfl`: the flight level (190: FL190) it is handed to that station at, optional: its nxs is worked out as if it climbs to it (or to its cleared level, if higher), so it shows the split above it climbs into, not only the area of the level it is cleared to; at least that level. LIRN and LIRI: FL190, the top of US1 (a guess), so US0's departures show US1 next. A departure nobody takes on is removed at the end of its SID; one told to contact a station the sim plays, a little after.",
+  "_departures": "Departures, by airport (one that has arrivals above too: its traffic file flies them). The sim plays the tower: a departure appears on the runway rolling and takes off, starts its SID at 400 ft, and at 1000 ft above the field the tower transfers its tag to `contacts` (the station the pilot then calls: a short name or a name only one station has; the primary if not given; the old name `station` is an error). `tower`: the short name of the airport's tower in other_stations (default: its tower). `release`: a rule per runway used, checked once, when a departure is about to appear: it waits (retrying every 15 s) while an arrival on a `blocked_by` runway (\"24\", or \"LIRF/16R\" at another airport) is nearer its threshold than `min_nm`, an arrival on a `crossing` runway nearer than `crossing_nm` (default min_nm), or the last departure from it lifted off less than `min_interval_s` ago (default 90). A stream, or a SID entry of `sids`, may give its own `release` (the same keys, without `runway`): a SID's replaces its stream's, and a stream's the airport's for its runway; the airport's is then needed only by what has none of its own. The SID is chosen first and waits for its own rule. `streams`: `per_hour` (0 to 60, scaled by .rate), `initial_altitude_ft` (the level it climbs to, unless the SID's file or its entry in `sids` gives one; optional when every SID has its own, needed without SIDs), `sids` (picked at random; SIDs it names must exist for the runway; each is a name, or `{ \"name\": \"AGNIS8J\", \"contacts\": \"US0\", \"initial_altitude_ft\": 5000 }` for its own station to call and its own level, over `contacts` and the stream's level, and `\"next\": \"NE1\"`, `\"final_xfl\": 150` for its own next station and final level, over the stream's; the pilot's first call never names the SID; `outbound_to`: a list of routes, one picked at random per departure and flown after the SID's last fix, each a list of fixes of cops.json written as a STAR's, restrictions too: `[[\"ROXAN\"], [\"PIDUL/B17000/250-\", \"XIBRI\"]]`, an at or at-or-below level holding the climb and a speed binding until its fix is passed) or, without SIDs, an `exit` fix (runway heading, then direct to it), and `next`: the station a departure goes to once its path enters no other controller's area (its automatic nxs then; a short name or a name only one station has, not a tower; default: the first station of other_stations that is not a tower), and `final_xfl`: the flight level (190: FL190) it is handed to that station at, optional: its nxs is worked out as if it climbs to it (or to its cleared level, if higher), so it shows the split above it climbs into, not only the area of the level it is cleared to; at least that level. LIRN and LIRI: FL190, the top of US1 (a guess), so US0's departures show US1 next. A departure nobody takes on is removed at the end of its SID; one told to contact a station the sim plays, a little after.",
   "departures": {
     "LIRN": {
       "contacts": "US0",
@@ -346,19 +346,19 @@
           "initial_altitude_ft": 5000,
           "exit_station": "TS1",
           "sids": [
-            { "name": "VEXUV8G", "final_xfl": 180, "then_climb":true, "outbound_to": ["RIFFI", "NEKPI"] },
-            { "name": "TEA8J", "final_xfl": 180, "then_climb":true, "outbound_to": ["EKMIL", "TIXIR"] },
-            { "name": "SIPRO1N", "final_xfl": 180, "then_climb":true, "outbound_to": ["RMC", "LUNAK"] },
-            { "name": "POLIT7G", "final_xfl": 170, "then_climb":true, "outbound_to": ["NILTO", "INGAB"] },
-            { "name": "PEVIR7G", "final_xfl": 170, "then_climb":true, "outbound_to": ["GIANO"] },
-            { "name": "MALOG8J", "final_xfl": 170, "then_climb":true, "outbound_to": ["BETOT"] },
-            { "name": "ISKIA8J", "final_xfl": 180, "then_climb":true, "outbound_to": ["LAT"] },
-            { "name": "GALTI7G", "final_xfl": 180, "then_climb":true, "outbound_to": ["DOGUS", "ARGIR"] },
-            { "name": "EDOPA7G", "final_xfl": 170, "then_climb":true, "outbound_to": ["BEROL"] },
-            { "name": "DELER7G", "final_xfl": 170, "then_climb":true, "outbound_to": ["AMANO", "NERAR"] },
-            { "name": "BEDPI7G", "final_xfl": 180, "then_climb":true, "outbound_to": ["VELUG", "XOLTA"] },
-            { "name": "ALAXI1N", "final_xfl": 180, "then_climb":true, "outbound_to": ["RAVUX", "KATAR"] },
-            { "name": "AGNIS7G", "final_xfl": 180, "then_climb":true, "outbound_to": ["SOBRI", "ARBUM"] }
+            { "name": "VEXUV8G", "final_xfl": 180, "then_climb":true, "outbound_to": [["RIFFI"], ["NEKPI"]] },
+            { "name": "TEA8J", "final_xfl": 180, "then_climb":true, "outbound_to": [["EKMIL"], ["TIXIR"]] },
+            { "name": "SIPRO1N", "final_xfl": 180, "then_climb":true, "outbound_to": [["RMC"], ["LUNAK"]] },
+            { "name": "POLIT7G", "final_xfl": 170, "then_climb":true, "outbound_to": [["NILTO"], ["INGAB"]] },
+            { "name": "PEVIR7G", "final_xfl": 170, "then_climb":true, "outbound_to": [["GIANO"]] },
+            { "name": "MALOG8J", "final_xfl": 170, "then_climb":true, "outbound_to": [["BETOT"]] },
+            { "name": "ISKIA8J", "final_xfl": 180, "then_climb":true, "outbound_to": [["LAT"]] },
+            { "name": "GALTI7G", "final_xfl": 180, "then_climb":true, "outbound_to": [["DOGUS"], ["ARGIR"]] },
+            { "name": "EDOPA7G", "final_xfl": 170, "then_climb":true, "outbound_to": [["BEROL"]] },
+            { "name": "DELER7G", "final_xfl": 170, "then_climb":true, "outbound_to": [["AMANO"], ["NERAR"]] },
+            { "name": "BEDPI7G", "final_xfl": 180, "then_climb":true, "outbound_to": [["VELUG"], ["XOLTA"]] },
+            { "name": "ALAXI1N", "final_xfl": 180, "then_climb":true, "outbound_to": [["RAVUX"], ["KATAR"]] },
+            { "name": "AGNIS7G", "final_xfl": 180, "then_climb":true, "outbound_to": [["SOBRI"], ["ARBUM"]] }
           ]
         }
       ]
@@ -382,11 +382,11 @@
           "initial_altitude_ft": 5000,
           "final_xfl": 180,
           "sids": [
-            { "name": "VARAL6C", "final_xfl": 170, "then_climb":true, "outbound_to": ["VACCE", "ARBUM"] },
-            { "name": "SOR6C", "final_xfl": 180, "then_climb":true, "outbound_to": ["SIPRO", "EKMOT"] },
-            { "name": "POLIT6C", "final_xfl": 170, "then_climb":true, "outbound_to": ["ULKEN", "NILTO"] },
-            { "name": "AMANO6C", "final_xfl": 170, "then_climb":true, "outbound_to": ["LURON", "VAKOR"] },
-            { "name": "PEVIR6C", "final_xfl": 180, "then_climb":true, "outbound_to": ["ROTUN", "BETOT"] }
+            { "name": "VARAL6C", "final_xfl": 170, "then_climb":true, "outbound_to": [["VACCE"], ["ARBUM"]] },
+            { "name": "SOR6C", "final_xfl": 180, "then_climb":true, "outbound_to": [["SIPRO"], ["EKMOT"]] },
+            { "name": "POLIT6C", "final_xfl": 170, "then_climb":true, "outbound_to": [["ULKEN"], ["NILTO"]] },
+            { "name": "AMANO6C", "final_xfl": 170, "then_climb":true, "outbound_to": [["LURON"], ["VAKOR"]] },
+            { "name": "PEVIR6C", "final_xfl": 180, "then_climb":true, "outbound_to": [["ROTUN"], ["BETOT"]] }
           ]
         }
       ]
