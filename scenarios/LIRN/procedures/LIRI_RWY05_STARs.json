@@ -7,7 +7,7 @@
   {"name": "DIRED2B", "runway": "05", "route": ["DIRED", "RI404/A11000", "RI403/A6000", "RI402/A6000", "RI401/A6000", "GIPOR/A4000", "RI501", "RI502"]},
   {"name": "PEVIR2B", "runway": "05", "route": ["PEVIR", "RI403/A6000", "RI402/A6000", "RI401/A6000", "GIPOR/A4000", "RI501", "RI502"]},
   {"name": "POLIT2B", "runway": "05", "route": ["POLIT", "RI406", "RI402/A6000", "RI401/A6000", "GIPOR/A4000", "RI501", "RI502"]},
-  {"name": "SOR2B", "runway": "05", "route": ["SOR", "RI407/A6000", "RI402/A6000", "RI401/A6000", "GIPOR/A4000", "RI501", "RI502"]},
+  {"name": "SOR2B", "runway": "05", "route": ["MOLUX", "SOR", "RI407/A6000", "RI402/A6000", "RI401/A6000", "GIPOR/A4000", "RI501", "RI502"]},
   {"name": "VARAL2B", "runway": "05", "route": ["VARAL", "RI405/A11000", "RI403/A6000", "RI402/A6000", "RI401/A6000", "GIPOR/A4000", "RI501", "RI502"]}
 ]
 }

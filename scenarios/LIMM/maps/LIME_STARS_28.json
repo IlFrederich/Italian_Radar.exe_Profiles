@@ -23,51 +23,24 @@
             "EKLIB",
             "ME768",
             "ME760",
-            "OBFUL",
-            "OGVON",
-            "ME632",
-            "ME628",
-            "ME624",
-            "ME620",
-            "ME616",
-            "ULVUN",
-            "TIXUM"
+            "OBFUL"
         ],
         [
             "OSKOR",
             "ME760",
-            "OBFUL",
-            "OGVON",
-            "ME632",
-            "ME628",
-            "ME624",
-            "ME620",
-            "ME616",
-            "ULVUN",
-            "TIXUM"
+            "OBFUL"
         ],
         [
             "DIXER",
             "ITVUN",
             "ME740",
-            "ME632",
-            "ME628",
-            "ME624",
-            "ME620",
-            "ME616",
-            "ULVUN",
-            "TIXUM"
+            "ME632"
         ],
         [
             "OSBUL",
             "ATMIP",
             "ME732",
-            "ME628",
-            "ME624",
-            "ME620",
-            "ME616",
-            "ULVUN",
-            "TIXUM"
+            "ME628"
         ]
     ],
     "fixes": {

@@ -1,0 +1,38 @@
+{
+    "_comment": "LIML STARs ATC (display only): entry fixes as triangles, coded MLxxx points as diamonds, other fixes as squares. A fix is drawn where cops.json places it: each must be in it.",
+    "_min_zoom_off": {
+        "fixes": 40,
+        "lines": 96
+    },
+    "lines": [
+        [
+            "ODINA",
+            "ML992",
+            "ML971",
+            "ML966",
+            "ML953"
+        ]
+    ],
+    "fixes": {
+        "ODINA": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "ML992": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ML971": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ML966": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ML953": {
+            "symbol": "diamond",
+            "text": false
+        }
+    }
+}
