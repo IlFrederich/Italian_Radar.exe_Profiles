@@ -21,21 +21,6 @@
             "SOROP"
         ],
         [
-            "ODINA",
-            "ML992",
-            "ML971",
-            "ML966",
-            "ML953",
-            "ML949",
-            "PUKCI",
-            "ML939",
-            "ML933",
-            "ML627",
-            "DIXER",
-            "ML617",
-            "SOROP"
-        ],
-        [
             "LUSIL",
             "ML387",
             "LEGLO",
@@ -46,37 +31,11 @@
             "PUKCI",
             "ML939",
             "ML933",
-            "ML627",
-            "DIXER",
-            "ML617",
-            "SOROP"
+            "ML627"
         ],
         [
             "OSKOR",
-            "LEGLO",
-            "ML371",
-            "TUCOZ",
-            "ML953",
-            "ML949",
-            "PUKCI",
-            "ML939",
-            "ML933",
-            "ML627",
-            "DIXER",
-            "ML617",
-            "SOROP"
-        ],
-        [
-            "TUCOZ",
-            "ML953",
-            "ML949",
-            "PUKCI",
-            "ML939",
-            "ML933",
-            "ML627",
-            "DIXER",
-            "ML617",
-            "SOROP"
+            "LEGLO"
         ],
         [
             "TOP",
@@ -89,73 +48,34 @@
             "ML852",
             "ML845",
             "ML839",
-            "ML627",
-            "DIXER",
-            "ML617",
-            "SOROP"
+            "ML627"
         ],
         [
             "ITCAP",
             "ML571",
-            "ML864",
-            "OLHEC",
-            "ML852",
-            "ML845",
-            "ML839",
-            "ML627",
-            "DIXER",
-            "ML617",
-            "SOROP"
+            "ML864"
         ],
         [
             "IDONA",
             "ML478",
             "AMOXI",
             "ML465",
-            "OLHEC",
-            "ML852",
-            "ML845",
-            "ML839",
-            "ML627",
-            "DIXER",
-            "ML617",
-            "SOROP"
+            "OLHEC"
         ],
         [
             "KALMO",
             "ML278",
-            "AMOXI",
-            "ML465",
-            "OLHEC",
-            "ML852",
-            "ML845",
-            "ML839",
-            "ML627",
-            "DIXER",
-            "ML617",
-            "SOROP"
+            "AMOXI"
         ],
         [
             "KALIK",
             "ML472",
-            "ML465",
-            "OLHEC",
-            "ML852",
-            "ML845",
-            "ML839",
-            "ML627",
-            "DIXER",
-            "ML617",
-            "SOROP"
+            "ML465"
         ]
     ],
     "fixes": {
         "ODINA": {
             "symbol": "triangle",
-            "text": true
-        },
-        "ML992": {
-            "symbol": "diamond",
             "text": true
         },
         "ML786": {
@@ -206,17 +126,9 @@
             "symbol": "square",
             "text": true
         },
-        "ML971": {
-            "symbol": "diamond",
-            "text": true
-        },
-        "ML966": {
-            "symbol": "diamond",
-            "text": true
-        },
         "ML953": {
             "symbol": "diamond",
-            "text": true
+            "text": false
         },
         "ML949": {
             "symbol": "diamond",

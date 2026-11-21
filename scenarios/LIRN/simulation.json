@@ -107,7 +107,7 @@
   "_wake_categories": "In every arrival (per STAR) and departure stream, and optionally a SID object of a stream: the wake categories (L, M, H, J; from aircraft.json) that may spawn there, e.g. [\"M\", \"H\"]. Empty: no filter. A SID's own list, if not empty, replaces its stream's. A list that leaves no aircraft of the traffic file is a start-up error.",
   "_flight_plans": "Optional, shown only (the HMI pack's ADEP, ADES and RFL); nothing flies differently. An arrival (per STAR) may give origins (ICAO codes, one picked at random: its ADEP) and rfl ([300, 380]: a flight level picked between the two, a multiple of 10); a departure stream destinations (its ADES) and rfl. The scenario's own airport is always the other end. Left out: ADEP (or ADES) and RFL empty.",
   "arrivals": {
-    "LIRN": {
+       "LIRN": {
       "traffic": "traffic/traffic_LIRN.json",
       "arrivals": [
         {
@@ -120,10 +120,10 @@
           "per_hour": 4,
           "spawns": [
             {
-              "fix": "ERIKA",
+              "fix": "EKMIL",
               "inbound": "ERIKA",
-              "min_nm": 0,
-              "max_nm": 5,
+              "min_nm": 7,
+              "max_nm": 12,
               "station": "US1"
             }
           ],
@@ -140,9 +140,10 @@
           "per_hour": 5,
           "spawns": [
             {
-              "fix": "ALAXI",
-              "min_nm": 0,
-              "max_nm": 5
+              "fix": "OKDEB",
+              "inbound": "ALAXI",
+              "min_nm": 5,
+              "max_nm": 10
             }
           ],
           "altitude": 19000,
@@ -158,9 +159,10 @@
           "per_hour": 4,
           "spawns": [
             {
-              "fix": "EKTOL",
-              "min_nm": 0,
-              "max_nm": 5
+              "fix": "DOGUS",
+              "inbound": "EKTOL",
+              "min_nm": 5,
+              "max_nm": 10
             }
           ],
           "altitude": 16000,
@@ -176,9 +178,10 @@
           "per_hour": 3,
           "spawns": [
             {
-              "fix": "PNZ",
-              "min_nm": 0,
-              "max_nm": 5
+              "fix": "RIFFI",
+              "inbound": "PNZ",
+              "min_nm": 5,
+              "max_nm": 10
             }
           ],
           "altitude": 19000,
@@ -194,7 +197,8 @@
           "per_hour": 3,
           "spawns": [
             {
-              "fix": "SOR",
+              "fix": "DELER",
+              "inbound": "SOR",
               "min_nm": 0,
               "max_nm": 5
             }
@@ -217,12 +221,13 @@
           "per_hour": 1,
           "spawns": [
             {
-              "fix": "AMANO",
-              "min_nm": 0,
-              "max_nm": 5
+              "fix": "ROSAS",
+              "inbound": "AMANO",
+              "min_nm": 3,
+              "max_nm": 6
             }
           ],
-          "altitude": 19000,
+          "altitude": 18000,
           "expect": false
         },
         {
@@ -235,12 +240,13 @@
           "per_hour": 0,
           "spawns": [
             {
-              "fix": "DIRED",
-              "min_nm": 0,
-              "max_nm": 5
+              "fix": "TADIX",
+              "inbound": "DIRED",
+              "min_nm": 7,
+              "max_nm": 12
             }
           ],
-          "altitude": 15000,
+          "altitude": 18000,
           "expect": false
         },
         {
@@ -253,12 +259,13 @@
           "per_hour": 0,
           "spawns": [
             {
-              "fix": "PEVIR",
-              "min_nm": 0,
-              "max_nm": 5
+              "fix": "VEXUV",
+              "inbound": "PEVIR",
+              "min_nm": 30,
+              "max_nm": 35
             }
           ],
-          "altitude": 15000,
+          "altitude": 20000,
           "expect": false
         },
         {
@@ -271,12 +278,13 @@
           "per_hour": 0,
           "spawns": [
             {
-              "fix": "POLIT",
-              "min_nm": 0,
-              "max_nm": 5
+              "fix": "ARBUM",
+              "inbound": "POLIT",
+              "min_nm": 12,
+              "max_nm": 17
             }
           ],
-          "altitude": 15000,
+          "altitude": 20000,
           "expect": false
         },
         {
@@ -289,13 +297,13 @@
           "per_hour": 2,
           "spawns": [
             {
-              "fix": "TEA",
-              "inbound": "SOR",
-              "min_nm": 16,
-              "max_nm": 26
+              "fix": "EXFUP",
+              "inbound": "MOLUX",
+              "min_nm": 5,
+              "max_nm": 10
             }
           ],
-          "altitude": 19000,
+          "altitude": 21000,
           "expect": false
         },
         {
@@ -308,12 +316,13 @@
           "per_hour": 0,
           "spawns": [
             {
-              "fix": "VARAL",
-              "min_nm": 0,
-              "max_nm": 5
+              "fix": "BAGIX",
+              "inbound": "VARAL",
+              "min_nm": 10,
+              "max_nm": 15
             }
           ],
-          "altitude": 15000,
+          "altitude": 20000,
           "expect": false
         }
       ]
