@@ -1,0 +1,9 @@
+{
+  "_comment": "Director North (Frankfurt Arrival, 07L/25R): not a published sector. Frankfurt's directors work their pickup's sector by runway; drawn here as a box over the 25R final, north of the line halfway between the 25R and 25L centrelines, from 1 NM inside the threshold to 40 NM out and 9 NM wide.",
+  "segments": [
+    [50.03192, 8.51409, 50.27575, 9.53265],
+    [50.27575, 9.53265, 50.41631, 9.4511],
+    [50.41631, 9.4511, 50.17248, 8.43254],
+    [50.17248, 8.43254, 50.03192, 8.51409]
+  ]
+}

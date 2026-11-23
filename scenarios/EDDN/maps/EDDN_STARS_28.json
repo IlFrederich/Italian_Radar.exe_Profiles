@@ -1,0 +1,173 @@
+{
+  "_comment": "The STARs to runway 28 (procedures/EDDN_STARs.json), from DFS Deutsche Flugsicherung GmbH, aeronautical data sets (aip.dfs.de/datasets), AIRAC 2026-10-29, CC BY 4.0.",
+  "min_zoom": {
+    "fixes": 40,
+    "lines": 96
+  },
+  "lines": [
+    [
+      "DODAS",
+      "DN422",
+      "DN423",
+      "DN424",
+      "DN425",
+      "DN426",
+      "DN427",
+      "DN428",
+      "DN429",
+      "DN439"
+    ],
+    [
+      "LETKU",
+      "DN452",
+      "DN453",
+      "DN454",
+      "DN455",
+      "DN456",
+      "DN457",
+      "DN458",
+      "DN459",
+      "DN439"
+    ],
+    [
+      "PIVIR",
+      "DN413",
+      "DN412",
+      "DN411",
+      "DN422",
+      "DN423",
+      "DN424",
+      "DN425",
+      "DN426",
+      "DN427",
+      "DN428",
+      "DN429",
+      "DN439"
+    ],
+    [
+      "UPALA",
+      "DN463",
+      "DN462",
+      "DN461",
+      "DN452",
+      "DN453",
+      "DN454",
+      "DN455",
+      "DN456",
+      "DN457",
+      "DN458",
+      "DN459",
+      "DN439"
+    ]
+  ],
+  "fixes": {
+    "DODAS": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "DN422": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN423": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN424": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN425": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN426": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN427": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN428": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN429": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN439": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "LETKU": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "DN452": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN453": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN454": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN455": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN456": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN457": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN458": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN459": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "PIVIR": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "DN413": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN412": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN411": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "UPALA": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "DN463": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN462": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DN461": {
+      "symbol": "triangle",
+      "text": false
+    }
+  }
+}

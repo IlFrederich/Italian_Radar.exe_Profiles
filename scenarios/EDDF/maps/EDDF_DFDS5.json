@@ -1,0 +1,9 @@
+{
+  "_comment": "Frankfurt departure part DFDS5, 8500 to 13500 ft (DFDS), the DFDS sector with runways 07 in use. From the ED Airspace (stroked borders) data set of DFS Deutsche Flugsicherung GmbH, aeronautical data sets (aip.dfs.de/datasets), AIRAC 2026-10-29, CC BY 4.0.",
+  "segments": [
+    [49.82972, 7.70278, 49.89778, 7.97833],
+    [49.89778, 7.97833, 49.84306, 8.32222],
+    [49.84306, 8.32222, 49.7475, 7.93278],
+    [49.7475, 7.93278, 49.82972, 7.70278]
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_comment": "Nuernberg traffic: the airlines that fly to Nuernberg, with made-up flight numbers (no real flight is meant), drawn for arrivals and departures alike.",
+  "_route_nm": "each entry's route_nm is the flight's length in NM, whichever way it flies: the great-circle distance between its _from airport and Nuernberg, plus 8 % for airways, SIDs and STARs, rounded to 10 NM.",
+  "aircraft": [
+    { "callsign": "EWG7R2", "type": "A320", "_from": "Duesseldorf", "route_nm": 210 },
+    { "callsign": "EWG41K", "type": "A319", "_from": "Hamburg", "route_nm": 270 },
+    { "callsign": "EWG8M3", "type": "A20N", "_from": "Palma de Mallorca", "route_nm": 750 },
+    { "callsign": "EWG2TN", "type": "A320", "_from": "Berlin", "route_nm": 210 },
+    { "callsign": "DLH9KP", "type": "A320", "_from": "Frankfurt", "route_nm": 110 },
+    { "callsign": "CLH4NU", "type": "CRJ9", "_from": "Frankfurt", "route_nm": 110 },
+    { "callsign": "CLH7XE", "type": "E195", "_from": "Frankfurt", "route_nm": 110 },
+    { "callsign": "RYR3LQ", "type": "B738", "_from": "London Stansted", "route_nm": 470 },
+    { "callsign": "RYR85GW", "type": "B38M", "_from": "Palma de Mallorca", "route_nm": 750 },
+    { "callsign": "RYR6TC", "type": "B738", "_from": "Malaga", "route_nm": 1110 },
+    { "callsign": "CAI3216", "type": "B738", "_from": "Antalya", "route_nm": 1230 },
+    { "callsign": "SXS8NU", "type": "B38M", "_from": "Antalya", "route_nm": 1230 },
+    { "callsign": "SXS4ZR", "type": "B738", "_from": "Izmir", "route_nm": 1040 },
+    { "callsign": "TUI4KX", "type": "B738", "_from": "Heraklion", "route_nm": 1140 },
+    { "callsign": "TUI7JM", "type": "B38M", "_from": "Hurghada", "route_nm": 1840 },
+    { "callsign": "TUI2FV", "type": "B738", "_from": "Fuerteventura", "route_nm": 1840 },
+    { "callsign": "CFG5PL", "type": "A320", "_from": "Palma de Mallorca", "route_nm": 750 },
+    { "callsign": "CFG81Y", "type": "A21N", "_from": "Las Palmas", "route_nm": 1920 },
+    { "callsign": "KLC97A", "type": "E190", "_from": "Amsterdam", "route_nm": 320 },
+    { "callsign": "KLC33N", "type": "E195", "_from": "Amsterdam", "route_nm": 320 },
+    { "callsign": "THY3MV", "type": "A321", "_from": "Istanbul", "route_nm": 960 },
+    { "callsign": "AUA62B", "type": "DH8D", "_from": "Vienna", "route_nm": 250 },
+    { "callsign": "AUA1YW", "type": "E195", "_from": "Vienna", "route_nm": 250 },
+    { "callsign": "AEE5NR", "type": "A320", "_from": "Athens", "route_nm": 960 },
+    { "callsign": "HOP28Q", "type": "E190", "_from": "Paris CDG", "route_nm": 360 },
+    { "callsign": "SWR4FD", "type": "BCS3", "_from": "Zurich", "route_nm": 170 }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "_comment": "Nuernberg SIDs, from DFS Deutsche Flugsicherung GmbH, aeronautical data sets (aip.dfs.de/datasets), AIRAC 2026-10-29, CC BY 4.0. Only the published restrictions are kept: DFS gives every SID point an altitude without saying how it binds (the design gradient's), those are left out. ERL2C/ERL2G and NUB1A/NUB1B (to the ERL and NUB VORs, a few miles out) are left out.",
+  "airport": "EDDN",
+  "sids": [
+    {
+      "name": "BOLSI1C",
+      "runway": "10",
+      "fixes": [
+        "DN107",
+        "DN105/250-",
+        "BOLSI"
+      ]
+    },
+    {
+      "name": "BOLSI1G",
+      "runway": "28",
+      "fixes": [
+        "DN295",
+        "DN296/250-",
+        "BOLSI"
+      ]
+    },
+    {
+      "name": "ERETO1C",
+      "runway": "10",
+      "fixes": [
+        "DN110/A1700",
+        "AGIKO/250-",
+        "ERETO"
+      ]
+    },
+    {
+      "name": "ERETO1G",
+      "runway": "28",
+      "fixes": [
+        "DN282",
+        "DN283/250-",
+        "DN286",
+        "BABAV",
+        "ERETO"
+      ]
+    },
+    {
+      "name": "RODIS1C",
+      "runway": "10",
+      "fixes": [
+        "DN107",
+        "DN113",
+        "RODIS"
+      ]
+    },
+    {
+      "name": "RODIS1G",
+      "runway": "28",
+      "fixes": [
+        "DN282",
+        "DN283/250-",
+        "DN286",
+        "DN413",
+        "MOOCE",
+        "RODIS"
+      ]
+    },
+    {
+      "name": "SUKAD1C",
+      "runway": "10",
+      "fixes": [
+        "DN107",
+        "DN105/250-",
+        "DN109",
+        "EMKIR",
+        "SUKAD"
+      ]
+    },
+    {
+      "name": "SUKAD1G",
+      "runway": "28",
+      "fixes": [
+        "DN282",
+        "DN290",
+        "DN287",
+        "SUKAD"
+      ]
+    },
+    {
+      "name": "SULUS1C",
+      "runway": "10",
+      "fixes": [
+        "DN110/A1700",
+        "AGIKO/250-",
+        "BABAV",
+        "SULUS"
+      ]
+    },
+    {
+      "name": "SULUS1G",
+      "runway": "28",
+      "fixes": [
+        "DN282",
+        "DN283/250-",
+        "DN286",
+        "SULUS"
+      ]
+    }
+  ]
+}

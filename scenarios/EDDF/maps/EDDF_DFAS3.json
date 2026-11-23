@@ -1,0 +1,9 @@
+{
+  "_comment": "Frankfurt approach part DFAS3, 0 to 12500 ft (DFAS), the DFAS sector with runways 25 in use. From the ED Airspace (stroked borders) data set of DFS Deutsche Flugsicherung GmbH, aeronautical data sets (aip.dfs.de/datasets), AIRAC 2026-10-29, CC BY 4.0.",
+  "segments": [
+    [50.38806, 9.40417, 50.42361, 9.59056],
+    [50.42361, 9.59056, 50.28611, 9.62222],
+    [50.28611, 9.62222, 50.24472, 9.44],
+    [50.24472, 9.44, 50.38806, 9.40417]
+  ]
+}

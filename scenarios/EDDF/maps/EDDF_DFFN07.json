@@ -1,0 +1,9 @@
+{
+  "_comment": "Director North (Frankfurt Arrival, 07L/25R) with runways 07 in use: not a published sector, drawn as maps/EDDF_DFFN.json is for 25, a box over the 07L final, north of the line halfway between the 07L and 07R centrelines, from 1 NM inside the threshold to 40 NM out and 9 NM wide.",
+  "segments": [
+    [50.04143, 8.55381, 49.81012, 7.5876],
+    [49.81012, 7.5876, 49.95068, 7.50605],
+    [49.95068, 7.50605, 50.18198, 8.47226],
+    [50.18198, 8.47226, 50.04143, 8.55381]
+  ]
+}

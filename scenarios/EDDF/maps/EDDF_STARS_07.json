@@ -1,0 +1,433 @@
+{
+  "_comment": "The STARs to runways 07 (procedures/EDDF_STARs.json), from DFS Deutsche Flugsicherung GmbH, aeronautical data sets (aip.dfs.de/datasets), AIRAC 2026-10-29, CC BY 4.0.",
+  "min_zoom": {
+    "fixes": 40,
+    "lines": 96
+  },
+  "lines": [
+    [
+      "DEBHI",
+      "BOWEK",
+      "ITHIT",
+      "SEVVE",
+      "SPESA",
+      "CHA",
+      "DF635",
+      "DF636",
+      "DF640",
+      "DF641",
+      "DF642",
+      "DF643",
+      "DF644"
+    ],
+    [
+      "DIXAT",
+      "LIPMI",
+      "DF400",
+      "DF404",
+      "DF405",
+      "DF417",
+      "ROLIS",
+      "OSPUL",
+      "DF632",
+      "FOLWU",
+      "DF621",
+      "DF622",
+      "DF623",
+      "DF613",
+      "DF612",
+      "DF611",
+      "DF635",
+      "DF636",
+      "DF640",
+      "DF641",
+      "DF642",
+      "DF643",
+      "DF644"
+    ],
+    [
+      "EMPAX",
+      "NELLI",
+      "KOVAN",
+      "KISEK",
+      "XINLA",
+      "XARCU",
+      "ADNIS",
+      "SPESA",
+      "CHA",
+      "DF635",
+      "DF636",
+      "DF640",
+      "DF641",
+      "DF642",
+      "DF643",
+      "DF644"
+    ],
+    [
+      "KERAX",
+      "EBIPA",
+      "INBOS",
+      "SPESA",
+      "CHA",
+      "DF635",
+      "DF636",
+      "DF640",
+      "DF641",
+      "DF642",
+      "DF643",
+      "DF644"
+    ],
+    [
+      "ROLIS",
+      "OSPUL",
+      "DF632",
+      "FOLWU",
+      "DF621",
+      "DF622",
+      "DF623",
+      "DF613",
+      "DF612",
+      "DF611",
+      "DF635",
+      "DF636",
+      "DF640",
+      "DF641",
+      "DF642",
+      "DF643",
+      "DF644"
+    ],
+    [
+      "SPESA",
+      "CHA",
+      "DF635",
+      "DF636",
+      "DF640",
+      "DF641",
+      "DF642",
+      "DF643",
+      "DF644"
+    ],
+    [
+      "TUTOV",
+      "RAMOB",
+      "DF431",
+      "DF631",
+      "DF632",
+      "FOLWU",
+      "DF621",
+      "DF622",
+      "DF623",
+      "DF613",
+      "DF612",
+      "DF611",
+      "DF635",
+      "DF636",
+      "DF640",
+      "DF641",
+      "DF642",
+      "DF643",
+      "DF644"
+    ],
+    [
+      "DEBHI",
+      "BOWEK",
+      "ITHIT",
+      "SEVVE",
+      "SPESA",
+      "CHA",
+      "DF439",
+      "DF441",
+      "DF442",
+      "DF443",
+      "DF444"
+    ],
+    [
+      "DIXAT",
+      "LIPMI",
+      "DF400",
+      "DF404",
+      "DF405",
+      "DF417",
+      "ROLIS",
+      "OSPUL",
+      "DF432",
+      "DF439",
+      "DF441",
+      "DF442",
+      "DF443",
+      "DF444"
+    ],
+    [
+      "EMPAX",
+      "NELLI",
+      "KOVAN",
+      "KISEK",
+      "XINLA",
+      "XARCU",
+      "ADNIS",
+      "SPESA",
+      "RIPKU",
+      "DF436",
+      "DF437",
+      "DF439",
+      "DF441",
+      "DF442",
+      "DF443",
+      "DF444"
+    ],
+    [
+      "KERAX",
+      "GED",
+      "DF437",
+      "DF439",
+      "DF441",
+      "DF442",
+      "DF443",
+      "DF444"
+    ],
+    [
+      "ROLIS",
+      "OSPUL",
+      "DF432",
+      "DF439",
+      "DF441",
+      "DF442",
+      "DF443",
+      "DF444"
+    ],
+    [
+      "SPESA",
+      "CHA",
+      "DF439",
+      "DF441",
+      "DF442",
+      "DF443",
+      "DF444"
+    ],
+    [
+      "TUTOV",
+      "RAMOB",
+      "DF431",
+      "DF432",
+      "DF439",
+      "DF441",
+      "DF442",
+      "DF443",
+      "DF444"
+    ]
+  ],
+  "fixes": {
+    "ADNIS": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "BOWEK": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "CHA": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "DEBHI": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "DF400": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF404": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF405": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF417": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF431": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF432": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF436": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF437": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF439": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF441": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF442": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF443": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF444": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF611": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF612": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF613": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF621": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF622": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF623": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF631": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF632": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF635": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF636": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF640": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF641": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF642": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF643": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DF644": {
+      "symbol": "triangle",
+      "text": false
+    },
+    "DIXAT": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "EBIPA": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "EMPAX": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "FOLWU": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "GED": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "INBOS": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "ITHIT": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "KERAX": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "KISEK": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "KOVAN": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "LIPMI": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "NELLI": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "OSPUL": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "RAMOB": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "RIPKU": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "ROLIS": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "SEVVE": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "SPESA": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "TUTOV": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "XARCU": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "XINLA": {
+      "symbol": "triangle",
+      "text": true
+    }
+  }
+}
