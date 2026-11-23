@@ -1,0 +1,14 @@
+{
+  "_comment": "Frankfurt approach part DFDN3, 0 to 13500 ft (DFDN), the DFDN sector with runways 25 in use. From the ED Airspace (stroked borders) data set of DFS Deutsche Flugsicherung GmbH, aeronautical data sets (aip.dfs.de/datasets), AIRAC 2026-10-29, CC BY 4.0.",
+  "segments": [
+    [50.2975, 8.20028, 50.31722, 8.29972],
+    [50.31722, 8.29972, 50.32944, 8.36361],
+    [50.32944, 8.36361, 50.34611, 8.44861],
+    [50.34611, 8.44861, 50.37694, 8.60917],
+    [50.37694, 8.60917, 50.30806, 8.51639],
+    [50.30806, 8.51639, 50.19889, 8.57444],
+    [50.19889, 8.57444, 50.19083, 8.54056],
+    [50.19083, 8.54056, 50.15639, 8.39667],
+    [50.15639, 8.39667, 50.2975, 8.20028]
+  ]
+}

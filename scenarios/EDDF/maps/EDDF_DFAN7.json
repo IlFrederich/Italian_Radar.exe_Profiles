@@ -1,0 +1,9 @@
+{
+  "_comment": "Frankfurt approach part DFAN7, 0 to 9500 ft (DFAN), the DFAN sector with runways 07 in use. From the ED Airspace (stroked borders) data set of DFS Deutsche Flugsicherung GmbH, aeronautical data sets (aip.dfs.de/datasets), AIRAC 2026-10-29, CC BY 4.0.",
+  "segments": [
+    [49.9425, 7.69111, 49.89778, 7.97833],
+    [49.89778, 7.97833, 49.82972, 7.70278],
+    [49.82972, 7.70278, 49.83222, 7.69583],
+    [49.83222, 7.69583, 49.9425, 7.69111]
+  ]
+}

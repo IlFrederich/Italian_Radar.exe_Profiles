@@ -1,0 +1,13 @@
+{
+  "_comment": "Frankfurt departure part DFDN4, 0 to 13500 ft (DFDN), the DFDN sector with runways 07 in use. From the ED Airspace (stroked borders) data set of DFS Deutsche Flugsicherung GmbH, aeronautical data sets (aip.dfs.de/datasets), AIRAC 2026-10-29, CC BY 4.0.",
+  "segments": [
+    [50.32944, 8.36361, 50.34611, 8.44861],
+    [50.34611, 8.44861, 50.37694, 8.60917],
+    [50.37694, 8.60917, 50.40167, 8.73694],
+    [50.40167, 8.73694, 50.43139, 8.89556],
+    [50.43139, 8.89556, 50.2825, 8.9275],
+    [50.2825, 8.9275, 50.19889, 8.57444],
+    [50.19889, 8.57444, 50.19083, 8.54056],
+    [50.19083, 8.54056, 50.32944, 8.36361]
+  ]
+}

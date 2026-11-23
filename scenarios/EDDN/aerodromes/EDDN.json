@@ -1,0 +1,67 @@
+{
+  "_comment": "Nuernberg. Thresholds: the RW10 and RW28 points of DFS Deutsche Flugsicherung GmbH, aeronautical data sets (aip.dfs.de/datasets), AIRAC 2026-10-29, CC BY 4.0 (OurAirports, public domain, agrees within a few metres); elevation 1046 ft (OurAirports). Approaches: the ILS of the same DFS data, glide paths 3 degrees (DFS navaids); the transition is the ILS's from the STARs' last fix to the final approach point. Go-around: the published missed approach, DN440 (DN490 for 10), then NUB at 5000 ft and its hold. Magnetic variation: the localisers' (true 278.6, magnetic 274.4).",
+  "icao": "EDDN",
+  "name": "Nuernberg",
+  "elevation_ft": 1046,
+  "magnetic_variation": 4.2,
+  "runways": [
+    {
+      "ends": [
+        {
+          "name": "10",
+          "lat": 49.500551,
+          "lon": 11.05917,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": 4200,
+          "approaches": [
+            {
+              "type": "ILS",
+              "transitions": [
+                [
+                  "DN430/A5000",
+                  "DN431/A4200",
+                  "DN432/A4200"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DN490",
+                  "NUB/5000/250-"
+                ],
+                "hold": true
+              }
+            }
+          ]
+        },
+        {
+          "name": "28",
+          "lat": 49.496925,
+          "lon": 11.096025,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": 4000,
+          "approaches": [
+            {
+              "type": "ILS",
+              "transitions": [
+                [
+                  "DN439/A5000",
+                  "DN438/A4000",
+                  "DN437/A4000"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DN440",
+                  "NUB/5000/250-"
+                ],
+                "hold": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
