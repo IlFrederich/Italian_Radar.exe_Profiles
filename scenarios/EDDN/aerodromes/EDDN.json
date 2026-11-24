@@ -1,5 +1,5 @@
 {
-  "_comment": "Nuernberg. Thresholds: the RW10 and RW28 points of DFS Deutsche Flugsicherung GmbH, aeronautical data sets (aip.dfs.de/datasets), AIRAC 2026-10-29, CC BY 4.0 (OurAirports, public domain, agrees within a few metres); elevation 1046 ft (OurAirports). Approaches: the ILS of the same DFS data, glide paths 3 degrees (DFS navaids); the transition is the ILS's from the STARs' last fix to the final approach point. Go-around: the published missed approach, DN440 (DN490 for 10), then NUB at 5000 ft and its hold. Magnetic variation: the localisers' (true 278.6, magnetic 274.4).",
+  "_comment": "Nuernberg. Thresholds: the RW10 and RW28 points of DFS Deutsche Flugsicherung GmbH, aeronautical data sets (aip.dfs.de/datasets), AIRAC 2026-10-29, CC BY 4.0 (OurAirports, public domain, agrees within a few metres); elevation 1046 ft (OurAirports). Approaches: the ILS of the same DFS data, glide paths 3 degrees (DFS navaids); the transitions are the ILS's, from the STARs' last fix (DN430, DN439) and from the NUB hold (left out: NUB, DN423 or DN426, DN422 or DN427, 220 kt, then the intermediate fix at 210 kt), to the final approach point. Every approach DFS publishes for the game's types is coded, the ILS first (flown unless told otherwise): the RNP of each runway (one approach, flown as LNAV, LNAV/VNAV or LPV; no letter), the ILS's transitions, intercept altitude, glide path (3 degrees) and missed approach (DFS's are the same). The LOC (10; Y and Z to 28) and VOR 10 approaches are not (the game has ILS and RNP only). Go-around: the published missed approach, DN440 (DN490 for 10), then NUB at 5000 ft and its hold. Magnetic variation: the localisers' (true 278.6, magnetic 274.4).",
   "icao": "EDDN",
   "name": "Nuernberg",
   "elevation_ft": 1046,
@@ -21,6 +21,38 @@
                   "DN430/A5000",
                   "DN431/A4200",
                   "DN432/A4200"
+                ],
+                [
+                  "NUB/A5000",
+                  "DN423",
+                  "DN422/A5000/220-",
+                  "DN432/A4200/210-"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DN490",
+                  "NUB/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 4200,
+              "transitions": [
+                [
+                  "DN430/A5000",
+                  "DN431/A4200",
+                  "DN432/A4200"
+                ],
+                [
+                  "NUB/A5000",
+                  "DN423",
+                  "DN422/A5000/220-",
+                  "DN432/A4200/210-"
                 ]
               ],
               "go_around": {
@@ -48,6 +80,38 @@
                   "DN439/A5000",
                   "DN438/A4000",
                   "DN437/A4000"
+                ],
+                [
+                  "NUB/A5000",
+                  "DN426",
+                  "DN427/A5000/220-",
+                  "DN437/A4000/210-"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DN440",
+                  "NUB/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 4000,
+              "transitions": [
+                [
+                  "DN439/A5000",
+                  "DN438/A4000",
+                  "DN437/A4000"
+                ],
+                [
+                  "NUB/A5000",
+                  "DN426",
+                  "DN427/A5000/220-",
+                  "DN437/A4000/210-"
                 ]
               ],
               "go_around": {
