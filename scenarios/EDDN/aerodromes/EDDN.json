@@ -11,11 +11,11 @@
           "name": "10",
           "lat": 49.500551,
           "lon": 11.05917,
-          "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": 4200,
           "approaches": [
             {
               "type": "ILS",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 4200,
               "transitions": [
                 [
                   "DN430/A5000",
@@ -38,11 +38,11 @@
           "name": "28",
           "lat": 49.496925,
           "lon": 11.096025,
-          "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": 4000,
           "approaches": [
             {
               "type": "ILS",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 4000,
               "transitions": [
                 [
                   "DN439/A5000",

@@ -10,12 +10,12 @@
           "name": "09",
           "lat": 45.827953,
           "lon": 13.449925,
-          "glide_slope_deg": 3,
-          "intercept_altitude_ft": 3000,
           "approaches": [
             {
               "type": "ILS",
               "letter": "Z",
+              "glide_slope_deg": 3,
+              "intercept_altitude_ft": 3000,
               "transitions": [
                 ["LEIRA/2230"]
               ],
@@ -26,9 +26,7 @@
         {
           "name": "27",
           "lat": 45.827764,
-          "lon": 13.485969,
-          "glide_slope_deg": null,
-          "intercept_altitude_ft": null
+          "lon": 13.485969
         }
       ]
     }
