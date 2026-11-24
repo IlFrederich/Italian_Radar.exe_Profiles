@@ -17,12 +17,12 @@
           "name": "35R",
           "lat": 45.61575,
           "lon": 8.737497,
-          "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": 3000,
           "approaches": [
             {
               "type": "ILS",
               "letter": "Z",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 3000,
               "transitions": [
                 ["INLER/4000/190", "TODKU/3000", "FF35R/3000/170"],
                 ["TODKU/3000/180", "FF35R/3000/170"]
@@ -44,12 +44,12 @@
           "name": "35L",
           "lat": 45.614406,
           "lon": 8.727306,
-          "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": 3000,
           "approaches": [
             {
               "type": "ILS",
               "letter": "Z",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 3000,
               "transitions": [
                 ["INLER/4000/190", "EKPOP/3000/180", "FI3LZ/3000/170"],
                 ["EKPOP/3000/180", "FI3LZ/3000/170" ]

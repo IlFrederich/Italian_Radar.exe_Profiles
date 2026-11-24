@@ -17,12 +17,12 @@
           "name": "28",
           "lat": 45.664717,
           "lon": 9.723789,
-          "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": 3500,
           "approaches": [
             {
               "type": "ILS",
               "letter": "Z",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 3500,
               "transitions": [
                 ["TIXUM/6000/210", "LASAV/4000/185-", "FI28/3500/175-"],
                 ["LASAV/4000/185-", "FI28/3500/175-"]
@@ -32,6 +32,8 @@
             {
               "type": "ILS",
               "letter": "V",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 3500,
               "transitions": [
                 ["TIXUM/6000/210-", "AVHEB/4000/200", "BONXE/3400/185-", "FI28V/3000/175-"],
                 ["AVHEB/4000/200", "BONXE/3400/185-", "FI28V/3000/175-"]
