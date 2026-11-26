@@ -1,0 +1,13 @@
+{
+  "_route_nm": "_route_nm: each entry's route_nm is the flight's length in NM, whichever way it flies: the great-circle distance between its _from airport and this file's airport, plus 8 % for airways, SIDs and STARs, rounded to 10 NM; a _from ending (estimate) is a guess from the callsign. Routes follow the Winter 2026/27 schedules (ITA Airways, Aeroitalia, Volotea, Ryanair); flight numbers are plausible, not checked against the timetable, hence (estimate).",
+  "aircraft": [
+    { "callsign": "ITY1781", "type": "A320", "_from": "Roma Fiumicino (estimate)", "route_nm": 210},
+    { "callsign": "ITY1785", "type": "A319", "_from": "Roma Fiumicino (estimate)", "route_nm": 210},
+    { "callsign": "ITY3841", "type": "A319", "_from": "Milano Linate (estimate)", "route_nm": 320},
+    { "callsign": "ITY3845", "type": "A320", "_from": "Milano Linate (estimate)", "route_nm": 320},
+    { "callsign": "AEZ1437", "type": "B738", "_from": "Roma Fiumicino (estimate)", "route_nm": 210},
+    { "callsign": "RYR6LM", "type": "B738", "_from": "Bergamo (estimate)", "route_nm": 330},
+    { "callsign": "RYR2TA", "type": "B738", "_from": "Milano Malpensa (estimate)", "route_nm": 320},
+    { "callsign": "RYR8NK", "type": "B38M", "_from": "Bergamo (estimate)", "route_nm": 330}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+    "airport": "LIEA",
+    "stars": [
+        {"name": "PELOS3Y", "route": ["PELOS", "EA400/A9000", "EA401/A6000", "AEA/A6000/210-"]},
+        {"name": "REVDO3Y", "route": ["REVDO", "EA402/A9000", "EA403/A6000", "AEA/A6000/210-"]},
+        {"name": "CORSI3Y", "route": ["CORSI", "EA404/A9000", "EA405/A6000", "AEA/A6000/210-"]},
+        {"name": "MINKA2Y", "route": ["MINKA", "EA406/A9000", "AEA/A6000/210-"]},
+        {"name": "MOROB2Y", "route": ["MOROB", "AEA/A6000/210-"]},
+        {"name": "SODIO2Y", "route": ["SODIO", "EA410/A6000", "AEA/A6000/210-"]},
+        {"name": "ELSAG3Y", "route": ["ELSAG", "AEA/A6000/210-"]}
+    ]
+}

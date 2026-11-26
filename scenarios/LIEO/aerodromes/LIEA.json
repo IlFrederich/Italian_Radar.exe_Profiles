@@ -1,0 +1,55 @@
+{
+  "_comment": "DRAFT. Alghero. Runway ends from the LIXX-Italy 2610 .sct [RUNWAY] (thresholds as drawn there); magnetic variation 3.0 from the chart (VAR 3 E; the .sct bearings 021/201 against 24.5 true would give 3.5). Elevation 87 ft (AD ELEV on the charts, airport technical data). Only RWY 02 has approaches here, as asked; the .ese has no ILS for 02 (the ILS is on 20), only RNP and VOR/DME. Transitions from the .ese: RNP = AEA EA507 EA508 EA509 EA510 (the last RNP fix, 7.5 NM from the 02 threshold), VOR/DME = AEA D198J CD02 FD02 (FD02 is the FAF, 4.8 NM). Not in the EuroScope files, to check in AIP AD 2 LIEA: glide slope (3.0 stands in), intercept altitude (3000 ft stands in), level and speed restrictions (only EA509 and EA510 at 2500 ft, from a third-party database), the type string for the VOR/DME approach, and the go-around routes (none yet). All these fixes must be in cops.json (positions in the .sct; AEA is the Alghero VOR).",
+  "icao": "LIEA",
+  "name": "Alghero",
+  "elevation_ft": 87,
+  "magnetic_variation": 3.0,
+  "runways": [
+    {
+      "ends": [
+        {
+          "name": "02",
+          "lat": 40.619847,
+          "lon": 8.283394,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": 2500,
+          "approaches": [
+            {
+              "type": "RNP",
+              "transitions": [
+                [
+                  "AEA/6000",
+                  "EA507/4000",
+                  "EA508/3000/210-",
+                  "EA509/2500/210-",
+                  "EA510/2500/210-"
+                ]
+              ],
+                "go_around": {"station": "EW0", "altitude_ft": 3000, "route": ["DAVID/A3000"], "hold": true}
+            }
+          ]
+        },
+        {
+          "name": "20",
+          "lat": 40.644417,
+          "lon": 8.298156,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": 3000,
+          "approaches": [
+            {
+              "type": "ILS",
+              "transitions": [
+                [
+                  "UPOXE/3000/210",
+                  "CI20",
+                  "FI20"
+                ]
+              ],
+              "go_around": {"station": "EW0", "altitude_ft": 3000, "route": ["AEA", "DISEV/A3000"], "hold": true}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

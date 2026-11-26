@@ -1,0 +1,266 @@
+{
+    "_comment": "LIEO RNAV STARs RWY 23 (display only), same structure as LIRF_STARS_16: entry fixes as triangles, EO fixes as diamonds, other fixes as squares. Skipped STARs: MINKA4M. A fix is drawn where cops.json places it: each must be in it.",
+    "_min_zoom_off": {
+        "fixes": 40,
+        "lines": 96
+    },
+    "lines": [
+        [
+            "CORSI",
+            "EO472",
+            "EO474",
+            "BRIVE",
+            "TUKLU",
+            "PIGEG",
+            "EO476",
+            "ERPAV",
+            "EO478",
+            "EO480",
+            "LIDNU",
+            "EO481",
+            "MILIS"
+        ],
+        [
+            "CORSI",
+            "EO472",
+            "EO474",
+            "EO471",
+            "DOGGA",
+            "GEKNU",
+            "XULNU",
+            "ODOGI",
+            "EO477",
+            "EMDEK",
+            "EO479",
+            "EO480",
+            "LIDNU",
+            "EO481",
+            "MILIS"
+        ],
+        [
+            "MINKA",
+            "EO471",
+            "DOGGA",
+            "GEKNU",
+            "XULNU",
+            "ODOGI",
+            "EO477",
+            "EMDEK",
+            "EO479",
+            "EO480",
+            "LIDNU",
+            "EO481",
+            "MILIS"
+        ],
+        [
+            "EKPOD",
+            "EO487",
+            "DOGGA",
+            "GEKNU",
+            "ODOGI",
+            "EO477",
+            "EMDEK",
+            "EO479",
+            "EO480",
+            "LIDNU",
+            "EO481",
+            "MILIS"
+        ],
+        [
+            "LABOM",
+            "EO489",
+            "DOGGA",
+            "GEKNU",
+            "XULNU",
+            "ODOGI",
+            "EO477",
+            "EMDEK",
+            "EO479",
+            "EO480",
+            "LIDNU",
+            "EO481",
+            "MILIS"
+        ],
+        [
+            "BATOX",
+            "GITRI",
+            "EO473",
+            "EO475",
+            "ODOGI",
+            "EO477",
+            "EMDEK",
+            "EO479",
+            "EO480",
+            "LIDNU",
+            "EO481",
+            "MILIS"
+        ],
+        [
+            "GITRI",
+            "EO473",
+            "EO475",
+            "ODOGI",
+            "EO477",
+            "EMDEK",
+            "EO479",
+            "EO480",
+            "LIDNU",
+            "EO481",
+            "MILIS"
+        ],
+        [
+            "ATNET",
+            "EO475",
+            "ODOGI",
+            "EO477",
+            "EMDEK",
+            "EO479",
+            "EO480",
+            "LIDNU",
+            "EO481",
+            "MILIS"
+        ],
+        [
+            "SUKUN",
+            "EO475",
+            "ODOGI",
+            "EO477",
+            "EMDEK",
+            "EO479",
+            "EO480",
+            "LIDNU",
+            "EO481",
+            "MILIS"
+        ]
+    ],
+    "fixes": {
+        "CORSI": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "EO472": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "EO474": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "BRIVE": {
+            "symbol": "square",
+            "text": true
+        },
+        "TUKLU": {
+            "symbol": "square",
+            "text": true
+        },
+        "PIGEG": {
+            "symbol": "square",
+            "text": true
+        },
+        "EO476": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ERPAV": {
+            "symbol": "square",
+            "text": true
+        },
+        "EO478": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "EO480": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "LIDNU": {
+            "symbol": "square",
+            "text": true
+        },
+        "EO481": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MILIS": {
+            "symbol": "square",
+            "text": true
+        },
+        "EO471": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "DOGGA": {
+            "symbol": "square",
+            "text": true
+        },
+        "GEKNU": {
+            "symbol": "square",
+            "text": true
+        },
+        "XULNU": {
+            "symbol": "square",
+            "text": true
+        },
+        "ODOGI": {
+            "symbol": "square",
+            "text": true
+        },
+        "EO477": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "EMDEK": {
+            "symbol": "square",
+            "text": true
+        },
+        "EO479": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MINKA": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "EKPOD": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "EO487": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "LABOM": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "EO489": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "BATOX": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "GITRI": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "EO473": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "EO475": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "ATNET": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "SUKUN": {
+            "symbol": "triangle",
+            "text": true
+        }
+    }
+}
