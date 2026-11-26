@@ -1,0 +1,20 @@
+{
+  "_route_nm": "_route_nm: each entry's route_nm is the flight's length in NM, whichever way it flies: the great-circle distance between its _from airport and this file's airport, plus 8 % for airways, SIDs and STARs, rounded to 10 NM; a _from ending (estimate) is a guess from the callsign. Routes follow the Winter 2026/27 schedules (ITA Airways, Aeroitalia, Volotea, Ryanair); flight numbers are plausible, not checked against the timetable, hence (estimate).",
+  "aircraft": [
+    { "callsign": "ITY1741", "type": "A320", "_from": "Roma Fiumicino (estimate)", "route_nm": 140},
+    { "callsign": "ITY1745", "type": "A319", "_from": "Roma Fiumicino (estimate)", "route_nm": 140},
+    { "callsign": "ITY3881", "type": "A320", "_from": "Milano Linate (estimate)", "route_nm": 300},
+    { "callsign": "ITY3885", "type": "A21N", "_from": "Milano Linate (estimate)", "route_nm": 300},
+    { "callsign": "AEZ1431", "type": "B738", "_from": "Roma Fiumicino (estimate)", "route_nm": 140},
+    { "callsign": "AEZ2216", "type": "B738", "_from": "Milano Linate (estimate)", "route_nm": 300},
+    { "callsign": "VOE1571", "type": "A319", "_from": "Venezia (estimate)", "route_nm": 330},
+    { "callsign": "VOE1623", "type": "A319", "_from": "Verona (estimate)", "route_nm": 300},
+    { "callsign": "VOE1684", "type": "A320", "_from": "Torino (estimate)", "route_nm": 290},
+    { "callsign": "VOE1712", "type": "A320", "_from": "Bologna (estimate)", "route_nm": 250},
+    { "callsign": "VOE1735", "type": "A320", "_from": "Barcellona (estimate)", "route_nm": 360},
+    { "callsign": "VOE1792", "type": "A319", "_from": "Parigi Orly (estimate)", "route_nm": 600},
+    { "callsign": "VOE1814", "type": "A320", "_from": "Madrid (estimate)", "route_nm": 640},
+    { "callsign": "VOE1856", "type": "A319", "_from": "Napoli (estimate)", "route_nm": 230},
+    { "callsign": "RYR4QH", "type": "B738", "_from": "Bergamo (estimate)", "route_nm": 310}
+  ]
+}

@@ -1,0 +1,134 @@
+{
+    "_comment": "LIEA RNAV STARs RWY 20 (display only), same structure as LIRF_STARS_16: all fixes as triangles. Skipped STARs: none. A fix is drawn where cops.json places it: each must be in it.",
+    "_min_zoom_off": {
+        "fixes": 40,
+        "lines": 96
+    },
+    "lines": [
+        [
+            "PELOS",
+            "EA400",
+            "EA401",
+            "MASSU",
+            "UPOXE"
+        ],
+        [
+            "ELSAG",
+            "EA409",
+            "MASSU",
+            "UPOXE"
+        ],
+        [
+            "REVDO",
+            "EA402",
+            "EA403",
+            "UPOXE"
+        ],
+        [
+            "CORSI",
+            "EA404",
+            "EA405",
+            "SOKVO",
+            "UPOXE"
+        ],
+        [
+            "MINKA",
+            "EA406",
+            "SOKVO",
+            "UPOXE"
+        ],
+        [
+            "MOROB",
+            "SOKVO",
+            "UPOXE"
+        ],
+        [
+            "SODIO",
+            "EA407",
+            "EA408",
+            "UPOXE"
+        ]
+    ],
+    "fixes": {
+        "PELOS": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "EA400": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "EA401": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "MASSU": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "UPOXE": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "ELSAG": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "EA409": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "REVDO": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "EA402": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "EA403": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "CORSI": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "EA404": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "EA405": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "SOKVO": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "MINKA": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "EA406": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "MOROB": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "SODIO": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "EA407": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "EA408": {
+            "symbol": "triangle",
+            "text": true
+        }
+    }
+}
