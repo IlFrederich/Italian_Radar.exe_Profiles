@@ -12,10 +12,10 @@
     { "name": "MVA", "kind": "lines", "style": "mva", "file": "../maps/LIEO_MVA.json", "color": "#4b4b4b", "active": true, "key": "Alt+4" },
     { "name": "MVALABELS", "kind": "text", "style": "mva_labels", "file": "../maps/LIEO_MVA_labels.json", "color": "#7D7D7D", "active": true, "key": "Alt+4" },
     { "name": "STARS20", "kind": "proc", "line_style": "solid", "style": "procedure", "file": "../maps/LIEA_STARS_20.json", "color": "#868686", "line_color": "#868686", "active": false, "key": "Alt+6" },
-    { "name": "STARS23", "kind": "proc", "line_style": "solid", "style": "procedure", "file": "../maps/LIEO_STARS_23.json", "color": "#868686", "line_color": "#868686", "active": false, "key": "Alt+3" },
-    { "name": "STARS23ATC", "kind": "proc", "line_style": "dotted", "style": "procedure", "file": "../maps/LIEO_STARS_23ATC.json", "color": "#868686", "line_color": "#868686", "active": false, "key": "Alt+3" },
-    { "name": "ILS20",   "kind": "ils",   "style": "ils", "airport": "LIEA", "runway": "20", "length_nm": 20, "active": true, "key": "Alt+2" },
-    { "name": "ILS23",   "kind": "ils",   "style": "ils", "airport": "LIEO", "runway": "23", "length_nm": 25, "active": true, "key": "Alt+2" },
+    { "name": "STARS23", "kind": "proc", "line_style": "solid", "style": "procedure", "file": "../maps/LIEO_STARS_23.json", "color": "#868686", "line_color": "#868686", "active": true, "key": "Alt+3" },
+    { "name": "STARS23ATC", "kind": "proc", "line_style": "dotted", "style": "procedure", "file": "../maps/LIEO_STARS_23ATC.json", "color": "#868686", "line_color": "#868686", "active": true, "key": "Alt+3" },
+    { "name": "ILS20",   "kind": "ils",   "style": "ils", "airport": "LIEA", "runway": "20", "length_nm": 13, "active": true, "key": "Alt+2" },
+    { "name": "ILS23",   "kind": "ils",   "style": "ils", "airport": "LIEO", "runway": "23", "length_nm": 13, "active": true, "key": "Alt+2" },
     { "name": "EW0",     "kind": "lines", "style": "sector_boundary", "file": "../maps/LIEO_EW0.json", "color": "#E6E689", "active": false, "key": "Alt+9" }
   ]
 }

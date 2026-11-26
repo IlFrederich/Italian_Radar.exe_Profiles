@@ -61,8 +61,8 @@
                 {
                   "fix": "AJO",
                   "inbound": "CORSI",
-                  "min_nm": 8,
-                  "max_nm": 12,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -82,8 +82,8 @@
                 {
                   "fix": "ELSAG",
                   "inbound": "MINKA",
-                  "min_nm": 17,
-                  "max_nm": 22,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -103,8 +103,8 @@
                 {
                   "fix": "AJO",
                   "inbound": "CORSI",
-                  "min_nm": 8,
-                  "max_nm": 12,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -124,8 +124,8 @@
                 {
                   "fix": "ELSAG",
                   "inbound": "MINKA",
-                  "min_nm": 17,
-                  "max_nm": 22,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -145,8 +145,8 @@
                 {
                   "fix": "KOVAS",
                   "inbound": "EKPOD",
-                  "min_nm": 12,
-                  "max_nm": 16,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -166,8 +166,8 @@
                 {
                   "fix": "ALEDI",
                   "inbound": "LABOM",
-                  "min_nm": 10,
-                  "max_nm": 15,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -187,8 +187,8 @@
                 {
                   "fix": "TINTO",
                   "inbound": "BATOX",
-                  "min_nm": 8,
-                  "max_nm": 12,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -208,8 +208,8 @@
                 {
                   "fix": "ESINO",
                   "inbound": "ABIDU",
-                  "min_nm": 8,
-                  "max_nm": 12,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -229,8 +229,8 @@
                 {
                   "fix": "ROXAN",
                   "inbound": "ATNET",
-                  "min_nm": 15,
-                  "max_nm": 20,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -250,8 +250,8 @@
                 {
                   "fix": "QUENN",
                   "inbound": "SUKUN",
-                  "min_nm": 15,
-                  "max_nm": 20,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -276,8 +276,8 @@
               {
                 "fix": "MAGOP",
                 "inbound": "PELOS",
-                "min_nm": 12,
-                "max_nm": 17,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -297,8 +297,8 @@
               {
                 "fix": "BAVON",
                 "inbound": "ELSAG",
-                "min_nm": 8,
-                "max_nm": 12,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -318,8 +318,8 @@
               {
                 "fix": "LIBLO",
                 "inbound": "REVDO",
-                "min_nm": 10,
-                "max_nm": 15,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -339,8 +339,8 @@
               {
                 "fix": "OKROK",
                 "inbound": "CORSI",
-                "min_nm": 10,
-                "max_nm": 15,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -360,8 +360,8 @@
               {
                 "fix": "ROMPO",
                 "inbound": "MINKA",
-                "min_nm": 25,
-                "max_nm": 30,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -381,8 +381,8 @@
               {
                 "fix": "ATNET",
                 "inbound": "MOROB",
-                "min_nm": 25,
-                "max_nm": 30,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -402,8 +402,8 @@
               {
                 "fix": "RAMEN",
                 "inbound": "SODIO",
-                "min_nm": 15,
-                "max_nm": 20,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -434,64 +434,64 @@
               "sids": [
                 {
                   "name": "TEREZ9Q",
+                  "outbound_to": [["KUPIM"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "OKIVA9Q",
+                  "outbound_to": [["OMEDA"], ["RATAP"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "OLBEK9Q",
+                  "outbound_to": [["IBROS"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "BATOX9Q",
+                  "outbound_to": [["TINTO"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "INDUM9Q",
+                  "outbound_to": [["KIFMI"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "SUTAD9Q",
+                  "outbound_to": [["XATOS"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "LABOM9Q",
+                  "outbound_to": [["CAR"], ["ABKON"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "SUKUN9Q",
+                  "outbound_to": [["RUVIP"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "ATNET9Q",
+                  "outbound_to": [["ROXAN"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 }
@@ -519,50 +519,50 @@
               "sids": [
                 {
                   "name": "GOPAT7U",
+                  "outbound_to": [["BEBEV"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "POULP7U",
+                  "outbound_to": [["MOULE"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "GINOX7U",
+                  "outbound_to": [["KIFMI"], ["APRUR"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "SUPUX7U",
+                  "outbound_to": [["REQIN"], ["KUPIM"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "SODIO7U",
+                  "outbound_to": [["CAR"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "MINKA7U",
+                  "outbound_to": [["TINTO"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "ORVEX7U",
+                  "outbound_to": [["POKAV"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 }
@@ -603,8 +603,8 @@
                 {
                   "fix": "AJO",
                   "inbound": "CORSI",
-                  "min_nm": 8,
-                  "max_nm": 12,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -624,8 +624,8 @@
                 {
                   "fix": "ELSAG",
                   "inbound": "MINKA",
-                  "min_nm": 17,
-                  "max_nm": 22,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -645,8 +645,8 @@
                 {
                   "fix": "TINTO",
                   "inbound": "BATOX",
-                  "min_nm": 8,
-                  "max_nm": 12,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -666,8 +666,8 @@
                 {
                   "fix": "TINTO",
                   "inbound": "BATOX",
-                  "min_nm": 8,
-                  "max_nm": 12,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -687,8 +687,8 @@
                 {
                   "fix": "TINTO",
                   "inbound": "BATOX",
-                  "min_nm": 8,
-                  "max_nm": 12,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -708,8 +708,8 @@
                 {
                   "fix": "ESINO",
                   "inbound": "ABIDU",
-                  "min_nm": 8,
-                  "max_nm": 12,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -729,8 +729,8 @@
                 {
                   "fix": "QUENN",
                   "inbound": "SUKUN",
-                  "min_nm": 15,
-                  "max_nm": 20,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -750,8 +750,8 @@
                 {
                   "fix": "ROXAN",
                   "inbound": "ATNET",
-                  "min_nm": 15,
-                  "max_nm": 20,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -771,8 +771,8 @@
                 {
                   "fix": "KOVAS",
                   "inbound": "EKPOD",
-                  "min_nm": 12,
-                  "max_nm": 16,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -792,8 +792,8 @@
                 {
                   "fix": "ALEDI",
                   "inbound": "LABOM",
-                  "min_nm": 10,
-                  "max_nm": 15,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -818,8 +818,8 @@
               {
                 "fix": "MAGOP",
                 "inbound": "PELOS",
-                "min_nm": 12,
-                "max_nm": 17,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -839,8 +839,8 @@
               {
                 "fix": "LIBLO",
                 "inbound": "REVDO",
-                "min_nm": 10,
-                "max_nm": 15,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -860,8 +860,8 @@
               {
                 "fix": "OKROK",
                 "inbound": "CORSI",
-                "min_nm": 10,
-                "max_nm": 15,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -881,8 +881,8 @@
               {
                 "fix": "ROMPO",
                 "inbound": "MINKA",
-                "min_nm": 25,
-                "max_nm": 30,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -902,8 +902,8 @@
               {
                 "fix": "ATNET",
                 "inbound": "MOROB",
-                "min_nm": 25,
-                "max_nm": 30,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -923,8 +923,8 @@
               {
                 "fix": "RAMEN",
                 "inbound": "SODIO",
-                "min_nm": 15,
-                "max_nm": 20,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -944,8 +944,8 @@
               {
                 "fix": "BAVON",
                 "inbound": "ELSAG",
-                "min_nm": 8,
-                "max_nm": 12,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -976,64 +976,64 @@
               "sids": [
                 {
                   "name": "TEREZ8K",
+                  "outbound_to": [["KUPIM"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "OKIVA8K",
+                  "outbound_to": [["OMEDA"], ["RATAP"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "INDUM8K",
+                  "outbound_to": [["KIFMI"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "OLBEK7K",
+                  "outbound_to": [["IBROS"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "BATOX7K",
+                  "outbound_to": [["TINTO"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "ATNET8K",
+                  "outbound_to": [["ROXAN"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "SUKUN7K",
+                  "outbound_to": [["RUVIP"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "SUTAD8K",
+                  "outbound_to": [["XATOS"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "LABOM8K",
+                  "outbound_to": [["CAR"], ["ABKON"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 }
@@ -1061,50 +1061,50 @@
               "sids": [
                 {
                   "name": "GOPAT7X",
+                  "outbound_to": [["BEBEV"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "POULP7X",
+                  "outbound_to": [["MOULE"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "GINOX7X",
+                  "outbound_to": [["KIFMI"], ["APRUR"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "SUPUX7X",
+                  "outbound_to": [["REQIN"], ["KUPIM"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "MINKA7X",
+                  "outbound_to": [["TINTO"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "ORVEX7X",
+                  "outbound_to": [["POKAV"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "SODIO7X",
+                  "outbound_to": [["CAR"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 }
@@ -1145,8 +1145,8 @@
                 {
                   "fix": "AJO",
                   "inbound": "CORSI",
-                  "min_nm": 8,
-                  "max_nm": 12,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -1166,8 +1166,8 @@
                 {
                   "fix": "ELSAG",
                   "inbound": "MINKA",
-                  "min_nm": 17,
-                  "max_nm": 22,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -1187,8 +1187,8 @@
                 {
                   "fix": "AJO",
                   "inbound": "CORSI",
-                  "min_nm": 8,
-                  "max_nm": 12,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -1208,8 +1208,8 @@
                 {
                   "fix": "ELSAG",
                   "inbound": "MINKA",
-                  "min_nm": 17,
-                  "max_nm": 22,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -1229,8 +1229,8 @@
                 {
                   "fix": "KOVAS",
                   "inbound": "EKPOD",
-                  "min_nm": 12,
-                  "max_nm": 16,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -1250,8 +1250,8 @@
                 {
                   "fix": "ALEDI",
                   "inbound": "LABOM",
-                  "min_nm": 10,
-                  "max_nm": 15,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -1271,8 +1271,8 @@
                 {
                   "fix": "TINTO",
                   "inbound": "BATOX",
-                  "min_nm": 8,
-                  "max_nm": 12,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -1292,8 +1292,8 @@
                 {
                   "fix": "ESINO",
                   "inbound": "ABIDU",
-                  "min_nm": 8,
-                  "max_nm": 12,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -1313,8 +1313,8 @@
                 {
                   "fix": "ROXAN",
                   "inbound": "ATNET",
-                  "min_nm": 15,
-                  "max_nm": 20,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -1334,8 +1334,8 @@
                 {
                   "fix": "QUENN",
                   "inbound": "SUKUN",
-                  "min_nm": 15,
-                  "max_nm": 20,
+                  "min_nm": 23,
+                  "max_nm": 28,
                   "station": "EW0"
                 }
               ],
@@ -1360,8 +1360,8 @@
               {
                 "fix": "MAGOP",
                 "inbound": "PELOS",
-                "min_nm": 12,
-                "max_nm": 17,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -1381,8 +1381,8 @@
               {
                 "fix": "LIBLO",
                 "inbound": "REVDO",
-                "min_nm": 10,
-                "max_nm": 15,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -1402,8 +1402,8 @@
               {
                 "fix": "OKROK",
                 "inbound": "CORSI",
-                "min_nm": 10,
-                "max_nm": 15,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -1423,8 +1423,8 @@
               {
                 "fix": "ROMPO",
                 "inbound": "MINKA",
-                "min_nm": 25,
-                "max_nm": 30,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -1444,8 +1444,8 @@
               {
                 "fix": "ATNET",
                 "inbound": "MOROB",
-                "min_nm": 25,
-                "max_nm": 30,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -1465,8 +1465,8 @@
               {
                 "fix": "RAMEN",
                 "inbound": "SODIO",
-                "min_nm": 15,
-                "max_nm": 20,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -1486,8 +1486,8 @@
               {
                 "fix": "BAVON",
                 "inbound": "ELSAG",
-                "min_nm": 8,
-                "max_nm": 12,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -1518,64 +1518,64 @@
               "sids": [
                 {
                   "name": "TEREZ9Q",
+                  "outbound_to": [["KUPIM"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "OKIVA9Q",
+                  "outbound_to": [["OMEDA"], ["RATAP"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "OLBEK9Q",
+                  "outbound_to": [["IBROS"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "BATOX9Q",
+                  "outbound_to": [["TINTO"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "INDUM9Q",
+                  "outbound_to": [["KIFMI"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "SUTAD9Q",
+                  "outbound_to": [["XATOS"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "LABOM9Q",
+                  "outbound_to": [["CAR"], ["ABKON"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "SUKUN9Q",
+                  "outbound_to": [["RUVIP"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "ATNET9Q",
+                  "outbound_to": [["ROXAN"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 }
@@ -1603,50 +1603,50 @@
               "sids": [
                 {
                   "name": "GOPAT7X",
+                  "outbound_to": [["BEBEV"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "POULP7X",
+                  "outbound_to": [["MOULE"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "GINOX7X",
+                  "outbound_to": [["KIFMI"], ["APRUR"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "SUPUX7X",
+                  "outbound_to": [["REQIN"], ["KUPIM"]],
                   "contacts": "EW0",
-                  "exit_station": "LFMM",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "MINKA7X",
+                  "outbound_to": [["TINTO"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "ORVEX7X",
+                  "outbound_to": [["POKAV"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "SODIO7X",
+                  "outbound_to": [["CAR"]],
                   "contacts": "EW0",
-                  "exit_station": "EW1",
                   "final_xfl": 180,
                   "then_climb": true
                 }
@@ -1736,8 +1736,8 @@
             {
               "fix": "AJO",
               "inbound": "CORSI",
-              "min_nm": 8,
-              "max_nm": 12,
+              "min_nm": 23,
+              "max_nm": 28,
               "station": "EW0"
             }
           ],
@@ -1757,8 +1757,8 @@
             {
               "fix": "ELSAG",
               "inbound": "MINKA",
-              "min_nm": 17,
-              "max_nm": 22,
+              "min_nm": 23,
+              "max_nm": 28,
               "station": "EW0"
             }
           ],
@@ -1778,8 +1778,8 @@
             {
               "fix": "TINTO",
               "inbound": "BATOX",
-              "min_nm": 8,
-              "max_nm": 12,
+              "min_nm": 23,
+              "max_nm": 28,
               "station": "EW0"
             }
           ],
@@ -1799,8 +1799,8 @@
             {
               "fix": "TINTO",
               "inbound": "BATOX",
-              "min_nm": 8,
-              "max_nm": 12,
+              "min_nm": 23,
+              "max_nm": 28,
               "station": "EW0"
             }
           ],
@@ -1820,8 +1820,8 @@
             {
               "fix": "TINTO",
               "inbound": "BATOX",
-              "min_nm": 8,
-              "max_nm": 12,
+              "min_nm": 23,
+              "max_nm": 28,
               "station": "EW0"
             }
           ],
@@ -1841,8 +1841,8 @@
             {
               "fix": "ESINO",
               "inbound": "ABIDU",
-              "min_nm": 8,
-              "max_nm": 12,
+              "min_nm": 23,
+              "max_nm": 28,
               "station": "EW0"
             }
           ],
@@ -1862,8 +1862,8 @@
             {
               "fix": "QUENN",
               "inbound": "SUKUN",
-              "min_nm": 15,
-              "max_nm": 20,
+              "min_nm": 23,
+              "max_nm": 28,
               "station": "EW0"
             }
           ],
@@ -1883,8 +1883,8 @@
             {
               "fix": "ROXAN",
               "inbound": "ATNET",
-              "min_nm": 15,
-              "max_nm": 20,
+              "min_nm": 23,
+              "max_nm": 28,
               "station": "EW0"
             }
           ],
@@ -1904,8 +1904,8 @@
             {
               "fix": "KOVAS",
               "inbound": "EKPOD",
-              "min_nm": 12,
-              "max_nm": 16,
+              "min_nm": 23,
+              "max_nm": 28,
               "station": "EW0"
             }
           ],
@@ -1925,8 +1925,8 @@
             {
               "fix": "ALEDI",
               "inbound": "LABOM",
-              "min_nm": 10,
-              "max_nm": 15,
+              "min_nm": 23,
+              "max_nm": 28,
               "station": "EW0"
             }
           ],
@@ -1951,8 +1951,8 @@
               {
                 "fix": "MAGOP",
                 "inbound": "PELOS",
-                "min_nm": 12,
-                "max_nm": 17,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -1972,8 +1972,8 @@
               {
                 "fix": "BAVON",
                 "inbound": "ELSAG",
-                "min_nm": 8,
-                "max_nm": 12,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -1993,8 +1993,8 @@
               {
                 "fix": "LIBLO",
                 "inbound": "REVDO",
-                "min_nm": 10,
-                "max_nm": 15,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -2014,8 +2014,8 @@
               {
                 "fix": "OKROK",
                 "inbound": "CORSI",
-                "min_nm": 10,
-                "max_nm": 15,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -2035,8 +2035,8 @@
               {
                 "fix": "ROMPO",
                 "inbound": "MINKA",
-                "min_nm": 25,
-                "max_nm": 30,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -2056,8 +2056,8 @@
               {
                 "fix": "ATNET",
                 "inbound": "MOROB",
-                "min_nm": 25,
-                "max_nm": 30,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -2077,8 +2077,8 @@
               {
                 "fix": "RAMEN",
                 "inbound": "SODIO",
-                "min_nm": 15,
-                "max_nm": 20,
+                "min_nm": 23,
+                "max_nm": 28,
                 "station": "EW0"
               }
             ],
@@ -2116,64 +2116,64 @@
           "sids": [
             {
               "name": "TEREZ8K",
+              "outbound_to": [["KUPIM"]],
               "contacts": "EW0",
-              "exit_station": "LFMM",
               "final_xfl": 180,
               "then_climb": true
             },
             {
               "name": "OKIVA8K",
+              "outbound_to": [["OMEDA"], ["RATAP"]],
               "contacts": "EW0",
-              "exit_station": "LFMM",
               "final_xfl": 180,
               "then_climb": true
             },
             {
               "name": "INDUM8K",
+              "outbound_to": [["KIFMI"]],
               "contacts": "EW0",
-              "exit_station": "LFMM",
               "final_xfl": 180,
               "then_climb": true
             },
             {
               "name": "OLBEK7K",
+              "outbound_to": [["IBROS"]],
               "contacts": "EW0",
-              "exit_station": "EW1",
               "final_xfl": 180,
               "then_climb": true
             },
             {
               "name": "BATOX7K",
+              "outbound_to": [["TINTO"]],
               "contacts": "EW0",
-              "exit_station": "EW1",
               "final_xfl": 180,
               "then_climb": true
             },
             {
               "name": "ATNET8K",
+              "outbound_to": [["ROXAN"]],
               "contacts": "EW0",
-              "exit_station": "EW1",
               "final_xfl": 180,
               "then_climb": true
             },
             {
               "name": "SUKUN7K",
+              "outbound_to": [["RUVIP"]],
               "contacts": "EW0",
-              "exit_station": "EW1",
               "final_xfl": 180,
               "then_climb": true
             },
             {
               "name": "SUTAD8K",
+              "outbound_to": [["XATOS"]],
               "contacts": "EW0",
-              "exit_station": "EW1",
               "final_xfl": 180,
               "then_climb": true
             },
             {
               "name": "LABOM8K",
+              "outbound_to": [["CAR"], ["ABKON"]],
               "contacts": "EW0",
-              "exit_station": "EW1",
               "final_xfl": 180,
               "then_climb": true
             }
@@ -2201,50 +2201,50 @@
           "sids": [
             {
               "name": "GOPAT7U",
+              "outbound_to": [["BEBEV"]],
               "contacts": "EW0",
-              "exit_station": "LFMM",
               "final_xfl": 180,
               "then_climb": true
             },
             {
               "name": "POULP7U",
+              "outbound_to": [["MOULE"]],
               "contacts": "EW0",
-              "exit_station": "LFMM",
               "final_xfl": 180,
               "then_climb": true
             },
             {
               "name": "GINOX7U",
+              "outbound_to": [["KIFMI"], ["APRUR"]],
               "contacts": "EW0",
-              "exit_station": "LFMM",
               "final_xfl": 180,
               "then_climb": true
             },
             {
               "name": "SUPUX7U",
+              "outbound_to": [["REQIN"], ["KUPIM"]],
               "contacts": "EW0",
-              "exit_station": "LFMM",
               "final_xfl": 180,
               "then_climb": true
             },
             {
               "name": "SODIO7U",
+              "outbound_to": [["CAR"]],
               "contacts": "EW0",
-              "exit_station": "EW1",
               "final_xfl": 180,
               "then_climb": true
             },
             {
               "name": "MINKA7U",
+              "outbound_to": [["TINTO"]],
               "contacts": "EW0",
-              "exit_station": "EW1",
               "final_xfl": 180,
               "then_climb": true
             },
             {
               "name": "ORVEX7U",
+              "outbound_to": [["POKAV"]],
               "contacts": "EW0",
-              "exit_station": "EW1",
               "final_xfl": 180,
               "then_climb": true
             }
