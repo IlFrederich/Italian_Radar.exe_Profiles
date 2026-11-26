@@ -36,7 +36,9 @@
       "BRL": ["bergamo", "bergamow"],
       "TOP": ["torino"],
       "VOG": ["voghera"],
-      "SES": ["sestri", "sestree"]
+      "SES": ["sestri", "sestree"],
+      "AJO": ["ayaccio", "ayaccho"],
+      "AEA": ["alghero"]
     },
     "airlines": {
       "RYR": ["ryanair", "rein air", "rhein air", "rainier"],
@@ -62,6 +64,8 @@
     "VOG": "voghera",
     "SES": "sestri",
     "TZO": "trezzo",
-    "VIC": "vicenza"
+    "VIC": "vicenza",
+    "AJO": "ayaccho",
+    "AEA": "alghero"
   }
 }
