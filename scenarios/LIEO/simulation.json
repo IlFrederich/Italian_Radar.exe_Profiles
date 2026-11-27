@@ -98,7 +98,7 @@
               "transition": "MILIS",
               "from": "LFMM",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "AJO",
@@ -119,7 +119,7 @@
               "transition": "MILIS",
               "from": "LFMM",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "ELSAG",
@@ -140,7 +140,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "KOVAS",
@@ -161,7 +161,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "ALEDI",
@@ -182,7 +182,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "TINTO",
@@ -203,7 +203,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "ESINO",
@@ -224,7 +224,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "ROXAN",
@@ -245,7 +245,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "QUENN",
@@ -598,7 +598,7 @@
               "transition": "SENAL",
               "from": "LFMM",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "AJO",
@@ -619,7 +619,7 @@
               "transition": "SENAL",
               "from": "LFMM",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "ELSAG",
@@ -682,7 +682,7 @@
               "transition": "SENAL",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "TINTO",
@@ -703,7 +703,7 @@
               "transition": "SENAL",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "ESINO",
@@ -724,7 +724,7 @@
               "transition": "SENAL",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "QUENN",
@@ -745,7 +745,7 @@
               "transition": "SENAL",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "ROXAN",
@@ -766,7 +766,7 @@
               "transition": "SENAL",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "KOVAS",
@@ -787,7 +787,7 @@
               "transition": "SENAL",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "ALEDI",
@@ -976,14 +976,14 @@
               "sids": [
                 {
                   "name": "TEREZ8K",
-                  "outbound_to": [["KUPIM"]],
+                  "outbound_to": [["OMEDA"]],
                   "contacts": "EW0",
                   "final_xfl": 180,
                   "then_climb": true
                 },
                 {
                   "name": "OKIVA8K",
-                  "outbound_to": [["OMEDA"], ["RATAP"]],
+                  "outbound_to": [["RATAP"]],
                   "contacts": "EW0",
                   "final_xfl": 180,
                   "then_climb": true
@@ -1182,7 +1182,7 @@
               "transition": "MILIS",
               "from": "LFMM",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "AJO",
@@ -1203,7 +1203,7 @@
               "transition": "MILIS",
               "from": "LFMM",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "ELSAG",
@@ -1224,7 +1224,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "KOVAS",
@@ -1245,7 +1245,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "ALEDI",
@@ -1266,7 +1266,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "TINTO",
@@ -1287,7 +1287,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "ESINO",
@@ -1308,7 +1308,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "ROXAN",
@@ -1329,7 +1329,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
-              "per_hour": 8,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "QUENN",
@@ -1731,7 +1731,7 @@
           "transition": "SENAL",
           "from": "LFMM",
           "descending_to": true,
-          "per_hour": 8,
+          "per_hour": 5,
           "spawns": [
             {
               "fix": "AJO",
@@ -1752,7 +1752,7 @@
           "transition": "SENAL",
           "from": "LFMM",
           "descending_to": true,
-          "per_hour": 8,
+          "per_hour": 5,
           "spawns": [
             {
               "fix": "ELSAG",
@@ -1815,7 +1815,7 @@
           "transition": "SENAL",
           "from": "EW1",
           "descending_to": true,
-          "per_hour": 8,
+          "per_hour": 5,
           "spawns": [
             {
               "fix": "TINTO",
@@ -1836,7 +1836,7 @@
           "transition": "SENAL",
           "from": "EW1",
           "descending_to": true,
-          "per_hour": 8,
+          "per_hour": 5,
           "spawns": [
             {
               "fix": "ESINO",
@@ -1857,7 +1857,7 @@
           "transition": "SENAL",
           "from": "EW1",
           "descending_to": true,
-          "per_hour": 8,
+          "per_hour": 5,
           "spawns": [
             {
               "fix": "QUENN",
@@ -1878,7 +1878,7 @@
           "transition": "SENAL",
           "from": "EW1",
           "descending_to": true,
-          "per_hour": 8,
+          "per_hour": 5,
           "spawns": [
             {
               "fix": "ROXAN",
@@ -1899,7 +1899,7 @@
           "transition": "SENAL",
           "from": "EW1",
           "descending_to": true,
-          "per_hour": 8,
+          "per_hour": 5,
           "spawns": [
             {
               "fix": "KOVAS",
@@ -1920,7 +1920,7 @@
           "transition": "SENAL",
           "from": "EW1",
           "descending_to": true,
-          "per_hour": 8,
+          "per_hour": 5,
           "spawns": [
             {
               "fix": "ALEDI",

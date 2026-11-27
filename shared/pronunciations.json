@@ -37,7 +37,7 @@
       "TOP": ["torino"],
       "VOG": ["voghera"],
       "SES": ["sestri", "sestree"],
-      "AJO": ["ayaccio", "ayaccho"],
+      "AJO": ["ayaccio", "ayaccho", "aglaiccio", "ajaccio", "a jacchio", "adjiacco", "adjacco"],
       "AEA": ["alghero"]
     },
     "airlines": {
@@ -65,7 +65,7 @@
     "SES": "sestri",
     "TZO": "trezzo",
     "VIC": "vicenza",
-    "AJO": "ayaccho",
+    "AJO": "ayaccio",
     "AEA": "alghero"
   }
 }
