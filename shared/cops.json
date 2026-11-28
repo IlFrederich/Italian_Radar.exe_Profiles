@@ -1131,7 +1131,9 @@
     "DIKEL": {"lat": 41.548056, "lon": 9.113611},
     "EPIKU": {"lat": 40.857222, "lon": 8.109722},
     "USEPI": {"lat": 40.446389, "lon": 8.398889},
-    "GOKMI": {"lat": 40.437778, "lon": 8.239444}
+    "GOKMI": {"lat": 40.437778, "lon": 8.239444},
+    "D052S": {"navaid": "SME", "radial": 52, "dme": 19},
+    "D350R": {"navaid": "RMC", "radial": 350, "dme": 12}
   },
   "_holds": "Published holding patterns, by airport ICAO, then by fix: inbound is the inbound course in degrees magnetic (with that airport's magnetic variation), turn is left or right. A STAR to that airport whose last fix has a hold ends in it: the crew enters it (direct, offset or parallel entry as ICAO) and holds until given a heading or a direct. ATC can also send an aircraft to any hold of its airport on its route (\"hold BENTO as published\"), and a go-around with \"hold\": true holds at its route's last fix. Legs are 1 minute at or below FL140, 1.5 above. Only airports with an active runway in the simulation are used; every entry is checked. Sources: EGLL from the RNAV hold coding tables, AD 2.EGLL-7-18 and 7-19; LIRI TO BE COMPLETED from the LIRI RNP STARs RWY 05 chart (HP boxes); LIRN from the Lido RNAV STARs RWY 24 chart (HP boxes); LIRF CMP and IKNIF from the 16L and 16R missed approaches (user); EDDF from the ED Procedure data set of DFS (aip.dfs.de/datasets, CC BY 4.0); their levels and speeds are not used.",
   "holds": {
