@@ -1,0 +1,53 @@
+{
+  "_comment": "DRAFT. Olbia Costa Smeralda. Runway ends from the LIXX-Italy 2610 .sct [RUNWAY] (thresholds as drawn there; the runway has displaced thresholds); magnetic variation 3.0 from the chart (VAR 3 E; the .sct bearings 053/233 against 55.3 true would give 2.3). Elevation 37 ft (AD ELEV on the charts). ILS glide slope 3.5 deg for RWY 05 (published, PAPI too; RWY 23 is 3.0). Only RWY 05 has approaches here, as asked. Transition from the .ese ILS: SENAL CI05 EO507 (EO507 is the FAF, 10.0 NM from the 05 threshold; CI05 12.8 NM; SENAL 15.4 NM, the end of the RNAV trombone for the 3R/4R/2T/2Q STARs). The .ese has no RNP approach for 05 and no ILS letter. Not in the EuroScope files, to check in AIP AD 2 LIEO: intercept altitude (3000 ft stands in), level and speed restrictions of CI05 and EO507 (only SENAL 5000 / max 210 kt, from the STAR chart) and the go-around routes (none yet).",
+  "icao": "LIEO",
+  "name": "Olbia Costa Smeralda",
+  "elevation_ft": 37,
+  "magnetic_variation": 3.0,
+  "runways": [
+    {
+      "ends": [
+        {
+          "name": "05",
+          "lat": 40.893661,
+          "lon": 9.508075,
+          "glide_slope_deg": 3.5,
+          "intercept_altitude_ft": 5000,
+          "approaches": [
+            {
+              "type": "ILS",
+              "transitions": [
+                [
+                  "SENAL/5000/210",
+                  "CI05/4000",
+                  "EO507/3800"
+                ]
+              ],
+              "go_around": {"station": "EW0", "altitude_ft": 5000, "route": [ "MA051/210-", "MA052/210-", "MA053/210-", "MA054/210-", "MA055/210-", "EKROB/A5000/210-"], "hold": true}
+            }
+          ]
+        },
+        {
+          "name": "23",
+          "lat": 40.906419,
+          "lon": 9.532456,
+          "glide_slope_deg": 3.0,
+          "intercept_altitude_ft": 3000,
+          "approaches": [
+            {
+              "type": "ILS",
+              "transitions":
+                [
+                  [
+                    "MILIS/3000",
+                    "EO412/3000"
+                  ]
+                ],
+              "go_around": {"station": "EW0", "altitude_ft": 5000, "route": ["SME/185-", "EKROB/A5000/210"], "hold": true}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

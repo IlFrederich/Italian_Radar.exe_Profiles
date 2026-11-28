@@ -1,0 +1,24 @@
+{
+  "_comment": "LIEO (Olbia) MVA altitude labels from the LIEO MRVA LABELs of the LIXX-Italy .ese [FREETEXT] (hundreds of feet, as written there: 65 is 6500 ft).",
+  "labels": [
+    {"text": "6", "lat": 40.926905, "lon": 8.075397},
+    {"text": "6", "lat": 41.096485, "lon": 8.581701},
+    {"text": "3", "lat": 40.766923, "lon": 8.234326},
+    {"text": "4", "lat": 40.605342, "lon": 8.490884},
+    {"text": "6", "lat": 40.35897, "lon": 8.547645},
+    {"text": "6", "lat": 40.712529, "lon": 8.729278},
+    {"text": "90", "lat": 40.480556, "lon": 8.824636},
+    {"text": "90", "lat": 41.122082, "lon": 8.897289},
+    {"text": "90", "lat": 41.235669, "lon": 8.41369},
+    {"text": "6", "lat": 41.23407, "lon": 9.501221},
+    {"text": "5", "lat": 41.048491, "lon": 9.296884},
+    {"text": "TL", "lat": 40.850114, "lon": 9.172011},
+    {"text": "6", "lat": 40.632539, "lon": 9.076653},
+    {"text": "90", "lat": 40.448572, "lon": 9.631017},
+    {"text": "6", "lat": 40.55576, "lon": 9.687778},
+    {"text": "5", "lat": 40.686945, "lon": 9.478899},
+    {"text": "4", "lat": 40.805331, "lon": 9.749079},
+    {"text": "4", "lat": 40.955714, "lon": 9.424409},
+    {"text": "3", "lat": 40.95897, "lon": 10.075292}
+  ]
+}

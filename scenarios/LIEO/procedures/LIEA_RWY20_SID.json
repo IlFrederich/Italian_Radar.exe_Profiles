@@ -1,0 +1,82 @@
+{
+    "airport": "LIEA",
+    "sids": [
+        {
+            "name": "GOPAT7U",
+            "runway": "20",
+            "fixes": [
+                "EA600/A3000/210-",
+                "EA601",
+                "EA602/A6000",
+                "EA603",
+                "EA401",
+                "EA604",
+                "GOPAT/A9000"
+            ]
+        },
+        {
+            "name": "POULP7U",
+            "runway": "20",
+            "fixes": [
+                "EA600/A3000/210-",
+                "EA601",
+                "EA602/A6000",
+                "EA603",
+                "EA401",
+                "EA604",
+                "POULP/A9000"
+            ]
+        },
+        {
+            "name": "GINOX7U",
+            "runway": "20",
+            "fixes": [
+                "EA600/A3000/210-",
+                "EA601",
+                "EA602/A6000",
+                "EA603",
+                "GINOX/A11500"
+            ]
+        },
+        {
+            "name": "SUPUX7U",
+            "runway": "20",
+            "fixes": [
+                "EA600/A3000/210-",
+                "EA601",
+                "SUPUX/A11500"
+            ]
+        },
+        {
+            "name": "SODIO7U",
+            "runway": "20",
+            "fixes": [
+                "EA600/A3000/210-",
+                "EA407/A6000",
+                "SODIO/A9000"
+            ]
+        },
+        {
+            "name": "MINKA7U",
+            "runway": "20",
+            "fixes": [
+                "EA600/A3000/210-",
+                "EA407/A6000",
+                "EA605/A7000",
+                "EA606/A9000",
+                "MINKA"
+            ]
+        },
+        {
+            "name": "ORVEX7U",
+            "runway": "20",
+            "fixes": [
+                "EA600/A3000/210-",
+                "EA407/A6000",
+                "EA605/A7000",
+                "EA606/A9000",
+                "ORVEX/A10000"
+            ]
+        }
+    ]
+}
