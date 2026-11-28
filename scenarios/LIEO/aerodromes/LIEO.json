@@ -23,7 +23,7 @@
                   "EO507/3800"
                 ]
               ],
-              "go_around": {"station": "EW0", "altitude_ft": 5000, "route": [ "MA051/210-", "MA052/210-", "MA053/210-", "MA054/210-", "MA055/210-", "EKROB/A5000/210-"], "hold": true}
+              "go_around": {"station": "EW0", "altitude_ft": 5000, "route": ["C052/D052S/A2500", "C052", "SME091021/ARCR", "EKROB/A5000/210-"], "hold": true}
             }
           ]
         },
