@@ -2,7 +2,7 @@
   "_note": "LIRF SIDs, each from the runway(s) it names. A SID's fixes are written as a STAR's: a name alone, or with restrictions, \"RATIR/5000\" (at 5000 ft), \"RATIR/B5000\" (at or below), \"RATIR/A5000\" (at or above), \"RATIR/B5000/220-\" (and 220 kt or less): a level at or at-or-below holds the climb until the fix is passed. A SID's name may carry its transition (SOSIV5AxSOVAN1E); the pilot never says it. Optional `initial_altitude_ft` on a SID. The station a SID calls and its level are set per SID in simulation.json's departure stream. The SIDs below were imported from a EuroScope sector file by tools/import_ese_sids.py (community data of unknown licence: replace from the AIP before a sale, docs/before-a-sale.md); simulation.json's `sids` lists the files and a `departures` stream lists the SIDs it flies.",
   "airport": "LIRF",
   "sids": [
-  {
+    {
       "name": "NENIG5AxGILIO9G",
       "runway": "25",
       "fixes": [
@@ -13,6 +13,29 @@
         "GILIO/A10000"
       ]
     },
+    {
+      "name": "SOSAK5DxESINO8H",
+      "runway": "25",
+      "fixes": [
+        "RF777/200-",
+        "RF786/200-",
+        "SOSAK/A3000",
+        "TORLI/A3000/210-",
+        "ESINO/A10000"
+      ]
+    },
+    {
+      "name": "SOSAK5DxKONUT8A",
+      "runway": "25",
+      "fixes": [
+        "RF777/200-",
+        "RF786/200-",
+        "SOSAK/A3000",
+        "TORLI/A3000/210-",
+        "KONUT/A10000"
+      ]
+    },
+    
     {
       "name": "SOSAK5AxESINO8H",
       "runway": "25",
@@ -149,7 +172,140 @@
         "GISPA/A5500",
         "PODOX/A10000"
       ]
+    },
+    {
+      "name": "SOSIV7QxSOVAN1E",
+      "runway": "16R",
+      "fixes": [
+        "RF603/A2500",
+        "RF711/A6000",
+        "RF712/A11000",
+        "SOSIV/A11000",
+        "ODUPA",
+        "SOVAN"
+      ]
+    },
+    {
+      "name": "XENOL7KxNEMBO7A",
+      "runway": "16R",
+      "fixes": [
+        "RF603/A2500",
+        "RF709",
+        "XENOL/A4000",
+        "NEMBO/A10000"
+      ]
+    },
+    {
+      "name": "XENOL7KxPODOX9E",
+      "runway": "16R",
+      "fixes": [
+        "RF603/A2500",
+        "RF709",
+        "XENOL/A4000",
+        "GISPA/A5500",
+        "PODOX/A10000"
+      ]
+    },
+    {
+      "name": "SOSAK9BxESINO8H",
+      "runway": "16R",
+      "fixes": [
+        "RF603/A2500",
+        "SOSAK/A3000",
+        "TORLI/A3000",
+        "ESINO/A10000"
+      ]
+    },
+    {
+      "name": "SOSAK9BxKONUT8A",
+      "runway": "16R",
+      "fixes": [
+        "RF603/A2500",
+        "SOSAK/A3000",
+        "TORLI/A3000",
+        "KONUT/A10000"
+      ]
+    },
+    {
+      "name": "XIBRI8BxPEPIX9A",
+      "runway": "16R",
+      "fixes": [
+        "RF603/A2500",
+        "XIBRI/A3000",
+        "ELVIN/A3000",
+        "ADMOP",
+        "PEPIX/A10000"
+      ]
+    },
+    {
+      "name": "XIBRI8BxROTUN8A",
+      "runway": "16R",
+      "fixes": [
+        "RF603/A2500",
+        "XIBRI/A3000",
+        "ELVIN/A3000",
+        "ADMOP",
+        "PEPIX/A10000",
+        "ROTUN/A11000"
+      ]
+    },
+    {
+      "name": "XIBRI8BxRIFFI9G",
+      "runway": "16R",
+      "fixes": [
+        "RF603/A2500",
+        "XIBRI/A3000",
+        "ELVIN/A3000",
+        "RIFFI/A9000"
+      ]
+    },
+    {
+      "name": "XIBRI8BxSIPRO6A",
+      "runway": "16R",
+      "fixes": [
+        "RF603/A2500",
+        "XIBRI/A3000",
+        "DIBVI/A6000",
+        "RMC",
+        "OTKUB/A12000",
+        "FRS",
+        "SIPRO"
+      ]
+    },
+    {
+      "name": "XIBRI8BxTIBER6A",
+      "runway": "16R",
+      "fixes": [
+        "RF603/A2500",
+        "XIBRI/A3000",
+        "DIBVI/A6000",
+        "RMC",
+        "GEGDU/A11000",
+        "TIBER"
+      ]
+    },
+    {
+      "name": "XIBRI8BxOKUNO6A",
+      "runway": "16R",
+      "fixes": [
+        "RF603/A2500",
+        "XIBRI/A3000",
+        "DIBVI/A6000",
+        "RMC",
+        "LELSU/A11000",
+        "OKUNO"
+      ]
+    },
+    {
+      "name": "NENIG8BxGILIO9G",
+      "runway": "16R",
+      "fixes": [
+        "RF601/220-",
+        "R309",
+        "C278/RF711",
+        "NENIG/A4000",
+        "GILIO/A10000"
+      ]
     }
   ]
 }
-  
