@@ -12,16 +12,12 @@
           "name": "07",
           "lat": 41.800617,
           "lon": 12.236819,
-          "glide_slope_deg": null,
-          "intercept_altitude_ft": null,
           "approaches": []
         },
         {
           "name": "25",
           "lat": 41.809628,
           "lon": 12.269475,
-          "glide_slope_deg": null,
-          "intercept_altitude_ft": null,
           "approaches": []
         }
       ]
@@ -32,12 +28,12 @@
           "name": "16L",
           "lat": 41.845969,
           "lon": 12.261494,
-          "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": 2500,
           "approaches": [
             {
               "type": "ILS",
               "letter": "W",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 2500,
               "transitions": [
                 ["SUVOK/A4000/200", "MAVEN", "OXERU/A2500", "FL16L"],
                 ["EXAMA/A4000/200", "IRBES/3000", "OXERU/A2500", "FL16L"]
@@ -49,8 +45,6 @@
           "name": "34R",
           "lat": 41.812444,
           "lon": 12.275525,
-          "glide_slope_deg": null,
-          "intercept_altitude_ft": null,
           "approaches": []
         }
       ]
@@ -61,12 +55,12 @@
           "name": "16R",
           "lat": 41.815517,
           "lon": 12.226364,
-          "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": 2500,
           "approaches": [
             {
               "type": "ILS",
               "letter": "Z",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 2500,
               "transitions": [
                 ["SUVOK/A4000/200", "MAVEN", "CI16R", "FI16R"],
                 ["EXAMA/A4000/200", "MAVEN", "CI16R", "FI16R"]
@@ -78,8 +72,6 @@
           "name": "34L",
           "lat": 41.781994,
           "lon": 12.240403,
-          "glide_slope_deg": null,
-          "intercept_altitude_ft": null,
           "approaches": []
         }
       ]

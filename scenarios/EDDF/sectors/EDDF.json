@@ -99,7 +99,7 @@
       "style": "ils",
       "airport": "EDDF",
       "runway": "25R",
-      "length_nm": 15,
+      "length_nm": 30,
       "active": true,
       "key": "Alt+2"
     },
@@ -109,7 +109,7 @@
       "style": "ils",
       "airport": "EDDF",
       "runway": "25L",
-      "length_nm": 15,
+      "length_nm": 30,
       "active": true,
       "key": "Alt+2"
     },

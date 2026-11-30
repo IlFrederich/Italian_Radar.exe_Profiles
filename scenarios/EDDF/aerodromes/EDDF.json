@@ -1,5 +1,5 @@
 {
-  "_comment": "Frankfurt/Main. Thresholds: the RW07L, RW07C, RW07R, RW25L, RW25C, RW25R and RW18 points of DFS Deutsche Flugsicherung GmbH, aeronautical data sets (aip.dfs.de/datasets), AIRAC 2026-10-29, CC BY 4.0; runway 18 (departures only) given a far end 4000 m south (its \"36\" is never used); elevation 364 ft (OurAirports, public domain). Approaches: the ILS of the same DFS data (25R/07L ILS Y, 3.2 degrees; 25L/07R ILS; 25C/07C ILS Z), each with every transition DFS publishes for it: from the end of both downwinds the STARs fly to (DF416 and DF616 for runways 25, DF444 and DF644 for 07; DFS has vectors from there to the runway transition point, DF426, DF526, DF626, DF454, DF554, DF654, here flown direct) and from the holds (MEFTO, CHA; TAU, FKS), their hold left out, to the intermediate fix. The ILS X of 25C and 07C (a DME arc from FKS) is not coded. Intercept altitudes: 5000 ft for 07L/25R, 4000 ft for the others. Go-around: runway heading to 5000 ft (the published missed approaches are not coded yet). Magnetic variation: the localisers' (true 249.62, magnetic 245.87).",
+  "_comment": "Frankfurt/Main. Thresholds: the RW07L, RW07C, RW07R, RW25L, RW25C, RW25R and RW18 points of DFS Deutsche Flugsicherung GmbH, aeronautical data sets (aip.dfs.de/datasets), AIRAC 2026-10-29, CC BY 4.0; runway 18 (departures only) given a far end 4000 m south (its \"36\" is never used); elevation 364 ft (OurAirports, public domain). Approaches: the ILS of the same DFS data (25R/07L ILS Y, 3.2 degrees, the one flown in parallel approaches with 25L/07R and whenever CAT I with no tailwind (noise abatement); and the ILS Z, 3 degrees (each approach gives its own glide_slope_deg), for low visibility (CAT II/III) or a tailwind, with the same transitions and missed approach; the Y listed first, so it is the one flown until a crew is cleared for the Z; 25L/07R ILS, no letter; 25C/07C ILS Z, not used in parallel approaches), each with every transition DFS publishes for it: from the end of both downwinds the STARs fly to (DF416 and DF616 for runways 25, DF444 and DF644 for 07; DFS has vectors from there to the runway transition point, DF426, DF526, DF626, DF454, DF554, DF654, here flown direct) and from the holds (MEFTO, CHA; TAU, FKS), their hold left out, to the intermediate fix. Every ILS and RNP approach DFS publishes is coded, the first of each runway the one flown unless told otherwise (25R/07L ILS Y; 25C/07C ILS Z; 25L/07R ILS). The ILS X of 25C and 07C: from the FKS hold (left out) out to the DME arc's start (054DF, 056DF), the arc (FKS 27 and 18 NM) flown as a straight line to its end on the extended centreline (052DF, 050DF; the line lies 1.1 and 1.5 NM inside the arc at most), then the final from DF520, DF560; its missed approach climbs on the runway course to 5000 ft and turns direct to FKS, flown here as the ILS Z's to DF585 (25C, then FKS) or DF575 (07C). The RNP Y (3.2 degrees) and Z (3.0) of every runway: the ILS's transitions, intercept altitude and missed approach (DFS's are the same; the RNP's FAF differs only). The RNP X of 25C, 25L, 07C, 07R (the short night approaches: from ORVIV or KUGUK, ULNOK or IBLUS, the G and R STARs' ends, those STARs not in the scenario): down to the final approach fix at 2000 ft (RATRU, TITUT, TIXAK, BOGVO, 5 NM out), joined there at an angle, 3 degrees; the missed approach the runway's. The GLS Y and Z are not coded (the game has ILS and RNP only). Intercept altitudes: 5000 ft for 07L/25R, 4000 ft for the others. Go-around: the published missed approach of the ILS coded (the same for every ILS of a runway; DFS's procedure legs and their texts), at 5000 ft and into the published hold at its last fix (DFS's ends there): 07L to DF363, left turn to DF362, DF473 and TAU; 25R to DF490 (right turn), DF491, DF492 and MEFTO; 07C, 07R, 25C and 25L climb on the runway course after their last coded point (DF575; DF675, DF278; DF585; DF290, DF685) to 5000 ft and then turn direct to FKS (07) or CHA (25): here the turn is made at that last point, which lies 8 to 11 NM out, where a jet is about at 5000 ft. The speed limits are DFS's (the 'max IAS until' of each leg, at its fix; 220 kt until 5000 ft at the points before the turn). Magnetic variation: the localisers' (true 249.62, magnetic 245.87).",
   "icao": "EDDF",
   "name": "Frankfurt",
   "elevation_ft": 364,
@@ -11,12 +11,12 @@
           "name": "07L",
           "lat": 50.037055,
           "lon": 8.497078,
-          "glide_slope_deg": 3.2,
-          "intercept_altitude_ft": 5000,
           "approaches": [
             {
               "type": "ILS",
               "letter": "Y",
+              "glide_slope_deg": 3.2,
+              "intercept_altitude_ft": 5000,
               "transitions": [
                 [
                   "DF444",
@@ -38,7 +38,123 @@
                 ]
               ],
               "go_around": {
-                "altitude_ft": 5000
+                "altitude_ft": 5000,
+                "route": [
+                  "DF363",
+                  "DF362/210-",
+                  "DF473/220-",
+                  "TAU/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "_note": "glide_slope_deg and intercept_altitude_ft are each approach's own: this Z 3.0 degrees, the Y before it 3.2, both 5000 ft",
+              "type": "ILS",
+              "letter": "Z",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 5000,
+              "transitions": [
+                [
+                  "DF444",
+                  "DF454/A5000",
+                  "DF453/A5000",
+                  "DF470/A5000/220-"
+                ],
+                [
+                  "DF644",
+                  "DF454/A5000",
+                  "DF453/A5000",
+                  "DF470/A5000/220-"
+                ],
+                [
+                  "TAU/A5000",
+                  "DF472/A5000",
+                  "DF471/A5000",
+                  "DF470/A5000/220-"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF363",
+                  "DF362/210-",
+                  "DF473/220-",
+                  "TAU/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "letter": "Y",
+              "glide_slope_deg": 3.2,
+              "intercept_altitude_ft": 5000,
+              "transitions": [
+                [
+                  "DF444",
+                  "DF454/A5000",
+                  "DF453/A5000",
+                  "DF470/A5000/220-"
+                ],
+                [
+                  "DF644",
+                  "DF454/A5000",
+                  "DF453/A5000",
+                  "DF470/A5000/220-"
+                ],
+                [
+                  "TAU/A5000",
+                  "DF472/A5000",
+                  "DF471/A5000",
+                  "DF470/A5000/220-"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF363",
+                  "DF362/210-",
+                  "DF473/220-",
+                  "TAU/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "letter": "Z",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 5000,
+              "transitions": [
+                [
+                  "DF444",
+                  "DF454/A5000",
+                  "DF453/A5000",
+                  "DF470/A5000/220-"
+                ],
+                [
+                  "DF644",
+                  "DF454/A5000",
+                  "DF453/A5000",
+                  "DF470/A5000/220-"
+                ],
+                [
+                  "TAU/A5000",
+                  "DF472/A5000",
+                  "DF471/A5000",
+                  "DF470/A5000/220-"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF363",
+                  "DF362/210-",
+                  "DF473/220-",
+                  "TAU/5000/250-"
+                ],
+                "hold": true
               }
             }
           ]
@@ -47,12 +163,12 @@
           "name": "25R",
           "lat": 50.045825,
           "lon": 8.533716,
-          "glide_slope_deg": 3.2,
-          "intercept_altitude_ft": 5000,
           "approaches": [
             {
               "type": "ILS",
-              "letter": "Y",
+              "letter": "Z",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 5000,
               "transitions": [
                 [
                   "DF416",
@@ -78,7 +194,134 @@
                 ]
               ],
               "go_around": {
-                "altitude_ft": 5000
+                "altitude_ft": 5000,
+                "route": [
+                  "DF490/185-",
+                  "DF491/210-",
+                  "DF492/230-",
+                  "MEFTO/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "ILS",
+              "letter": "Y",
+              "glide_slope_deg": 3.2,
+              "intercept_altitude_ft": 5000,
+              "transitions": [
+                [
+                  "DF416",
+                  "DF426/A5000",
+                  "DF425/A5000",
+                  "DF424/A5000",
+                  "DF423/A5000",
+                  "DF480/A5000/220-"
+                ],
+                [
+                  "DF616",
+                  "DF426/A5000",
+                  "DF425/A5000",
+                  "DF424/A5000",
+                  "DF423/A5000",
+                  "DF480/A5000/220-"
+                ],
+                [
+                  "MEFTO/A5000",
+                  "DF482/A5000",
+                  "DF481/A5000",
+                  "DF480/A5000/220-"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF490/185-",
+                  "DF491/210-",
+                  "DF492/230-",
+                  "MEFTO/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "letter": "Y",
+              "glide_slope_deg": 3.2,
+              "intercept_altitude_ft": 5000,
+              "transitions": [
+                [
+                  "DF416",
+                  "DF426/A5000",
+                  "DF425/A5000",
+                  "DF424/A5000",
+                  "DF423/A5000",
+                  "DF480/A5000/220-"
+                ],
+                [
+                  "DF616",
+                  "DF426/A5000",
+                  "DF425/A5000",
+                  "DF424/A5000",
+                  "DF423/A5000",
+                  "DF480/A5000/220-"
+                ],
+                [
+                  "MEFTO/A5000",
+                  "DF482/A5000",
+                  "DF481/A5000",
+                  "DF480/A5000/220-"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF490/185-",
+                  "DF491/210-",
+                  "DF492/230-",
+                  "MEFTO/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "letter": "Z",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 5000,
+              "transitions": [
+                [
+                  "DF416",
+                  "DF426/A5000",
+                  "DF425/A5000",
+                  "DF424/A5000",
+                  "DF423/A5000",
+                  "DF480/A5000/220-"
+                ],
+                [
+                  "DF616",
+                  "DF426/A5000",
+                  "DF425/A5000",
+                  "DF424/A5000",
+                  "DF423/A5000",
+                  "DF480/A5000/220-"
+                ],
+                [
+                  "MEFTO/A5000",
+                  "DF482/A5000",
+                  "DF481/A5000",
+                  "DF480/A5000/220-"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF490/185-",
+                  "DF491/210-",
+                  "DF492/230-",
+                  "MEFTO/5000/250-"
+                ],
+                "hold": true
               }
             }
           ]
@@ -91,12 +334,12 @@
           "name": "07C",
           "lat": 50.032617,
           "lon": 8.53463,
-          "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": 4000,
           "approaches": [
             {
               "type": "ILS",
               "letter": "Z",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 4000,
               "transitions": [
                 [
                   "DF444",
@@ -120,7 +363,134 @@
                 ]
               ],
               "go_around": {
-                "altitude_ft": 5000
+                "altitude_ft": 5000,
+                "route": [
+                  "DF575/220-",
+                  "FKS/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "ILS",
+              "letter": "X",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 4000,
+              "transitions": [
+                [
+                  "FKS/A5000",
+                  "056DF/A5000",
+                  "050DF/A4000/220-",
+                  "DF560/A4000"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF575/220-",
+                  "FKS/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "letter": "Y",
+              "glide_slope_deg": 3.2,
+              "intercept_altitude_ft": 4000,
+              "transitions": [
+                [
+                  "DF444",
+                  "DF554/A4000",
+                  "DF553/A4000",
+                  "DF552/A4000",
+                  "DF570/A4000/220-"
+                ],
+                [
+                  "DF644",
+                  "DF554/A4000",
+                  "DF553/A4000",
+                  "DF552/A4000",
+                  "DF570/A4000/220-"
+                ],
+                [
+                  "FKS/A5000",
+                  "DF572/A5000",
+                  "DF571/A4000",
+                  "DF570/A4000/220-"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF575/220-",
+                  "FKS/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "letter": "Z",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 4000,
+              "transitions": [
+                [
+                  "DF444",
+                  "DF554/A4000",
+                  "DF553/A4000",
+                  "DF552/A4000",
+                  "DF570/A4000/220-"
+                ],
+                [
+                  "DF644",
+                  "DF554/A4000",
+                  "DF553/A4000",
+                  "DF552/A4000",
+                  "DF570/A4000/220-"
+                ],
+                [
+                  "FKS/A5000",
+                  "DF572/A5000",
+                  "DF571/A4000",
+                  "DF570/A4000/220-"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF575/220-",
+                  "FKS/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "letter": "X",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 2000,
+              "transitions": [
+                [
+                  "ULNOK/A5000",
+                  "DF914/A3400",
+                  "DF920/A2400",
+                  "TIXAK/A2000"
+                ],
+                [
+                  "IBLUS/A5000",
+                  "DF911/A3500",
+                  "DF920/A2400",
+                  "TIXAK/A2000"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF575/220-",
+                  "FKS/5000/250-"
+                ],
+                "hold": true
               }
             }
           ]
@@ -129,12 +499,12 @@
           "name": "25C",
           "lat": 50.045127,
           "lon": 8.586981,
-          "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": 4000,
           "approaches": [
             {
               "type": "ILS",
               "letter": "Z",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 4000,
               "transitions": [
                 [
                   "DF416",
@@ -162,7 +532,142 @@
                 ]
               ],
               "go_around": {
-                "altitude_ft": 5000
+                "altitude_ft": 5000,
+                "route": [
+                  "DF585/220-",
+                  "CHA/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "ILS",
+              "letter": "X",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 4000,
+              "transitions": [
+                [
+                  "FKS/A5000",
+                  "054DF/A5000",
+                  "052DF/A4000/220-",
+                  "DF520/A4000"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF585/220-",
+                  "FKS/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "letter": "Y",
+              "glide_slope_deg": 3.2,
+              "intercept_altitude_ft": 4000,
+              "transitions": [
+                [
+                  "DF416",
+                  "DF526/A4000",
+                  "DF525/A4000",
+                  "DF524/A4000",
+                  "DF523/A4000",
+                  "DF522/A4000",
+                  "DF580/A4000/220-"
+                ],
+                [
+                  "DF616",
+                  "DF526/A4000",
+                  "DF525/A4000",
+                  "DF524/A4000",
+                  "DF523/A4000",
+                  "DF522/A4000",
+                  "DF580/A4000/220-"
+                ],
+                [
+                  "CHA/A5000",
+                  "DF582/A5000",
+                  "DF581/A4000",
+                  "DF580/A4000/220-"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF585/220-",
+                  "CHA/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "letter": "Z",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 4000,
+              "transitions": [
+                [
+                  "DF416",
+                  "DF526/A4000",
+                  "DF525/A4000",
+                  "DF524/A4000",
+                  "DF523/A4000",
+                  "DF522/A4000",
+                  "DF580/A4000/220-"
+                ],
+                [
+                  "DF616",
+                  "DF526/A4000",
+                  "DF525/A4000",
+                  "DF524/A4000",
+                  "DF523/A4000",
+                  "DF522/A4000",
+                  "DF580/A4000/220-"
+                ],
+                [
+                  "CHA/A5000",
+                  "DF582/A5000",
+                  "DF581/A4000",
+                  "DF580/A4000/220-"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF585/220-",
+                  "CHA/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "letter": "X",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 2000,
+              "transitions": [
+                [
+                  "ORVIV/A5000",
+                  "DF902/A3900",
+                  "DF901/A3000",
+                  "RATRU/A2000"
+                ],
+                [
+                  "KUGUK/A5000",
+                  "DF907/A4200",
+                  "DF901/A3000",
+                  "RATRU/A2000"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF585/220-",
+                  "CHA/5000/250-"
+                ],
+                "hold": true
               }
             }
           ]
@@ -175,11 +680,11 @@
           "name": "07R",
           "lat": 50.027542,
           "lon": 8.534174,
-          "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": 4000,
           "approaches": [
             {
               "type": "ILS",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 4000,
               "transitions": [
                 [
                   "DF444",
@@ -209,7 +714,128 @@
                 ]
               ],
               "go_around": {
-                "altitude_ft": 5000
+                "altitude_ft": 5000,
+                "route": [
+                  "DF675/220-",
+                  "DF278/220-",
+                  "FKS/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "letter": "Y",
+              "glide_slope_deg": 3.2,
+              "intercept_altitude_ft": 4000,
+              "transitions": [
+                [
+                  "DF444",
+                  "DF654/A4000",
+                  "DF653/A4000",
+                  "DF652/A4000",
+                  "DF670/A4000/220-"
+                ],
+                [
+                  "DF644",
+                  "DF654/A4000",
+                  "DF653/A4000",
+                  "DF652/A4000",
+                  "DF670/A4000/220-"
+                ],
+                [
+                  "FKS/A5000",
+                  "DF672/A5000",
+                  "DF671/A4000",
+                  "DF670/A4000/220-"
+                ],
+                [
+                  "TAU/A5000",
+                  "DF674/A5000",
+                  "DF673/A4000",
+                  "DF670/A4000/220-"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF675/220-",
+                  "DF278/220-",
+                  "FKS/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "letter": "Z",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 4000,
+              "transitions": [
+                [
+                  "DF444",
+                  "DF654/A4000",
+                  "DF653/A4000",
+                  "DF652/A4000",
+                  "DF670/A4000/220-"
+                ],
+                [
+                  "DF644",
+                  "DF654/A4000",
+                  "DF653/A4000",
+                  "DF652/A4000",
+                  "DF670/A4000/220-"
+                ],
+                [
+                  "FKS/A5000",
+                  "DF672/A5000",
+                  "DF671/A4000",
+                  "DF670/A4000/220-"
+                ],
+                [
+                  "TAU/A5000",
+                  "DF674/A5000",
+                  "DF673/A4000",
+                  "DF670/A4000/220-"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF675/220-",
+                  "DF278/220-",
+                  "FKS/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "letter": "X",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 2000,
+              "transitions": [
+                [
+                  "ULNOK/A5000",
+                  "DF914/A3400",
+                  "DF910/A2400",
+                  "BOGVO/A2000"
+                ],
+                [
+                  "IBLUS/A5000",
+                  "DF911/A3500",
+                  "DF910/A2400",
+                  "BOGVO/A2000"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF675/220-",
+                  "DF278/220-",
+                  "FKS/5000/250-"
+                ],
+                "hold": true
               }
             }
           ]
@@ -218,11 +844,11 @@
           "name": "25L",
           "lat": 50.040052,
           "lon": 8.586529,
-          "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": 4000,
           "approaches": [
             {
               "type": "ILS",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 4000,
               "transitions": [
                 [
                   "DF416",
@@ -256,7 +882,136 @@
                 ]
               ],
               "go_around": {
-                "altitude_ft": 5000
+                "altitude_ft": 5000,
+                "route": [
+                  "DF290/220-",
+                  "DF685/220-",
+                  "CHA/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "letter": "Y",
+              "glide_slope_deg": 3.2,
+              "intercept_altitude_ft": 4000,
+              "transitions": [
+                [
+                  "DF416",
+                  "DF626/A4000",
+                  "DF625/A4000",
+                  "DF624/A4000",
+                  "DF623/A4000",
+                  "DF622/A4000",
+                  "DF680/A4000/220-"
+                ],
+                [
+                  "DF616",
+                  "DF626/A4000",
+                  "DF625/A4000",
+                  "DF624/A4000",
+                  "DF623/A4000",
+                  "DF622/A4000",
+                  "DF680/A4000/220-"
+                ],
+                [
+                  "CHA/A5000",
+                  "DF682/A5000",
+                  "DF681/A4000",
+                  "DF680/A4000/220-"
+                ],
+                [
+                  "MEFTO/A5000",
+                  "DF684/A5000",
+                  "DF683/A4000",
+                  "DF680/A4000/220-"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF290/220-",
+                  "DF685/220-",
+                  "CHA/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "letter": "Z",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 4000,
+              "transitions": [
+                [
+                  "DF416",
+                  "DF626/A4000",
+                  "DF625/A4000",
+                  "DF624/A4000",
+                  "DF623/A4000",
+                  "DF622/A4000",
+                  "DF680/A4000/220-"
+                ],
+                [
+                  "DF616",
+                  "DF626/A4000",
+                  "DF625/A4000",
+                  "DF624/A4000",
+                  "DF623/A4000",
+                  "DF622/A4000",
+                  "DF680/A4000/220-"
+                ],
+                [
+                  "CHA/A5000",
+                  "DF682/A5000",
+                  "DF681/A4000",
+                  "DF680/A4000/220-"
+                ],
+                [
+                  "MEFTO/A5000",
+                  "DF684/A5000",
+                  "DF683/A4000",
+                  "DF680/A4000/220-"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF290/220-",
+                  "DF685/220-",
+                  "CHA/5000/250-"
+                ],
+                "hold": true
+              }
+            },
+            {
+              "type": "RNP",
+              "letter": "X",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 2000,
+              "transitions": [
+                [
+                  "ORVIV/A5000",
+                  "DF902/A3900",
+                  "DF901/A3000",
+                  "TITUT/A2000"
+                ],
+                [
+                  "KUGUK/A5000",
+                  "DF907/A4200",
+                  "DF901/A3000",
+                  "TITUT/A2000"
+                ]
+              ],
+              "go_around": {
+                "altitude_ft": 5000,
+                "route": [
+                  "DF290/220-",
+                  "DF685/220-",
+                  "CHA/5000/250-"
+                ],
+                "hold": true
               }
             }
           ]
@@ -269,16 +1024,12 @@
           "name": "18",
           "lat": 50.034169,
           "lon": 8.525931,
-          "glide_slope_deg": null,
-          "intercept_altitude_ft": null,
           "approaches": []
         },
         {
           "name": "36",
           "lat": 49.998172,
           "lon": 8.525931,
-          "glide_slope_deg": null,
-          "intercept_altitude_ft": null,
           "approaches": []
         }
       ]

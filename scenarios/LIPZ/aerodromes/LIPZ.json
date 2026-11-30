@@ -24,12 +24,12 @@
           "name": "04R",
           "lat": 45.494128,
           "lon": 12.337719,
-          "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": 3000,
           "approaches": [
             {
               "type": "ILS",
               "letter": "Z",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 3000,
               "transitions": [
                 ["LAREN/4000", "KIZAF/3000", "FF04R/3000"]
               ],
@@ -40,9 +40,7 @@
         {
           "name": "22L",
           "lat": 45.516156,
-          "lon": 12.366047,
-          "glide_slope_deg": null,
-          "intercept_altitude_ft": null
+          "lon": 12.366047
         }
       ]
     }

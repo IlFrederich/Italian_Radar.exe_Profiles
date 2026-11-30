@@ -82,7 +82,7 @@
         "PEXUG": { "symbol": "triangle", "text": true },
         "MC795": { "symbol": "diamond", "text": true },
         "MC785": { "symbol": "diamond", "text": true },
-        "SRN": { "symbol": "triangle", "text": false },
+        "SRN": { "symbol": "vor_dme", "text": false },
         "MC561": { "symbol": "diamond", "text": true },
         "MC556": { "symbol": "diamond", "text": true },
         "IKREZ": { "symbol": "square", "text": true },
