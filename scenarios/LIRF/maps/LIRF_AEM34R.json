@@ -1,0 +1,35 @@
+{
+ "_comment": "Roma APP split AEM34R: outline of EuroScope sector LIRR-AEM34R (LIXX-Italy 2612 .ese, BORDER 74:113:114:112). Floor 4500 ft, ceiling 8500 ft. Owner order (who covers it when it is offline): AEM > AWL > PN1 > TW1 > AET > OV1 > NW1 > NE1 > ROM.",
+ "segments": [
+  [
+   41.730792,
+   12.363384,
+   41.712354,
+   12.297609
+  ],
+  [
+   41.728021,
+   12.520818,
+   41.730792,
+   12.363384
+  ],
+  [
+   41.281793,
+   12.469368,
+   41.334082,
+   12.694234
+  ],
+  [
+   41.334082,
+   12.694234,
+   41.728021,
+   12.520818
+  ],
+  [
+   41.281793,
+   12.469368,
+   41.712354,
+   12.297609
+  ]
+ ]
+}

@@ -200,8 +200,8 @@
             {
               "fix": "DELER",
               "inbound": "SOR",
-              "min_nm": 0,
-              "max_nm": 5
+              "min_nm": 7,
+              "max_nm": 12
             }
           ],
           "altitude": 18000,
