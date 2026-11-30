@@ -1,0 +1,30 @@
+{
+    "_min_zoom_off": {
+        "fixes": 40,
+        "lines": 96
+    },
+    "lines": [
+        [
+            "BATOX",
+            "IPKOV"
+        ],
+        [
+            "BATOX",
+            "NUTTU"
+        ]
+    ],
+    "fixes": {
+        "BATOX": {
+            "symbol": "triangle",
+            "text": false
+        },
+        "IPKOV": {
+            "symbol": "square",
+            "text": false
+        },
+        "NUTTU": {
+            "symbol": "square",
+            "text": false
+        }
+    }
+}

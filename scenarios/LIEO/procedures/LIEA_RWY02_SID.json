@@ -1,0 +1,75 @@
+{
+    "airport": "LIEA",
+    "sids": [
+        {
+            "name": "GOPAT7X",
+            "runway": "02",
+            "fixes": [
+                "EA610/A3500",
+                "EA611/A6000",
+                "EA604",
+                "GOPAT"
+            ]
+        },
+        {
+            "name": "POULP7X",
+            "runway": "02",
+            "fixes": [
+                "EA610/A3500",
+                "EA611/A6000",
+                "EA604",
+                "POULP"
+            ]
+        },
+        {
+            "name": "GINOX7X",
+            "runway": "02",
+            "fixes": [
+                "EA610/A3500",
+                "EA611/A6000",
+                "EA401",
+                "GINOX/A11500"
+            ]
+        },
+        {
+            "name": "SUPUX7X",
+            "runway": "02",
+            "fixes": [
+                "EA610/A3500",
+                "EA611/A6000",
+                "EA401",
+                "EA602",
+                "SUPUX"
+            ]
+        },
+        {
+            "name": "MINKA7X",
+            "runway": "02",
+            "fixes": [
+                "EA610/A3500",
+                "EA612/A6000",
+                "MINKA/A10000"
+            ]
+        },
+        {
+            "name": "ORVEX7X",
+            "runway": "02",
+            "fixes": [
+                "EA610/A3500",
+                "EA612/A6000",
+                "EA406",
+                "ORVEX/A10000"
+            ]
+        },
+        {
+            "name": "SODIO7X",
+            "runway": "02",
+            "fixes": [
+                "EA610/A3500",
+                "EA612/A6000",
+                "EA406",
+                "SODIO"
+            ]
+        }
+    ]
+}

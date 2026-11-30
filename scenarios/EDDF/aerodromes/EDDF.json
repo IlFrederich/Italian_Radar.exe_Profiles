@@ -166,8 +166,8 @@
           "approaches": [
             {
               "type": "ILS",
-              "letter": "Y",
-              "glide_slope_deg": 3.2,
+              "letter": "Z",
+              "glide_slope_deg": 3.0,
               "intercept_altitude_ft": 5000,
               "transitions": [
                 [
@@ -205,10 +205,9 @@
               }
             },
             {
-              "_note": "glide_slope_deg and intercept_altitude_ft are each approach's own: this Z 3.0 degrees, the Y before it 3.2, both 5000 ft",
               "type": "ILS",
-              "letter": "Z",
-              "glide_slope_deg": 3.0,
+              "letter": "Y",
+              "glide_slope_deg": 3.2,
               "intercept_altitude_ft": 5000,
               "transitions": [
                 [

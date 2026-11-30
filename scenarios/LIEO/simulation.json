@@ -1,0 +1,2118 @@
+{
+  "_comment": "Start with: radar simulation.json. Paths are relative to this file. Frankfurt Approach (EDDF), runways 25 (25L and 25R for landing, 25C and 18 for departures): procedures, fixes, holds, MVA, airspace, the approach sectors and frequencies from DFS Deutsche Flugsicherung GmbH (aip.dfs.de/datasets, AIRAC 2026-10-29, CC BY 4.0). The directors' boxes over the finals are made up: DFS publishes no airspace for them.",
+  "sector": "sectors/LIEO.json",
+  "airlines": "../../shared/airlines.json",
+  "_pronunciations": "How controllers say fix names (shared by every simulation): speech recognition matches what it heard to the sector's fixes by their names and these spellings. Optional; without it a fix is heard as its name.",
+  "pronunciations": "../../shared/pronunciations.json",
+  "_cops": "Every fix's position (shared by every simulation): the procedures, approach transitions, STAR maps and spawns name their fixes, placed by this file.",
+  "cops": "../../shared/cops.json",
+  "_procedures": "One procedures file per aerodrome (or a single file): each names its airport, and each of its STARs is flown to the active runways it names (active_runways; every one of its airport if it names none; a STAR naming no runway in use is left out), ending with that runway's approach transition.",
+  "procedures": [
+    "procedures/LIEO_RWY23_STARS.json",
+    "procedures/LIEO_RWY05_STARS.json",
+    "procedures/LIEA_RWY02_STARS.json",
+    "procedures/LIEA_RWY20_STARS.json"
+  ],
+  "_active_runways": "The runways in use at each airport of the sector's aerodromes, one or more per airport (LIRF 16L and 16R), for landing or departing; the scenario's choice, not the map's (a sector file with active_runways is an error): each arrival lands on its STAR's runway and flies that runway's approach; ATC can move it to another active runway at the same airport (the tag's runway list, rwy: the route shown follows; the aircraft flies it once told \"expect ILS\"; typed EI16R moves the runway flown alone). The first is the screen's (bearing lines are magnetic there).",
+  "active_runways": [
+    {
+      "airport": "LIEO",
+      "runway": "05"
+    },
+    {
+      "airport": "LIEA",
+      "runway": "20"
+    }
+  ],
+  "_configurations": "The runway configurations, chosen in the launcher (radar.exe --configuration 07); the first when none is chosen. Each changes only what it gives of active_runways, procedures, sids, arrivals, departures, stations, sector and hmi_settings: arrivals and departures airport by airport (an airport given null is taken away), stations by their short (only the keys given: here their areas), the rest whole. \"25\" is the file as it is.",
+  "configurations": [
+    {
+      "name": "LIEO-05-LIEA-20",
+      "label": "LIEO 05 LIEA 20"
+    },
+    {
+      "name": "LIEO-23-LIEA-20",
+      "label": "LIEO 23 LIEA 20",
+      "sector": "sectors/LIEO23.json",
+      "active_runways": [
+        {
+          "airport": "LIEO",
+          "runway": "23"
+        },
+        {
+          "airport": "LIEA",
+          "runway": "20"
+        }
+      ],
+      "arrivals": {
+        "LIEO": {
+          "traffic": "traffic/traffic_LIEO.json",
+          "arrivals": [
+            {
+              "star": "CORSI5L",
+              "runway": "23",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "MILIS",
+              "from": "LFMM",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "AJO",
+                  "inbound": "CORSI",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 17000,
+              "expect": false
+            },
+            {
+              "star": "MINKA5L",
+              "runway": "23",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "MILIS",
+              "from": "LFMM",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "ELSAG",
+                  "inbound": "MINKA",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "EKPOD5L",
+              "runway": "23",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "MILIS",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "KOVAS",
+                  "inbound": "EKPOD",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "LABOM5L",
+              "runway": "23",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "MILIS",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "ALEDI",
+                  "inbound": "LABOM",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "BATOX5L",
+              "runway": "23",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "MILIS",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "TINTO",
+                  "inbound": "BATOX",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "GITRI5L",
+              "runway": "23",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "MILIS",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "ESINO",
+                  "inbound": "ABIDU",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "ATNET5L",
+              "runway": "23",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "MILIS",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "ROXAN",
+                  "inbound": "ATNET",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "SUKUN6L",
+              "runway": "23",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "MILIS",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "QUENN",
+                  "inbound": "SUKUN",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            }
+          ]
+        },
+        "LIEA": {
+          "traffic": "traffic/traffic_LIEA.json",
+          "arrivals": [
+          {
+            "star": "PELOS3Z",
+            "runway": "20",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "UPOXE",
+            "from": "LFMM",
+            "descending_to": true,
+            "per_hour": 2,
+            "spawns": [
+              {
+                "fix": "MAGOP",
+                "inbound": "PELOS",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 21000,
+            "expect": false
+          },
+          {
+            "star": "ELSAG3Z",
+            "runway": "20",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "UPOXE",
+            "from": "LFMM",
+            "descending_to": true,
+            "per_hour": 2,
+            "spawns": [
+              {
+                "fix": "BAVON",
+                "inbound": "ELSAG",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 16000,
+            "expect": false
+          },
+          {
+            "star": "REVDO3Z",
+            "runway": "20",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "UPOXE",
+            "from": "LFMM",
+            "descending_to": true,
+            "per_hour": 1,
+            "spawns": [
+              {
+                "fix": "LIBLO",
+                "inbound": "REVDO",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 17000,
+            "expect": false
+          },
+          {
+            "star": "CORSI3Z",
+            "runway": "20",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "UPOXE",
+            "from": "LFMM",
+            "descending_to": true,
+            "per_hour": 1,
+            "spawns": [
+              {
+                "fix": "OKROK",
+                "inbound": "CORSI",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 17000,
+            "expect": false
+          },
+          {
+            "star": "MINKA3Z",
+            "runway": "20",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "UPOXE",
+            "from": "EW1",
+            "descending_to": true,
+            "per_hour": 2,
+            "spawns": [
+              {
+                "fix": "ROMPO",
+                "inbound": "MINKA",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 19000,
+            "expect": false
+          },
+          {
+            "star": "MOROB3Z",
+            "runway": "20",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "UPOXE",
+            "from": "EW1",
+            "descending_to": true,
+            "per_hour": 2,
+            "spawns": [
+              {
+                "fix": "ATNET",
+                "inbound": "MOROB",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 19000,
+            "expect": false
+          },
+          {
+            "star": "SODIO3Z",
+            "runway": "20",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "UPOXE",
+            "from": "EW1",
+            "descending_to": true,
+            "per_hour": 2,
+            "spawns": [
+              {
+                "fix": "RAMEN",
+                "inbound": "SODIO",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 19000,
+            "expect": false
+          }
+          ]
+        }
+      },
+      "departures": {
+        "LIEO": {
+          "contacts": "EW0",
+          "release": [
+            {
+              "runway": "23",
+              "min_nm": 4,
+              "blocked_by": [
+                "23"
+              ]
+            }
+          ],
+          "streams": [
+            {
+              "runway": "23",
+              "per_hour": 15,
+              "initial_altitude_ft": 5000,
+              "exit_station": "EW1",
+              "sids": [
+                {
+                  "name": "TEREZ9Q",
+                  "outbound_to": [["KUPIM"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "OKIVA9Q",
+                  "outbound_to": [["OMEDA"], ["RATAP"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "OLBEK9Q",
+                  "outbound_to": [["IBROS"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "BATOX9Q",
+                  "outbound_to": [["TINTO"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "INDUM9Q",
+                  "outbound_to": [["KIFMI"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "SUTAD9Q",
+                  "outbound_to": [["XATOS"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "LABOM9Q",
+                  "outbound_to": [["CAR"], ["ABKON"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "SUKUN9Q",
+                  "outbound_to": [["RUVIP"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "ATNET9Q",
+                  "outbound_to": [["ROXAN"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                }
+              ]
+            }
+          ]
+        },
+        "LIEA": {
+          "contacts": "EW0",
+          "release": [
+            {
+              "runway": "20",
+              "min_nm": 5,
+              "blocked_by": [
+                "20"
+              ]
+            }
+          ],
+          "streams": [
+            {
+              "runway": "20",
+              "per_hour": 6,
+              "initial_altitude_ft": 5000,
+              "exit_station": "EW1",
+              "sids": [
+                {
+                  "name": "GOPAT7U",
+                  "outbound_to": [["BEBEV"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "POULP7U",
+                  "outbound_to": [["MOULE"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "GINOX7U",
+                  "outbound_to": [["KIFMI"], ["APRUR"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "SUPUX7U",
+                  "outbound_to": [["REQIN"], ["KUPIM"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "SODIO7U",
+                  "outbound_to": [["CAR"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "MINKA7U",
+                  "outbound_to": [["TINTO"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "ORVEX7U",
+                  "outbound_to": [["POKAV"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "LIEO-05-LIEA-02",
+      "label": "LIEO 05 LIEA 02",
+      "sector": "sectors/LIEO02EA.json",
+      "active_runways": [
+        {
+          "airport": "LIEO",
+          "runway": "05"
+        },
+        {
+          "airport": "LIEA",
+          "runway": "02"
+        }
+      ],
+      "arrivals": {
+        "LIEO": {
+          "traffic": "traffic/traffic_LIEO.json",
+          "arrivals": [
+            {
+              "star": "CORSI3R",
+              "runway": "05",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "SENAL",
+              "from": "LFMM",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "AJO",
+                  "inbound": "CORSI",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 17000,
+              "expect": false
+            },
+            {
+              "star": "MINKA4R",
+              "runway": "05",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "SENAL",
+              "from": "LFMM",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "ELSAG",
+                  "inbound": "MINKA",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "BATOX3R",
+              "runway": "05",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "SENAL",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "TINTO",
+                  "inbound": "BATOX",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "GITRI3R",
+              "runway": "05",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "SENAL",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "ESINO",
+                  "inbound": "ABIDU",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "SUKUN3R",
+              "runway": "05",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "SENAL",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "QUENN",
+                  "inbound": "SUKUN",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "ATNET3R",
+              "runway": "05",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "SENAL",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "ROXAN",
+                  "inbound": "ATNET",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "EKPOD3R",
+              "runway": "05",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "SENAL",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "KOVAS",
+                  "inbound": "EKPOD",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "LABOM3R",
+              "runway": "05",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "SENAL",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "ALEDI",
+                  "inbound": "LABOM",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            }
+          ]
+        },
+        "LIEA": {
+          "traffic": "traffic/traffic_LIEA.json",
+          "arrivals": [
+          {
+            "star": "PELOS3Y",
+            "runway": "02",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "AEA",
+            "from": "LFMM",
+            "descending_to": true,
+            "per_hour": 1,
+            "spawns": [
+              {
+                "fix": "MAGOP",
+                "inbound": "PELOS",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 21000,
+            "expect": false
+          },
+          {
+            "star": "REVDO3Y",
+            "runway": "02",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "AEA",
+            "from": "LFMM",
+            "descending_to": true,
+            "per_hour": 1,
+            "spawns": [
+              {
+                "fix": "LIBLO",
+                "inbound": "REVDO",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 17000,
+            "expect": false
+          },
+          {
+            "star": "CORSI3Y",
+            "runway": "02",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "AEA",
+            "from": "LFMM",
+            "descending_to": true,
+            "per_hour": 1,
+            "spawns": [
+              {
+                "fix": "OKROK",
+                "inbound": "CORSI",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 17000,
+            "expect": false
+          },
+          {
+            "star": "MINKA2Y",
+            "runway": "02",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "AEA",
+            "from": "EW1",
+            "descending_to": true,
+            "per_hour": 1,
+            "spawns": [
+              {
+                "fix": "ROMPO",
+                "inbound": "MINKA",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 19000,
+            "expect": false
+          },
+          {
+            "star": "MOROB2Y",
+            "runway": "02",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "AEA",
+            "from": "EW1",
+            "descending_to": true,
+            "per_hour": 1,
+            "spawns": [
+              {
+                "fix": "ATNET",
+                "inbound": "MOROB",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 19000,
+            "expect": false
+          },
+          {
+            "star": "SODIO2Y",
+            "runway": "02",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "AEA",
+            "from": "EW1",
+            "descending_to": true,
+            "per_hour": 1,
+            "spawns": [
+              {
+                "fix": "RAMEN",
+                "inbound": "SODIO",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 19000,
+            "expect": false
+          },
+          {
+            "star": "ELSAG3Y",
+            "runway": "02",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "AEA",
+            "from": "LFMM",
+            "descending_to": true,
+            "per_hour": 1,
+            "spawns": [
+              {
+                "fix": "BAVON",
+                "inbound": "ELSAG",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 16000,
+            "expect": false
+          }
+        ]
+        }
+      },
+      "departures": {
+        "LIEO": {
+          "contacts": "EW0",
+          "release": [
+            {
+              "runway": "05",
+              "min_nm": 4,
+              "blocked_by": [
+                "05"
+              ]
+            }
+          ],
+          "streams": [
+            {
+              "runway": "05",
+              "per_hour": 15,
+              "initial_altitude_ft": 5000,
+              "exit_station": "EW1",
+              "sids": [
+                {
+                  "name": "TEREZ8K",
+                  "outbound_to": [["OMEDA"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "OKIVA8K",
+                  "outbound_to": [["RATAP"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "INDUM8K",
+                  "outbound_to": [["KIFMI"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "OLBEK7K",
+                  "outbound_to": [["IBROS"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "BATOX7K",
+                  "outbound_to": [["TINTO"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "ATNET8K",
+                  "outbound_to": [["ROXAN"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "SUKUN7K",
+                  "outbound_to": [["RUVIP"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "SUTAD8K",
+                  "outbound_to": [["XATOS"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "LABOM8K",
+                  "outbound_to": [["CAR"], ["ABKON"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                }
+              ]
+            }
+          ]
+        },
+        "LIEA": {
+          "contacts": "EW0",
+          "release": [
+            {
+              "runway": "02",
+              "min_nm": 5,
+              "blocked_by": [
+                "02"
+              ]
+            }
+          ],
+          "streams": [
+            {
+              "runway": "02",
+              "per_hour": 5,
+              "initial_altitude_ft": 5000,
+              "exit_station": "EW1",
+              "sids": [
+                {
+                  "name": "GOPAT7X",
+                  "outbound_to": [["BEBEV"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "POULP7X",
+                  "outbound_to": [["MOULE"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "GINOX7X",
+                  "outbound_to": [["KIFMI"], ["APRUR"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "SUPUX7X",
+                  "outbound_to": [["REQIN"], ["KUPIM"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "MINKA7X",
+                  "outbound_to": [["TINTO"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "ORVEX7X",
+                  "outbound_to": [["POKAV"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "SODIO7X",
+                  "outbound_to": [["CAR"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "LIEO-23-LIEA-02",
+      "label": "LIEO 23 LIEA 02",
+      "sector": "sectors/LIEO2302EA.json",
+      "active_runways": [
+        {
+          "airport": "LIEO",
+          "runway": "23"
+        },
+        {
+          "airport": "LIEA",
+          "runway": "02"
+        }
+      ],
+      "arrivals": {
+        "LIEO": {
+          "traffic": "traffic/traffic_LIEO.json",
+          "arrivals": [
+            {
+              "star": "CORSI5L",
+              "runway": "23",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "MILIS",
+              "from": "LFMM",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "AJO",
+                  "inbound": "CORSI",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "MINKA5L",
+              "runway": "23",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "MILIS",
+              "from": "LFMM",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "ELSAG",
+                  "inbound": "MINKA",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "EKPOD5L",
+              "runway": "23",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "MILIS",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "KOVAS",
+                  "inbound": "EKPOD",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "LABOM5L",
+              "runway": "23",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "MILIS",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "ALEDI",
+                  "inbound": "LABOM",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "BATOX5L",
+              "runway": "23",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "MILIS",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "TINTO",
+                  "inbound": "BATOX",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "GITRI5L",
+              "runway": "23",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "MILIS",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "ESINO",
+                  "inbound": "ABIDU",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "ATNET5L",
+              "runway": "23",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "MILIS",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "ROXAN",
+                  "inbound": "ATNET",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            },
+            {
+              "star": "SUKUN6L",
+              "runway": "23",
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "MILIS",
+              "from": "EW1",
+              "descending_to": true,
+              "per_hour": 5,
+              "spawns": [
+                {
+                  "fix": "QUENN",
+                  "inbound": "SUKUN",
+                  "min_nm": 23,
+                  "max_nm": 28,
+                  "station": "EW0"
+                }
+              ],
+              "altitude": 19000,
+              "expect": false
+            }
+          ]
+        },
+        "LIEA": {
+          "traffic": "traffic/traffic_LIEA.json",
+          "arrivals": [
+          {
+            "star": "PELOS3Y",
+            "runway": "02",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "AEA",
+            "from": "LFMM",
+            "descending_to": true,
+            "per_hour": 1,
+            "spawns": [
+              {
+                "fix": "MAGOP",
+                "inbound": "PELOS",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 21000,
+            "expect": false
+          },
+          {
+            "star": "REVDO3Y",
+            "runway": "02",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "AEA",
+            "from": "LFMM",
+            "descending_to": true,
+            "per_hour": 1,
+            "spawns": [
+              {
+                "fix": "LIBLO",
+                "inbound": "REVDO",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 19000,
+            "expect": false
+          },
+          {
+            "star": "CORSI3Y",
+            "runway": "02",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "AEA",
+            "from": "LFMM",
+            "descending_to": true,
+            "per_hour": 1,
+            "spawns": [
+              {
+                "fix": "OKROK",
+                "inbound": "CORSI",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 17000,
+            "expect": false
+          },
+          {
+            "star": "MINKA2Y",
+            "runway": "02",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "AEA",
+            "from": "EW1",
+            "descending_to": true,
+            "per_hour": 1,
+            "spawns": [
+              {
+                "fix": "ROMPO",
+                "inbound": "MINKA",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 19000,
+            "expect": false
+          },
+          {
+            "star": "MOROB2Y",
+            "runway": "02",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "AEA",
+            "from": "EW1",
+            "descending_to": true,
+            "per_hour": 1,
+            "spawns": [
+              {
+                "fix": "ATNET",
+                "inbound": "MOROB",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 19000,
+            "expect": false
+          },
+          {
+            "star": "SODIO2Y",
+            "runway": "02",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "AEA",
+            "from": "EW1",
+            "descending_to": true,
+            "per_hour": 1,
+            "spawns": [
+              {
+                "fix": "RAMEN",
+                "inbound": "SODIO",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 19000,
+            "expect": false
+          },
+          {
+            "star": "ELSAG3Y",
+            "runway": "02",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "AEA",
+            "from": "LFMM",
+            "descending_to": true,
+            "per_hour": 1,
+            "spawns": [
+              {
+                "fix": "BAVON",
+                "inbound": "ELSAG",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 16000,
+            "expect": false
+          }
+          ]
+        }
+      },
+      "departures": {
+        "LIEO": {
+          "contacts": "EW0",
+          "release": [
+            {
+              "runway": "23",
+              "min_nm": 4,
+              "blocked_by": [
+                "23"
+              ]
+            }
+          ],
+          "streams": [
+            {
+              "runway": "23",
+              "per_hour": 15,
+              "initial_altitude_ft": 5000,
+              "exit_station": "EW1",
+              "sids": [
+                {
+                  "name": "TEREZ9Q",
+                  "outbound_to": [["BEBEV"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "OKIVA9Q",
+                  "outbound_to": [["OMEDA"], ["RATAP"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "OLBEK9Q",
+                  "outbound_to": [["IBROS"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "BATOX9Q",
+                  "outbound_to": [["TINTO"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "INDUM9Q",
+                  "outbound_to": [["KIFMI"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "SUTAD9Q",
+                  "outbound_to": [["XATOS"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "LABOM9Q",
+                  "outbound_to": [["CAR"], ["ABKON"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "SUKUN9Q",
+                  "outbound_to": [["RUVIP"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "ATNET9Q",
+                  "outbound_to": [["ROXAN"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                }
+              ]
+            }
+          ]
+        },
+        "LIEA": {
+          "contacts": "EW0",
+          "release": [
+            {
+              "runway": "02",
+              "min_nm": 5,
+              "blocked_by": [
+                "02"
+              ]
+            }
+          ],
+          "streams": [
+            {
+              "runway": "02",
+              "per_hour": 5,
+              "initial_altitude_ft": 5000,
+              "exit_station": "EW1",
+              "sids": [
+                {
+                  "name": "GOPAT7X",
+                  "outbound_to": [["BEBEV"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "POULP7X",
+                  "outbound_to": [["MOULE"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "GINOX7X",
+                  "outbound_to": [["KIFMI"], ["APRUR"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "SUPUX7X",
+                  "outbound_to": [["REQIN"], ["KUPIM"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "MINKA7X",
+                  "outbound_to": [["TINTO"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "ORVEX7X",
+                  "outbound_to": [["POKAV"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                },
+                {
+                  "name": "SODIO7X",
+                  "outbound_to": [["CAR"]],
+                  "contacts": "EW0",
+                  "final_xfl": 180,
+                  "then_climb": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "settings": "settings/settings.json",
+  "_aircraft": "Performance of each aircraft type the traffic flies: speeds, climb and descent rates.",
+  "aircraft": "../../shared/aircraft.json",
+  "_transition_level": "Lowest flight level (90 = FL90) and highest altitude in feet. Readbacks say FL090 at or above the transition level and feet below it; the cleared-level list offers flight levels down to the transition level and altitudes from the transition altitude down, nothing in the transition layer between.",
+  "transition_level": 70,
+  "transition_altitude": 6000,
+  "_qnh": "Altimeter setting in hPa (fixed for now). Clear an aircraft to an altitude (below the transition level) or for the approach with the QNH (descend 6000 ft, QNH 1013 / typed Q or Q1013): without it the crew asks for it and levels off at the transition level. They read back the QNH they were given.",
+  "qnh": 1015,
+  "_stca": "The STCA (short-term conflict alert), worked out after each radar sweep from the tracks flown straight ahead: a pair closer than lateral_nm and vertical_ft at once, now or within look_ahead_s. DFS does not publish its STCA parameters; 5 NM and 1000 ft (the radar separation minimum outside the 3 NM areas, and the game's default) with a two-minute look-ahead, the usual linear prediction. The Default pack (hmi/Default/scripts/stca.luau) shows STCA on the tag's top line and frames the tag in red; a flight noted CA (cleared for the approach) is in no pair.",
+  "stca": {
+    "lateral_nm": 5,
+    "vertical_ft": 1000,
+    "look_ahead_s": 120
+  },
+  "_stations": "The stations players hold (the splits), the primary first: arrivals call it unless their spawn names another station. Alone you hold them all; in a multiplayer session (--host / --join) each player logs in as one and may take others (.st), and a station nobody else holds is the primary holder's. Each has a name (what pilots call: every word needs phonemes), an optional frequency (read back after contact, e.g. \"127.350\") and short, how tags show it as the next sector (nxs, up to 6 characters): what tags, menus and multiplayer (--station, .st) know it by. Short names are unique across stations and other_stations; names may repeat (two sectors pilots both call \"Roma Radar\", told apart by their short names and frequencies).",
+  "_area": "Optional split boundary: one or more volumes, each a lines map file of the split's outline (segments of [lat1, lon1, lat2, lon2] joined end to end into closed shapes; relative to this file) with a floor and a ceiling in feet. The floor is part of the volume, the ceiling is not. With areas, a tag's nxs (unless noted by hand) is the first other station whose volume the aircraft's path enters, along the route the system shows (never its heading: a DCT picked in the tag changes it, a vector does not) and to its cleared level; when it enters none, its airport's tower. Where volumes of two stations overlap, the smaller volume (ground area times level band) is its station's there, the one listed first if equal: a box carved out of a bigger split is the box's. To see a split's outline, list its file as a lines map in the sector file.",
+  "_stations_eddf": "The six Frankfurt approach positions with runways 25 in use. DFAN (Langen Radar, Arrival North, the pickup, primary) and DFAS (Arrival South) own the arrival parts EDGGDFAN1-4 and EDGGDFAS1-4; DFDN and DFDS (Departure North and South) the departure parts EDGGDFDN1-3 and EDGGDFDS1-2, stacked under the arrival parts where they share the ground (DFS, AIRAC 2026-10-29). DFFN and DFFS (Frankfurt Arrival, the directors North and South: 25R and 25L) have no published airspace, Frankfurt's directors work their pickup's sector by runway: here each is a box over its final (maps/EDDF_DFFN.json, EDDF_DFFS.json), ground to 7000 ft, final. For runways 07 the parts are DFAN5-7, DFAS5-7, DFDN4-5 and DFDS3-6 (maps/EDDF_SECTORS_07.json shows them). Band-boxing as at Frankfurt: a station nobody holds is its primary holder's.",
+  "stations": [
+    {
+      "name": "Roma Radar",
+      "short": "EW0",
+      "area": [
+        {
+          "lines": "maps/LIEO_EW0.json",
+          "floor": 0,
+          "ceiling": 18500
+        }
+      ]
+    }
+  ],
+  "_other_stations": "Stations the sim plays itself: a tag can be transferred to any station of either list (click the callsign, Transfer), and one transferred here assumes the tag when the pilot is told to contact it (until then the nxs of the controller who transferred it shows its frequency). Fields as in stations; tower: the airport (ICAO) whose tower it is, one tower per airport with an active runway: arrivals to that airport cleared for the approach are sent there next (their automatic nxs), and contact there gets the landing clearance.",
+  "_other_stations_eddf": "Frankfurt Tower and the Langen ACC sectors the sim plays, frequencies from DFS (ED Service): GED (KERAX), TAU (ROLIS), RUD (TUTOV), HAB (MAMBU) and KNG (SPESA) hand the arrivals over; the departures leave to GIN, TAU, KIR, NKRH, KNG and HAB.",
+  "other_stations": [
+    {
+      "name": "Olbia Tower",
+      "frequency": "118.975",
+      "short": "EOT",
+      "tower": "LIEO"
+    },
+    {
+      "name": "Alghero Tower",
+      "frequency": "118.850",
+      "short": "EAT",
+      "tower": "LIEA"
+    },
+    {
+      "name": "Roma Radar",
+      "frequency": "127.125",
+      "short": "EW1"
+    },
+    {
+      "name": "Marseille Control",
+      "frequency": "133.760",
+      "short": "LFMM"
+    }
+  ],
+  "_arrivals": "By destination airport (ICAO, one with an active runway): traffic, the file its aircraft are drawn from (callsigns and types, relative to this file; airports may share one, and a callsign in two files must have the same type), and arrivals, a list per STAR leading there: runway, the active runway it lands on (needed only when the STAR leads to several, e.g. LIRF 16L and 16R; ATC changes it in the tag's runway list, flown once told \"expect ILS\"), transition, the approach transition its STAR ends with, by name (its first fix, e.g. \"SUVOK\"; one of the runway's approaches' in the aerodrome file): the STAR's waypoints from that fix on are dropped and the transition's flown, also to another runway it is moved to (that runway's transition of the same name); if not given, the first transition whose first fix the STAR passes, else the STAR as published; one transition per STAR, per_hour arrivals (0: none for now), at altitude (ft). spawns: where they appear, one picked at random each time: fix is any fix of cops.json (add one there to appear off the STAR), inbound the STAR fix they head for first (the STAR's first fix if not given), station the one they call first (of stations, by its short name, or by its name when no other station has it; the primary if not given). They are transferred to it (and call it) a random distance between min_nm and max_nm before reaching the inbound fix (straight away when they appear closer than that); when fix and inbound are the same, after flying that distance along the STAR. Until then they are on another frequency and do not answer. e.g. { \"fix\": \"ALAXI\", \"min_nm\": 5, \"max_nm\": 10, \"station\": \"Napoli Radar\" }. expect: true if the crews were already told to expect the approach before reaching you; false and you must tell them (EI / expect ILS approach, ER / expect RNP approach) before clearing them, or they answer that they were not told to expect an approach.",
+  "_from": "Per arrival, optional: the station the sim plays (other_stations, by its short name) that has the tag of a new arrival. Until the arrival reaches its transfer point (min_nm to max_nm) the tag is that station's, locked (nobody can assume it), with the spawn's station as its next sector (shown in the inbound colour to whoever holds it); then that station transfers the tag to the spawn's station and the pilot calls it a few seconds later. Without from, the tag is simply incoming to the spawn's station.",
+  "_first_call": "Per arrival, optional: how its pilots first call. callsign_only: true makes the first call the callsign alone (the controller then asks for the rest); default false. star_name: false leaves the STAR's name out of the first call (\"ITY1232, FL120, expecting ILS runway 24\"); default true. Both apply to a first call made straight away and to the call after the centre's transfer.",
+  "_descending_to": "Per arrival, optional: descending_to: true makes its aircraft appear higher, descending to its altitude, so as to be 0 to descending_to_ft feet above it when they are transferred (the centre's transfer, or the first call); the crew keeps descending to it after. descending_to_ft: 100 to 10000, default 1000, only with descending_to. Default false: level at its altitude from the start.",
+  "_transfer_sound": "Optional: a WAV file (16-bit PCM or 32-bit float), relative to this file, played whenever a tag starts being transferred to a station you hold (not between two of yours), e.g. \"transfer_sound\": \"sounds/transfer.wav\". A host sends it to the players who join.",
+  "_arrivals_eddf": "Runways 25: inbounds from the north fly the A STARs to the north downwind and land on 25R (director DFFN), those from the south the B STARs to the south downwind and 25L (DFFS), as at Frankfurt. Only those standard STARs are spawned (runways 07: the D and the C): KERAX, ROLIS, TUTOV and MAMBU to the north downwind, SPESA to the south; the B and C STARs from the north entries (KERAX5B, ROLIS6B, TUTOV1B, KERAX5C, ROLIS7C, TUTOV1C), across the field to the south downwind, are published but never spawned. Each is spawned 14 to 24 NM before its entry fix (SPESA: at XARCU from the south or ITHIT from the east, both handed over by KNG) and handed over by the Langen sector it comes from 8 to 12 NM before it, at a level its STAR allows.",
+  "arrivals": {
+    "LIEO": {
+      "traffic": "traffic/traffic_LIEO.json",
+      "arrivals": [
+        {
+          "star": "CORSI3R",
+          "runway": "05",
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "SENAL",
+          "from": "LFMM",
+          "descending_to": true,
+          "per_hour": 5,
+          "spawns": [
+            {
+              "fix": "AJO",
+              "inbound": "CORSI",
+              "min_nm": 23,
+              "max_nm": 28,
+              "station": "EW0"
+            }
+          ],
+          "altitude": 17000,
+          "expect": false
+        },
+        {
+          "star": "MINKA4R",
+          "runway": "05",
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "SENAL",
+          "from": "LFMM",
+          "descending_to": true,
+          "per_hour": 5,
+          "spawns": [
+            {
+              "fix": "ELSAG",
+              "inbound": "MINKA",
+              "min_nm": 23,
+              "max_nm": 28,
+              "station": "EW0"
+            }
+          ],
+          "altitude": 19000,
+          "expect": false
+        },
+        {
+          "star": "BATOX3R",
+          "runway": "05",
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "SENAL",
+          "from": "EW1",
+          "descending_to": true,
+          "per_hour": 5,
+          "spawns": [
+            {
+              "fix": "TINTO",
+              "inbound": "BATOX",
+              "min_nm": 23,
+              "max_nm": 28,
+              "station": "EW0"
+            }
+          ],
+          "altitude": 19000,
+          "expect": false
+        },
+        {
+          "star": "GITRI3R",
+          "runway": "05",
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "SENAL",
+          "from": "EW1",
+          "descending_to": true,
+          "per_hour": 5,
+          "spawns": [
+            {
+              "fix": "ESINO",
+              "inbound": "ABIDU",
+              "min_nm": 23,
+              "max_nm": 28,
+              "station": "EW0"
+            }
+          ],
+          "altitude": 19000,
+          "expect": false
+        },
+        {
+          "star": "SUKUN3R",
+          "runway": "05",
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "SENAL",
+          "from": "EW1",
+          "descending_to": true,
+          "per_hour": 5,
+          "spawns": [
+            {
+              "fix": "QUENN",
+              "inbound": "SUKUN",
+              "min_nm": 23,
+              "max_nm": 28,
+              "station": "EW0"
+            }
+          ],
+          "altitude": 19000,
+          "expect": false
+        },
+        {
+          "star": "ATNET3R",
+          "runway": "05",
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "SENAL",
+          "from": "EW1",
+          "descending_to": true,
+          "per_hour": 5,
+          "spawns": [
+            {
+              "fix": "ROXAN",
+              "inbound": "ATNET",
+              "min_nm": 23,
+              "max_nm": 28,
+              "station": "EW0"
+            }
+          ],
+          "altitude": 19000,
+          "expect": false
+        },
+        {
+          "star": "EKPOD3R",
+          "runway": "05",
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "SENAL",
+          "from": "EW1",
+          "descending_to": true,
+          "per_hour": 5,
+          "spawns": [
+            {
+              "fix": "KOVAS",
+              "inbound": "EKPOD",
+              "min_nm": 23,
+              "max_nm": 28,
+              "station": "EW0"
+            }
+          ],
+          "altitude": 19000,
+          "expect": false
+        },
+        {
+          "star": "LABOM3R",
+          "runway": "05",
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "SENAL",
+          "from": "EW1",
+          "descending_to": true,
+          "per_hour": 5,
+          "spawns": [
+            {
+              "fix": "ALEDI",
+              "inbound": "LABOM",
+              "min_nm": 23,
+              "max_nm": 28,
+              "station": "EW0"
+            }
+          ],
+          "altitude": 19000,
+          "expect": false
+        }
+        ]
+      },
+    "LIEA": {
+      "traffic": "traffic/traffic_LIEA.json",
+      "arrivals": [
+          {
+            "star": "PELOS3Z",
+            "runway": "20",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "UPOXE",
+            "from": "LFMM",
+            "descending_to": true,
+            "per_hour": 8,
+            "spawns": [
+              {
+                "fix": "MAGOP",
+                "inbound": "PELOS",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 21000,
+            "expect": false
+          },
+          {
+            "star": "ELSAG3Z",
+            "runway": "20",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "UPOXE",
+            "from": "LFMM",
+            "descending_to": true,
+            "per_hour": 8,
+            "spawns": [
+              {
+                "fix": "BAVON",
+                "inbound": "ELSAG",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 16000,
+            "expect": false
+          },
+          {
+            "star": "REVDO3Z",
+            "runway": "20",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "UPOXE",
+            "from": "LFMM",
+            "descending_to": true,
+            "per_hour": 8,
+            "spawns": [
+              {
+                "fix": "LIBLO",
+                "inbound": "REVDO",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 17000,
+            "expect": false
+          },
+          {
+            "star": "CORSI3Z",
+            "runway": "20",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "UPOXE",
+            "from": "LFMM",
+            "descending_to": true,
+            "per_hour": 8,
+            "spawns": [
+              {
+                "fix": "OKROK",
+                "inbound": "CORSI",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 17000,
+            "expect": false
+          },
+          {
+            "star": "MINKA3Z",
+            "runway": "20",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "UPOXE",
+            "from": "EW1",
+            "descending_to": true,
+            "per_hour": 8,
+            "spawns": [
+              {
+                "fix": "ROMPO",
+                "inbound": "MINKA",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 19000,
+            "expect": false
+          },
+          {
+            "star": "MOROB3Z",
+            "runway": "20",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "UPOXE",
+            "from": "EW1",
+            "descending_to": true,
+            "per_hour": 8,
+            "spawns": [
+              {
+                "fix": "ATNET",
+                "inbound": "MOROB",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 19000,
+            "expect": false
+          },
+          {
+            "star": "SODIO3Z",
+            "runway": "20",
+            "callsign_only": false,
+            "star_name": false,
+            "transition": "UPOXE",
+            "from": "EW1",
+            "descending_to": true,
+            "per_hour": 2,
+            "spawns": [
+              {
+                "fix": "RAMEN",
+                "inbound": "SODIO",
+                "min_nm": 23,
+                "max_nm": 28,
+                "station": "EW0"
+              }
+            ],
+            "altitude": 19000,
+            "expect": false
+          }
+      ]
+    }
+  },
+  "_departures_eddf": "Departures from 25C and 18 (the SIDs DFS publishes with legs), split by direction as at Frankfurt in west operation: 25C the exits to the north and west (MARUN, OBOKA, TOBAK; their G and F SIDs, which turn right, away from 18; the N and W ones, first south over 18's climb-out, are left out), 18 those to the south and east (ANEKI, CINDY, ERTES, SOBRA, SULUS, ULKIG; its SIDs back north are left out), each calling Departure North (MARUN, TOBAK, OBOKA) or South (the others) and handed to the Langen sector it leaves through at FL110 (CINDY; SULUS and ERTES off 18) or FL130 (the rest), as at Frankfurt. No outbound routes yet: removed at their SID's last fix. 25C and 18 are dependent, as at Frankfurt: 18's threshold is just past 25C's end, under its climb-out, and the 25C SIDs to the south turn over 18's, so each lists the other as `crossing`, held back while a departure from it rolls and for 60 s after its lift-off (`crossing_interval_s`).",
+  "sids": [
+    "procedures/LIEO_RWY05_SID.json",
+    "procedures/LIEO_RWY23_SID.json",
+    "procedures/LIEA_RWY02_SID.json",
+    "procedures/LIEA_RWY20_SID.json"
+  ],
+  "departures": {
+    "LIEO": {
+      "contacts": "EW0",
+      "release": [
+        {
+          "runway": "05",
+          "min_nm": 4,
+          "blocked_by": [
+            "05"
+          ]
+        }
+      ],
+      "streams": [
+        {
+          "runway": "05",
+          "per_hour": 15,
+          "initial_altitude_ft": 5000,
+          "exit_station": "EW1",
+          "sids": [
+            {
+              "name": "TEREZ8K",
+              "outbound_to": [["KUPIM"]],
+              "contacts": "EW0",
+              "final_xfl": 180,
+              "then_climb": true
+            },
+            {
+              "name": "OKIVA8K",
+              "outbound_to": [["OMEDA"], ["RATAP"]],
+              "contacts": "EW0",
+              "final_xfl": 180,
+              "then_climb": true
+            },
+            {
+              "name": "INDUM8K",
+              "outbound_to": [["KIFMI"]],
+              "contacts": "EW0",
+              "final_xfl": 180,
+              "then_climb": true
+            },
+            {
+              "name": "OLBEK7K",
+              "outbound_to": [["IBROS"]],
+              "contacts": "EW0",
+              "final_xfl": 180,
+              "then_climb": true
+            },
+            {
+              "name": "BATOX7K",
+              "outbound_to": [["TINTO"]],
+              "contacts": "EW0",
+              "final_xfl": 180,
+              "then_climb": true
+            },
+            {
+              "name": "ATNET8K",
+              "outbound_to": [["ROXAN"]],
+              "contacts": "EW0",
+              "final_xfl": 180,
+              "then_climb": true
+            },
+            {
+              "name": "SUKUN7K",
+              "outbound_to": [["RUVIP"]],
+              "contacts": "EW0",
+              "final_xfl": 180,
+              "then_climb": true
+            },
+            {
+              "name": "SUTAD8K",
+              "outbound_to": [["XATOS"]],
+              "contacts": "EW0",
+              "final_xfl": 180,
+              "then_climb": true
+            },
+            {
+              "name": "LABOM8K",
+              "outbound_to": [["CAR"], ["ABKON"]],
+              "contacts": "EW0",
+              "final_xfl": 180,
+              "then_climb": true
+            }
+          ]
+        }
+      ]
+    },
+    "LIEA": {
+      "contacts": "EW0",
+      "release": [
+        {
+          "runway": "20",
+          "min_nm": 5,
+          "blocked_by": [
+            "20"
+          ]
+        }
+      ],
+      "streams": [
+        {
+          "runway": "20",
+          "per_hour": 5,
+          "initial_altitude_ft": 5000,
+          "exit_station": "EW1",
+          "sids": [
+            {
+              "name": "GOPAT7U",
+              "outbound_to": [["BEBEV"]],
+              "contacts": "EW0",
+              "final_xfl": 180,
+              "then_climb": true
+            },
+            {
+              "name": "POULP7U",
+              "outbound_to": [["MOULE"]],
+              "contacts": "EW0",
+              "final_xfl": 180,
+              "then_climb": true
+            },
+            {
+              "name": "GINOX7U",
+              "outbound_to": [["KIFMI"], ["APRUR"]],
+              "contacts": "EW0",
+              "final_xfl": 180,
+              "then_climb": true
+            },
+            {
+              "name": "SUPUX7U",
+              "outbound_to": [["REQIN"], ["KUPIM"]],
+              "contacts": "EW0",
+              "final_xfl": 180,
+              "then_climb": true
+            },
+            {
+              "name": "SODIO7U",
+              "outbound_to": [["CAR"]],
+              "contacts": "EW0",
+              "final_xfl": 180,
+              "then_climb": true
+            },
+            {
+              "name": "MINKA7U",
+              "outbound_to": [["TINTO"]],
+              "contacts": "EW0",
+              "final_xfl": 180,
+              "then_climb": true
+            },
+            {
+              "name": "ORVEX7U",
+              "outbound_to": [["POKAV"]],
+              "contacts": "EW0",
+              "final_xfl": 180,
+              "then_climb": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_voices": "Pilot voices: each new aircraft gets a random one, a different one while any are free. Kokoro-82M (hexgrad, Apache 2.0) in voices/kokoro, next to the exe (or in the project folder for a dev build): a name is one of its English voices, voices/<name>.bin; af_ and am_ are American (female, male), bf_ and bm_ British. Leave out any you do not like: af_nicole whispers, so it is not listed. Kokoro grades its voices (VOICES.md on its model page): best af_heart, af_bella, then bf_emma, af_nicole; am_adam, am_santa, af_jessica, af_river, bf_alice, bf_lily, bm_daniel, bm_lewis and most other am_ voices are graded D or lower.",
+  "voices": [
+    "af_alloy",
+    "af_aoede",
+    "af_bella",
+    "af_heart",
+    "af_jessica",
+    "af_kore",
+    "af_nova",
+    "af_river",
+    "af_sarah",
+    "af_sky",
+    "am_adam",
+    "am_echo",
+    "am_eric",
+    "am_fenrir",
+    "am_liam",
+    "am_michael",
+    "am_onyx",
+    "am_puck",
+    "am_santa",
+    "bf_alice",
+    "bf_emma",
+    "bf_isabella",
+    "bf_lily",
+    "bm_daniel",
+    "bm_fable",
+    "bm_george",
+    "bm_lewis"
+  ]
+}

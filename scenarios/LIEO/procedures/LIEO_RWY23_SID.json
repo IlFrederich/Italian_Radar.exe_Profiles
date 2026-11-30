@@ -1,0 +1,100 @@
+{
+    "airport": "LIEO",
+    "sids": [
+        {
+            "name": "TEREZ9Q",
+            "runway": "23",
+            "fixes": [
+                "EO630/A3000/220-",
+                "EO633/A6000",
+                "TEREZ/A8500"
+            ]
+        },
+        {
+            "name": "OKIVA9Q",
+            "runway": "23",
+            "fixes": [
+                "EO630/A3000/220-",
+                "EO633/A6000",
+                "OKIVA/A8500"
+            ]
+        },
+        {
+            "name": "OLBEK9Q",
+            "runway": "23",
+            "fixes": [
+                "EO630/A3000/220-",
+                "EO633/A6000",
+                "TUBTU/A9000",
+                "OLBEK/A9500"
+            ]
+        },
+        {
+            "name": "BATOX9Q",
+            "runway": "23",
+            "fixes": [
+                "EO630/A3000/220-",
+                "EO633/A6000",
+                "TUBTU/A9000",
+                "BATOX/A9500"
+            ]
+        },
+        {
+            "name": "INDUM9Q",
+            "runway": "23",
+            "fixes": [
+                "EO630/A3000",
+                "EO631/A5000",
+                "EO632/A7000",
+                "EO422",
+                "INDUM/A9500",
+                "EPIKU",
+                "GINOX"
+            ]
+        },
+        {
+            "name": "SUTAD9Q",
+            "runway": "23",
+            "fixes": [
+                "EO630/A3000",
+                "EO631/A5000",
+                "SUTAD/A9500"
+            ]
+        },
+        {
+            "name": "LABOM9Q",
+            "runway": "23",
+            "fixes": [
+                "EO630/A3000",
+                "EO631/A5000",
+                "EO634/A7000",
+                "LABOM/A10500"
+            ]
+        },
+        {
+            "name": "SUKUN9Q",
+            "runway": "23",
+            "fixes": [
+                "EO630/A3000",
+                "EO631/A5000",
+                "EO634/A7000",
+                "UNBID",
+                "EO635/A9000",
+                "SUKUN/A9500"
+            ]
+        },
+        {
+            "name": "ATNET9Q",
+            "runway": "23",
+            "fixes": [
+                "EO630/A3000",
+                "EO631/A5000",
+                "EO634/A7000",
+                "UNBID",
+                "EO635/A9000",
+                "SUKUN/A9500",
+                "ATNET/A9500"
+            ]
+        }
+    ]
+}
