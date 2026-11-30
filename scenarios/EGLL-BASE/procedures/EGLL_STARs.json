@@ -1,0 +1,65 @@
+{
+  "_comment": "The routes in to Heathrow: no STAR is published as open data, so each is a straight line from navaid to navaid (OurAirports' positions, public domain) into one of the four stack VORs (BNN, LAM, BIG, OCK), with no level or speed restriction: the controller gives them. Named after their first navaid. route: fixes in order (FIX/A12000, FIX/250- and so on would add restrictions).",
+  "_airport": "The aerodrome (ICAO) these lead to; with no runway named, each is flown to every active runway of it (simulation.json's active_runways).",
+  "airport": "EGLL",
+  "_hold_on_arrival_track": "No hold is published as open data: true makes each route end in a hold at its stack VOR all the same, right turns, inbound on the track the crew arrives on (as a hold ATC gives at a fix). Holding there until given a heading or a direct.",
+  "hold_on_arrival_track": true,
+  "stars": [
+    {
+      "name": "SAM1H",
+      "route": [
+        "SAM",
+        "OCK"
+      ]
+    },
+    {
+      "name": "GWC1H",
+      "route": [
+        "GWC",
+        "OCK"
+      ]
+    },
+    {
+      "name": "DET1H",
+      "route": [
+        "DET",
+        "BIG"
+      ]
+    },
+    {
+      "name": "LYD1H",
+      "route": [
+        "LYD",
+        "BIG"
+      ]
+    },
+    {
+      "name": "CLN1H",
+      "route": [
+        "CLN",
+        "LAM"
+      ]
+    },
+    {
+      "name": "BKY1H",
+      "route": [
+        "BKY",
+        "LAM"
+      ]
+    },
+    {
+      "name": "DTY1H",
+      "route": [
+        "DTY",
+        "BNN"
+      ]
+    },
+    {
+      "name": "CPT1H",
+      "route": [
+        "CPT",
+        "BNN"
+      ]
+    }
+  ]
+}

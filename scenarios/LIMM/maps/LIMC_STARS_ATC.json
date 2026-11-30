@@ -35,7 +35,7 @@
     "MC695": { "symbol": "diamond", "text": true },
     "MC690": { "symbol": "diamond", "text": true },
     "MC680": { "symbol": "diamond", "text": true },
-    "SRN": { "symbol": "triangle", "text": true },
+    "SRN": { "symbol": "vor_dme", "text": true },
     "MC768": { "symbol": "diamond", "text": true },
     "MC985": { "symbol": "diamond", "text": true },
     "XELGA": { "symbol": "square", "text": true },

@@ -23,6 +23,12 @@
       "CMP": ["campagnano"],
       "BIG": ["biggin"],
       "BNN": ["bovingdon"],
+      "BKY": ["barkway"],
+      "CLN": ["clacton"],
+      "DTY": ["daventry"],
+      "GWC": ["goodwood"],
+      "LYD": ["lydd", "lid"],
+      "SAM": ["southampton"],
       "CPT": ["compton"],
       "DET": ["detling"],
       "HON": ["honiley"],
@@ -36,7 +42,9 @@
       "BRL": ["bergamo", "bergamow"],
       "TOP": ["torino"],
       "VOG": ["voghera"],
-      "SES": ["sestri", "sestree"]
+      "SES": ["sestri", "sestree"],
+      "AJO": ["ayaccio", "ayaccho", "aglaiccio", "ajaccio", "a jacchio", "adjiacco", "adjacco"],
+      "AEA": ["alghero"]
     },
     "airlines": {
       "RYR": ["ryanair", "rein air", "rhein air", "rainier"],
@@ -62,6 +70,8 @@
     "VOG": "voghera",
     "SES": "sestri",
     "TZO": "trezzo",
-    "VIC": "vicenza"
+    "VIC": "vicenza",
+    "AJO": "ayaccio",
+    "AEA": "alghero"
   }
 }

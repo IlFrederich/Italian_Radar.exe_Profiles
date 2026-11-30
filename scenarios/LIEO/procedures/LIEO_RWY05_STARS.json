@@ -1,0 +1,168 @@
+{
+    "airport": "LIEO",
+    "stars": [
+        {
+            "name": "CORSI3R",
+            "route": [
+                "CORSI",
+                "EO462/A9000",
+                "EO464/A9000/B13000",
+                "GOKLO/A7000/230-",
+                "IPKOV/A7000/230-",
+                "EO466/A7000/230-",
+                "TULLE/A7000/230-",
+                "KUGAG/A7000/220-",
+                "BEXIB/A7000/220-",
+                "BEBGI/A6000/220-",
+                "XITLI/A6000/210-",
+                "OBIMI/A6000/210-",
+                "SENAL/A5000/210-"
+            ]
+        },
+        {
+            "name": "MINKA4R",
+            "route": [
+                "MINKA",
+                "EO460/A9000",
+                "EO464/A9000/B13000",
+                "GOKLO/A7000/230-",
+                "IPKOV/A7000/230-",
+                "EO466/A7000/230-",
+                "TULLE/A7000/230-",
+                "KUGAG/A7000/220-",
+                "BEXIB/A7000/220-",
+                "BEBGI/A6000/220-",
+                "XITLI/A6000/210-",
+                "OBIMI/A6000/210-",
+                "SENAL/A5000/210-"
+            ]
+        },
+        {
+            "name": "BATOX2T",
+            "route": [
+                "BATOX",
+                "IPKOV/A9000/230-",
+                "EO466/A7000/230-",
+                "TULLE/A7000/230-",
+                "KUGAG/A7000/220-",
+                "BEXIB/A7000/220-",
+                "OBIMI/A6000/210-",
+                "SENAL/A5000/210-"
+            ]
+        },
+        {
+            "name": "BATOX2Q",
+            "route": [
+                "BATOX",
+                "NUTTU/A9000/230-",
+                "EO467/A6000/230-",
+                "AGMIK/A6000/230-",
+                "OKBAD/A6000/220-",
+                "GOLMU/A6000/220-",
+                "OBIMI/A6000/210-",
+                "SENAL/A5000/210-"
+            ]
+        },
+        {
+            "name": "BATOX3R",
+            "route": [
+                "BATOX",
+                "EO463/A9000",
+                "NUTTU/A9000/230-",
+                "EO467/A6000/230-",
+                "AGMIK/A6000/230-",
+                "OKBAD/A6000/220-",
+                "GOLMU/A6000/220-",
+                "RIPTO/A6000/220-",
+                "XITLI/A6000/210-",
+                "OBIMI/A6000/210-",
+                "SENAL/A5000/210-"
+            ]
+        },
+        {
+            "name": "GITRI3R",
+            "route": [
+                "ABIDU",
+                "GITRI",
+                "EO463/A9000",
+                "NUTTU/A9000/230-",
+                "EO467/A6000/230-",
+                "AGMIK/A6000/230-",
+                "OKBAD/A6000/220-",
+                "GOLMU/A6000/220-",
+                "RIPTO/A6000/220-",
+                "XITLI/A6000/210-",
+                "OBIMI/A6000/210-",
+                "SENAL/A5000/210-"
+            ]
+        },
+        {
+            "name": "SUKUN3R",
+            "route": [
+                "SUKUN/A9000",
+                "EO465/A9000/B13000/230-",
+                "NUTTU/A9000/230-",
+                "EO467/A6000/230-",
+                "AGMIK/A6000/230-",
+                "OKBAD/A6000/220-",
+                "GOLMU/A6000/220-",
+                "RIPTO/A6000/220-",
+                "XITLI/A6000/210-",
+                "OBIMI/A6000/210-",
+                "SENAL/A5000/210-"
+            ]
+        },
+        {
+            "name": "ATNET3R",
+            "route": [
+                "ATNET",
+                "SUKUN/A9000",
+                "EO465/A9000/B13000/230-",
+                "NUTTU/A9000/230-",
+                "EO467/A6000/230-",
+                "AGMIK/A6000/230-",
+                "OKBAD/A6000/220-",
+                "GOLMU/A6000/220-",
+                "RIPTO/A6000/220-",
+                "XITLI/A6000/210-",
+                "OBIMI/A6000/210-",
+                "SENAL/A5000/210-"
+            ]
+        },
+        {
+            "name": "EKPOD3R",
+            "route": [
+                "EKPOD",
+                "EO468/A9000",
+                "EO469/A9000/B13000",
+                "EO470/A6000/230-",
+                "NUTTU/A6000/230-",
+                "EO467/A6000/230-",
+                "AGMIK/A6000/230-",
+                "OKBAD/A6000/220-",
+                "GOLMU/A6000/220-",
+                "RIPTO/A6000/220-",
+                "XITLI/A6000/210-",
+                "OBIMI/A6000/210-",
+                "SENAL/A5000/210-"
+            ]
+        },
+        {
+            "name": "LABOM3R",
+            "route": [
+                "LABOM",
+                "EO469/A9000/B13000",
+                "EO470/A6000/230-",
+                "NUTTU/A6000/230-",
+                "EO467/A6000/230-",
+                "AGMIK/A6000/230-",
+                "OKBAD/A6000/220-",
+                "GOLMU/A6000/220-",
+                "RIPTO/A6000/220-",
+                "XITLI/A6000/210-",
+                "OBIMI/A6000/210-",
+                "SENAL/A5000/210-"
+            ]
+        }
+    ]
+}

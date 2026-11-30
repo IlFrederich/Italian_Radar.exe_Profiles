@@ -1,0 +1,27 @@
+{
+    "_min_zoom_off": {
+        "fixes": 40,
+        "lines": 96
+    },
+    "lines": [
+        [
+            "MINKA",
+            "EO422",
+            "EO474"
+        ]
+    ],
+    "fixes": {
+        "MINKA": {
+            "symbol": "triangle",
+            "text": false
+        },
+        "EO422": {
+            "symbol": "square",
+            "text": false
+        },
+        "EO474": {
+            "symbol": "square",
+            "text": false
+        }
+    }
+}
