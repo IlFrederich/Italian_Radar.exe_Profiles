@@ -1,0 +1,304 @@
+{
+  "_comment": "Heathrow Director, runways 27R and 27L, from open data only, for the base game. Start with: radar data/scenarios/EGLL-BASE/simulation.json --hmi hmi/NODE. Paths are relative to this file. OurAirports (ourairports.com/data, public domain): the runways (Heathrow's and its neighbours'), the navaids, the Heathrow frequencies, the elevation. Natural Earth (public domain): the coast and the Thames. Nothing from the UK AIP: no STARs, holds, airspace, MVA nor missed approaches (none is open data); the routes in are straight lines between navaids.",
+  "sector": "sectors/EGLL_DIR.json",
+  "airlines": "../../shared/airlines.json",
+  "_pronunciations": "How controllers say fix names (shared by every simulation): speech recognition matches what it heard to the sector's fixes by their names and these spellings. Optional; without it a fix is heard as its name.",
+  "pronunciations": "../../shared/pronunciations.json",
+  "_cops": "Every fix's position: this scenario's own file, the navaids (not the shared cops.json, which holds the UK AIP's Heathrow fixes and holds for the EGLL scenario).",
+  "cops": "procedures/EGLL_fixes.json",
+  "_procedures": "One procedures file per aerodrome (or a single file): each names its airport, and each of its STARs is flown to the active runways it names (active_runways; every one of its airport if it names none; a STAR naming no runway in use is left out), ending with that runway's approach transition.",
+  "procedures": [
+    "procedures/EGLL_STARs.json"
+  ],
+  "_settings": "settings_EGLL.json: as settings.json. The NODE look is the HMI pack NODE, chosen in the launcher.",
+  "_active_runways": "The runways in use at each airport of the sector's aerodromes, one or more per airport (LIRF 16L and 16R), for landing or departing; the scenario's choice, not the map's (a sector file with active_runways is an error): each arrival lands on its STAR's runway and flies that runway's approach; ATC can move it to another active runway at the same airport (the tag's runway list, rwy: the route shown follows; the aircraft flies it once told \"expect ILS\"; typed EI16R moves the runway flown alone). The first is the screen's (bearing lines are magnetic there).",
+  "active_runways": [
+    {
+      "airport": "EGLL",
+      "runway": "27R"
+    },
+    {
+      "airport": "EGLL",
+      "runway": "27L"
+    }
+  ],
+  "settings": "settings/settings_EGLL.json",
+  "_aircraft": "Performance of each aircraft type the traffic flies: speeds, climb and descent rates.",
+  "aircraft": "../../shared/aircraft.json",
+  "_transition_level": "Lowest flight level (70 = FL70) and highest altitude in feet: the London transition altitude, 6000 ft, transition level FL70 with this QNH. Readbacks say FL070 at or above the transition level and feet below it; the cleared-level list offers flight levels down to the transition level and altitudes from the transition altitude down, nothing in the transition layer between.",
+  "transition_level": 70,
+  "transition_altitude": 6000,
+  "_qnh": "Altimeter setting in hPa (fixed for now). Clear an aircraft to an altitude (below the transition level) or for the approach with the QNH (descend 6000 ft, QNH 1013 / typed Q or Q1013): without it the crew asks for it (noted in the chat as a mistake) and descends all the same, flying the altitude on 1013 until given it. They read back the QNH they were given.",
+  "qnh": 1015,
+  "_stations": "The stations players hold (the splits), the primary first: arrivals call it unless their spawn names another station. Alone you hold them all; in a multiplayer session (--host / --join) each player logs in as one and may take others (.st), and a station nobody else holds is the primary holder's. Each has a name (what pilots call: every word needs phonemes), an optional frequency (read back after contact, e.g. \"127.350\") and short, how tags show it as the next sector (nxs, up to 6 characters): what tags, menus and multiplayer (--station, .st) know it by. Short names are unique across stations and other_stations; names may repeat (two sectors pilots both call \"Roma Radar\", told apart by their short names and frequencies). Optional area: the split's boundary (see simulation.json).",
+  "_stations_egll": "The Heathrow Director frequencies from OurAirports (public domain).",
+  "stations": [
+    {
+      "name": "Heathrow Director",
+      "frequency": "119.725",
+      "short": "INTN"
+    },
+    {
+      "name": "Heathrow Director",
+      "frequency": "134.975",
+      "short": "INTS"
+    },
+    {
+      "name": "Heathrow Director",
+      "frequency": "120.400",
+      "short": "FIN",
+      "final": true
+    }
+  ],
+  "_other_stations": "Stations the sim plays itself: a tag can be transferred to any station of either list (click the callsign, Transfer), and one transferred here assumes the tag when the pilot is told to contact it (until then the nxs of the controller who transferred it shows its frequency). Fields as in stations; tower: the airport (ICAO) whose tower it is, one tower per airport with an active runway: arrivals to that airport cleared for the approach are sent there next (their automatic nxs), and contact there gets the landing clearance.",
+  "_other_stations_egll": "Heathrow Tower from OurAirports (public domain); London Control, one per stack, with no frequency (none is open data): \"contact London Control\".",
+  "other_stations": [
+    {
+      "name": "Heathrow Tower",
+      "frequency": "118.500",
+      "short": "TWR",
+      "tower": "EGLL"
+    },
+    {
+      "name": "London Control",
+      "short": "BNN"
+    },
+    {
+      "name": "London Control",
+      "short": "LAM"
+    },
+    {
+      "name": "London Control",
+      "short": "BIG"
+    },
+    {
+      "name": "London Control",
+      "short": "OCK"
+    }
+  ],
+  "_arrivals": "By destination airport (ICAO, one with an active runway): traffic, the file its aircraft are drawn from (callsigns and types, relative to this file; airports may share one, and a callsign in two files must have the same type), and arrivals, a list per STAR leading there: runway, the active runway it lands on (needed only when the STAR leads to several, e.g. LIRF 16L and 16R; ATC changes it in the tag's runway list, flown once told \"expect ILS\"), transition, the approach transition its STAR ends with, by name (its first fix, e.g. \"SUVOK\"; one of the runway's approaches' in the aerodrome file): the STAR's waypoints from that fix on are dropped and the transition's flown, also to another runway it is moved to (that runway's transition of the same name); if not given, the first transition whose first fix the STAR passes, else the STAR as published; one transition per STAR, per_hour arrivals (0: none for now), at altitude (ft). spawns: where they appear, one picked at random each time: fix is any fix of cops.json (add one there to appear off the STAR), inbound the STAR fix they head for first (the STAR's first fix if not given), station the one they call first (of stations, by its short name, or by its name when no other station has it; the primary if not given). They are transferred to it (and call it) a random distance between min_nm and max_nm before reaching the inbound fix (straight away when they appear closer than that); when fix and inbound are the same, after flying that distance along the STAR. Until then they are on another frequency and do not answer. e.g. { \"fix\": \"HAZEL\", \"min_nm\": 5, \"max_nm\": 10, \"station\": \"Heathrow Director\" }. expect: true if the crews were already told to expect the approach before reaching you; false and you must tell them (EI / expect ILS approach, ER / expect RNP approach) before clearing them, or they answer that they were not told to expect an approach.",
+  "_arrivals_egll": "Arrivals appear at the first navaid of their route in and London Control descends them to their stack level, as the London Terminal Control sectors offer them to Heathrow (Minimum Stack Level FL070 plus 1000 ft, or one higher: each stack's two routes come in at FL080 and FL090; descending_to with descending_to_ft 100, so they are level, or within 100 ft, when they call). They are transferred to you 10 to 18 NM before their stack VOR (BNN north-west, LAM north-east, BIG south-east, OCK south-west), told to hold there: without instructions they hold at that level. Keep them at or above FL080 until they leave the stack. All land 27R (27L for departures; move one there with the tag's runway list and \"expect ILS\"). The crews expect the ILS only once told.",
+  "_wake_categories": "In every arrival (per STAR) and departure stream, and optionally a SID object of a stream: the wake categories (L, M, H, J; from aircraft.json) that may spawn there, e.g. [\"M\", \"H\"]. Empty: no filter. A SID's own list, if not empty, replaces its stream's. A list that leaves no aircraft of the traffic file is a start-up error.",
+  "_descending_to": "Per arrival, optional: descending_to: true makes its aircraft appear higher, descending to its altitude, so as to be 0 to descending_to_ft feet above it when they are transferred (the centre's transfer, or the first call); the crew keeps descending to it after. descending_to_ft: 100 to 10000, default 1000, only with descending_to. Default false: level at its altitude from the start.",
+  "arrivals": {
+    "EGLL": {
+      "traffic": "traffic/traffic_EGLL.json",
+      "arrivals": [
+        {
+          "star": "SAM1H",
+          "runway": "27R",
+          "wake_categories": [],
+          "callsign_only": false,
+          "star_name": false,
+          "per_hour": 3,
+          "from": "OCK",
+          "descending_to": true,
+          "descending_to_ft": 100,
+          "spawns": [
+            {
+              "fix": "SAM",
+              "inbound": "OCK",
+              "min_nm": 10,
+              "max_nm": 18,
+              "station": "INTS"
+            }
+          ],
+          "altitude": 8000,
+          "speed": 250,
+          "expect": false
+        },
+        {
+          "star": "GWC1H",
+          "runway": "27R",
+          "wake_categories": [],
+          "callsign_only": false,
+          "star_name": false,
+          "per_hour": 3,
+          "from": "OCK",
+          "descending_to": true,
+          "descending_to_ft": 100,
+          "spawns": [
+            {
+              "fix": "GWC",
+              "inbound": "OCK",
+              "min_nm": 10,
+              "max_nm": 18,
+              "station": "INTS"
+            }
+          ],
+          "altitude": 9000,
+          "speed": 250,
+          "expect": false
+        },
+        {
+          "star": "DET1H",
+          "runway": "27R",
+          "wake_categories": [],
+          "callsign_only": false,
+          "star_name": false,
+          "per_hour": 3,
+          "from": "BIG",
+          "descending_to": true,
+          "descending_to_ft": 100,
+          "spawns": [
+            {
+              "fix": "DET",
+              "inbound": "BIG",
+              "min_nm": 10,
+              "max_nm": 18,
+              "station": "INTS"
+            }
+          ],
+          "altitude": 8000,
+          "speed": 250,
+          "expect": false
+        },
+        {
+          "star": "LYD1H",
+          "runway": "27R",
+          "wake_categories": [],
+          "callsign_only": false,
+          "star_name": false,
+          "per_hour": 3,
+          "from": "BIG",
+          "descending_to": true,
+          "descending_to_ft": 100,
+          "spawns": [
+            {
+              "fix": "LYD",
+              "inbound": "BIG",
+              "min_nm": 10,
+              "max_nm": 18,
+              "station": "INTS"
+            }
+          ],
+          "altitude": 9000,
+          "speed": 250,
+          "expect": false
+        },
+        {
+          "star": "CLN1H",
+          "runway": "27R",
+          "wake_categories": [],
+          "callsign_only": false,
+          "star_name": false,
+          "per_hour": 3,
+          "from": "LAM",
+          "descending_to": true,
+          "descending_to_ft": 100,
+          "spawns": [
+            {
+              "fix": "CLN",
+              "inbound": "LAM",
+              "min_nm": 10,
+              "max_nm": 18,
+              "station": "INTN"
+            }
+          ],
+          "altitude": 8000,
+          "speed": 250,
+          "expect": false
+        },
+        {
+          "star": "BKY1H",
+          "runway": "27R",
+          "wake_categories": [],
+          "callsign_only": false,
+          "star_name": false,
+          "per_hour": 3,
+          "from": "LAM",
+          "descending_to": true,
+          "descending_to_ft": 100,
+          "spawns": [
+            {
+              "fix": "BKY",
+              "inbound": "LAM",
+              "min_nm": 10,
+              "max_nm": 18,
+              "station": "INTN"
+            }
+          ],
+          "altitude": 9000,
+          "speed": 250,
+          "expect": false
+        },
+        {
+          "star": "DTY1H",
+          "runway": "27R",
+          "wake_categories": [],
+          "callsign_only": false,
+          "star_name": false,
+          "per_hour": 3,
+          "from": "BNN",
+          "descending_to": true,
+          "descending_to_ft": 100,
+          "spawns": [
+            {
+              "fix": "DTY",
+              "inbound": "BNN",
+              "min_nm": 10,
+              "max_nm": 18,
+              "station": "INTN"
+            }
+          ],
+          "altitude": 8000,
+          "speed": 250,
+          "expect": false
+        },
+        {
+          "star": "CPT1H",
+          "runway": "27R",
+          "wake_categories": [],
+          "callsign_only": false,
+          "star_name": false,
+          "per_hour": 3,
+          "from": "BNN",
+          "descending_to": true,
+          "descending_to_ft": 100,
+          "spawns": [
+            {
+              "fix": "CPT",
+              "inbound": "BNN",
+              "min_nm": 10,
+              "max_nm": 18,
+              "station": "INTN"
+            }
+          ],
+          "altitude": 9000,
+          "speed": 250,
+          "expect": false
+        }
+      ]
+    }
+  },
+  "_voices": "Pilot voices: each new aircraft gets a random one, a different one while any are free. Kokoro-82M (hexgrad, Apache 2.0) in voices/kokoro, next to the exe (or in the project folder for a dev build): a name is one of its English voices, voices/<name>.bin; af_ and am_ are American (female, male), bf_ and bm_ British. Leave out any you do not like: af_nicole whispers, so it is not listed. Kokoro grades its voices (VOICES.md on its model page): best af_heart, af_bella, then bf_emma, af_nicole; am_adam, am_santa, af_jessica, af_river, bf_alice, bf_lily, bm_daniel, bm_lewis and most other am_ voices are graded D or lower.",
+  "voices": [
+    "af_alloy",
+    "af_aoede",
+    "af_bella",
+    "af_heart",
+    "af_jessica",
+    "af_kore",
+    "af_nova",
+    "af_river",
+    "af_sarah",
+    "af_sky",
+    "am_adam",
+    "am_echo",
+    "am_eric",
+    "am_fenrir",
+    "am_liam",
+    "am_michael",
+    "am_onyx",
+    "am_puck",
+    "am_santa",
+    "bf_alice",
+    "bf_emma",
+    "bf_isabella",
+    "bf_lily",
+    "bm_daniel",
+    "bm_fable",
+    "bm_george",
+    "bm_lewis"
+  ]
+}
