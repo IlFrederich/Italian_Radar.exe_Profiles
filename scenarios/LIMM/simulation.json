@@ -34,14 +34,22 @@
   "settings": "settings/settings.json",
   "_aircraft": "Performance of each aircraft type the traffic flies: speeds, climb and descent rates.",
   "aircraft": "../../shared/aircraft.json",
-  "_transition_level": "Lowest flight level (90 = FL90) and highest altitude in feet. Readbacks say FL090 at or above the transition level and feet below it; the cleared-level list offers flight levels down to the transition level and altitudes from the transition altitude down, nothing in the transition layer between.",
+  "_transition_level": "Lowest flight level (90 = FL90) and highest altitude in feet. A level typed is read back as FL090 at or above the transition level and in feet below it; one spoken, as it was said: a flight level is flown on 1013 hPa and an altitude on the QNH, whatever the transition level (a flight level below it, or an altitude above the transition altitude, is noted in the chat as a mistake); the cleared-level list offers flight levels down to the transition level and altitudes from the transition altitude down, nothing in the transition layer between.",
   "_transition_level_limm": "Milano transition altitude is 6000 ft; this simulation uses FL70 as its transition level.",
   "transition_level": 70,
   "transition_altitude": 6000,
-  "_qnh": "Altimeter setting in hPa (fixed for now). Clear an aircraft to an altitude (below the transition level) or for the approach with the QNH (descend 6000 ft, QNH 1013 / typed Q or Q1013): without it the crew asks for it and levels off at the transition level. They read back the QNH they were given.",
+  "transition_levels": [
+    { "qnh_from": 1013, "level": 70 },
+    { "qnh_from": 995, "level": 75 },
+    { "qnh_from": 977, "level": 80 },
+    { "qnh_from": 0, "level": 85 }
+  ],
+  "_qnh": "Altimeter setting in hPa (fixed for now). Clear an aircraft to an altitude (below the transition level) or for the approach with the QNH (descend 6000 ft, QNH 1013 / typed Q or Q1013): without it the crew asks for it (noted in the chat as a mistake) and descends all the same, flying the altitude on 1013 until given it. They read back the QNH they were given.",
   "qnh": 1015,
   "_hmi_settings": "Optional. Values for the HMI pack's scripts, read with radar.setting(\"name\") (docs/hmi-packs.md); the game itself never reads them, and a pack that does not know a key leaves it alone. Keys starting with _ are notes.",
   "hmi_settings": {
+    "_qnh_airport": "The Italian pack's TIME window (hmi/Italian/scripts/main.luau): the airport whose QNH it shows. \"GLOB\": a big approach sector controlling several airports, the QNH of its region's predefined reference airport (LIP_ LIPZ, LIM_ LIMC, LIR_ LIRF, LIB_ LIBD): here LIMC's. An ICAO: that airport's. Left out: the screen's airport.",
+    "qnh_airport": "GLOB",
     "_stca": "The Italian pack's STCA (hmi/Italian/scripts/stca.luau): regions, each a shape (circle or square by its centre [lat, lon], any or all of shapes; none: everywhere), a floor and a ceiling (flight levels, the ceiling out) and its descriptor; a flight is in the first region listed it is in, and one in no region (below FL30) is in no pair. Milano ACC's: region 0, the CAV Milano where 3 NM applies (60 NM around LIMC, and where the 60 NM circles around LIML and LIME overlap, below FL195; centres the runways' midpoints), descriptor 1; regions 1 to 3, a 320 NM square centred on the VOG VOR, FL30 to FL290, FL290 to FL410 and FL410 to FL600, descriptors 2 to 4.",
     "stca": {
       "_descriptors": "The look-ahead (seconds) and the protection limits of each descriptor: vertical_ft (VerSepConv) and lateral_nm (PlaSepConv) while the two tracks close, vertical_div_ft (VerSepDiv) and lateral_div_nm (PlaSepDiv) while they draw apart. ENAV's descriptors 1 to 4. RVSM is not modelled (every aircraft is RVSM approved): descriptor 3's 800 ft stands for all.",
