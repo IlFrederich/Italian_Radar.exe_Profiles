@@ -1,0 +1,53 @@
+{
+  "_comment": "Line segments [lat1, lon1, lat2, lon2], decimal degrees. The extended centrelines of the neighbouring aerodromes' westerly landing runways (Biggin Hill's 21), 10 NM out from the runway end, from OurAirports' runway ends (public domain).",
+  "segments": [
+    [
+      51.151493,
+      -0.165992,
+      51.187217,
+      0.093454
+    ],
+    [
+      51.895166,
+      0.25005,
+      52.016775,
+      0.434718
+    ],
+    [
+      51.877201,
+      -0.353333,
+      51.921284,
+      -0.093037
+    ],
+    [
+      51.504894,
+      0.066026,
+      51.49619,
+      0.333215
+    ],
+    [
+      51.555302,
+      -0.408167,
+      51.612245,
+      -0.156275
+    ],
+    [
+      51.2808,
+      -0.761162,
+      51.358629,
+      -0.52555
+    ],
+    [
+      51.338299,
+      0.03805,
+      51.489236,
+      0.150953
+    ],
+    [
+      51.5756,
+      0.704996,
+      51.672762,
+      0.922898
+    ]
+  ]
+}

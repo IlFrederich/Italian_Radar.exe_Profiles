@@ -25,10 +25,16 @@
   "settings": "settings/settings.json",
   "_aircraft": "Performance of each aircraft type the traffic flies: speeds, climb and descent rates.",
   "aircraft": "../../shared/aircraft.json",
-  "_transition_level": "Lowest flight level (90 = FL90) and highest altitude in feet. Readbacks say FL090 at or above the transition level and feet below it; the cleared-level list offers flight levels down to the transition level and altitudes from the transition altitude down, nothing in the transition layer between.",
+  "_transition_level": "Lowest flight level (90 = FL90) and highest altitude in feet. A level typed is read back as FL090 at or above the transition level and in feet below it; one spoken, as it was said: a flight level is flown on 1013 hPa and an altitude on the QNH, whatever the transition level (a flight level below it, or an altitude above the transition altitude, is noted in the chat as a mistake); the cleared-level list offers flight levels down to the transition level and altitudes from the transition altitude down, nothing in the transition layer between.",
   "transition_level": 70,
   "transition_altitude": 6000,
-  "_qnh": "Altimeter setting in hPa (fixed for now). Clear an aircraft to an altitude (below the transition level) or for the approach with the QNH (descend 6000 ft, QNH 1013 / typed Q or Q1013): without it the crew asks for it and levels off at the transition level. They read back the QNH they were given.",
+  "transition_levels": [
+    { "qnh_from": 1013, "level": 70 },
+    { "qnh_from": 997, "level": 75 },
+    { "qnh_from": 977, "level": 80 },
+    { "qnh_from": 0, "level": 85 }
+  ],
+  "_qnh": "Altimeter setting in hPa (fixed for now). Clear an aircraft to an altitude (below the transition level) or for the approach with the QNH (descend 6000 ft, QNH 1013 / typed Q or Q1013): without it the crew asks for it (noted in the chat as a mistake) and descends all the same, flying the altitude on 1013 until given it. They read back the QNH they were given.",
   "qnh": 1015,
   "hmi_settings": {
   "_stca": "The Italian pack's STCA (hmi/Italian/scripts/stca.luau): regions, each a shape (circle or square by its centre [lat, lon], any or all of shapes; none: everywhere), a floor and a ceiling (flight levels, the ceiling out) and its descriptor; a flight is in the first region listed it is in, and one in no region (below FL30) is in no pair. Roma ACC's: region 0, where the 3 NM minimum applies (a 60 NM circle around the OST VOR, below FL195), descriptor 1; then Milano's 5 NM descriptors by level band everywhere (Roma's own are not known yet).",

@@ -1,0 +1,58 @@
+{
+  "_comment": "London Heathrow: the runway ends and elevation from OurAirports (public domain). Arrivals are vectored to the ILS of 27R or 27L (the game's usual 3 degrees, joined from 3000 ft, no transitions: from vectors only); the easterly ends list no approach: without any, \"cleared ILS approach\" is accepted for that end, joined from vectors. No go-around: none is published as open data, so an aircraft going around makes no call and is removed past the threshold. The magnetic variation is NOAA's World Magnetic Model (public domain), rounded.",
+  "_go_around": "Each approach may have a go_around: { \"station\": the players' station the aircraft goes to once the tower sends it back (a short name of simulation.json's stations, or a name only one station has; left out: the station it came from), \"altitude_ft\": what it climbs to (1000 to 20000; never descends to it; left out: 5000), \"route\": the missed approach route written as a STAR's ([\"BENTO/A5000\", \"PALCU\"], fixes of cops.json; flown from 400 ft above the runway, runway heading until then, its level restrictions holding the climb; left out: runway heading), then after its last fix \"heading\": a heading to fly (degrees magnetic), or \"hold\": true, the published hold there (cops.json holds); neither: on along the last leg. The route shown on the radar does not change }. Every key is optional. An aircraft goes around with the approach it was cleared for, else the runway's first. An approach with no go_around: the aircraft goes around without a call (why, its speed and height still in the log) and is removed once past the threshold.",
+  "icao": "EGLL",
+  "name": "London Heathrow",
+  "elevation_ft": 83,
+  "magnetic_variation": 1.2,
+  "runways": [
+    {
+      "_comment": "Northern runway.",
+      "ends": [
+        {
+          "name": "09L",
+          "lat": 51.47749,
+          "lon": -0.489439,
+          "approaches": []
+        },
+        {
+          "name": "27R",
+          "lat": 51.477681,
+          "lon": -0.433227,
+          "approaches": [
+            {
+              "type": "ILS",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 3000,
+              "transitions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_comment": "Southern runway.",
+      "ends": [
+        {
+          "name": "09R",
+          "lat": 51.46478,
+          "lon": -0.486808,
+          "approaches": []
+        },
+        {
+          "name": "27L",
+          "lat": 51.464957,
+          "lon": -0.434048,
+          "approaches": [
+            {
+              "type": "ILS",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 3000,
+              "transitions": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

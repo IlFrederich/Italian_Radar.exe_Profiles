@@ -17,12 +17,12 @@
           "name": "35",
           "lat": 45.434306,
           "lon": 9.278228,
-          "glide_slope_deg": 3.0,
-          "intercept_altitude_ft": 3000,
           "approaches": [
             {
               "type": "ILS",
               "letter": "Z",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 3000,
               "transitions": [
                 ["SOROP/3000/200", "FI35/3000"]
               ],
