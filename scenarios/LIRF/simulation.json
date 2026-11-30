@@ -9,10 +9,582 @@
   "_procedures": "One procedures file per aerodrome (or a single file): each names its airport, and each of its STARs is flown to the active runways it names (active_runways; every one of its airport if it names none; a STAR naming no runway in use is left out), ending with that runway's approach transition.",
   "procedures": [
     "procedures/LIRF_RWY16_STARs.json",
+    "procedures/LIRF_RWY34_STARs.json",
     "procedures/LIRA_RWY15_STARs.json"
   ],
   "_active_runways": "FOR ARRIVALS: South configuration: arrivals on 16L (most) and 16R (non-Schengen and heavies); Ciampino (LIRA) lands on 15. Each arrival in simulation.json names the runway it lands on; ATC moves one to the other in the tag's runway list (rwy: the route shown becomes the same STAR to 16R), then \"expect ILS\" (typed EI16R moves the runway flown alone).",
-  "active_runways": [ { "airport": "LIRF", "runway": "16L" }, { "airport": "LIRF", "runway": "16R" }, { "airport": "LIRF", "runway": "25" }, { "airport": "LIRA", "runway": "15" } ],
+  "active_runways": [
+    {
+      "airport": "LIRF",
+      "runway": "16L"
+    },
+    {
+      "airport": "LIRF",
+      "runway": "16R"
+    },
+    {
+      "airport": "LIRF",
+      "runway": "25"
+    },
+    {
+      "airport": "LIRA",
+      "runway": "15"
+    }
+  ],
+  "configurations": [
+    {
+      "name": "LIRF16L-R-25_LIRA15",
+      "label": "LIRF 16L/R ARR 25/16R DEP, LIRA 15"
+    },
+    {
+      "name": "LIRF34L-R-25_LIRA15",
+      "label": "LIRF 34L/R ARR 25/34L DEP, LIRA 15",
+      "active_runways": [
+        {
+          "airport": "LIRF",
+          "runway": "34L"
+        },
+        {
+          "airport": "LIRF",
+          "runway": "34R"
+        },
+        {
+          "airport": "LIRF",
+          "runway": "25"
+        },
+        {
+          "airport": "LIRA",
+          "runway": "15"
+        }
+      ],
+      "sector": "sectors/LIRF34.json",
+      "stations": [
+        {
+          "name": "Roma Arrivals",
+          "frequency": "125.500",
+          "short": "TW1",
+          "area": [
+            {
+              "lines": "maps/LIRF_TW1.json",
+              "floor": 0,
+              "ceiling": 24500
+            },
+            {
+              "lines": "maps/LIRF_TE1.json",
+              "floor": 0,
+              "ceiling": 19500
+            }
+          ]
+        },
+        {
+          "name": "Roma Director",
+          "frequency": "131.250",
+          "short": "AEM",
+          "final": true,
+          "area": [
+            {
+              "lines": "maps/LIRF_AEM34L.json",
+              "floor": 4500,
+              "ceiling": 8500
+            },
+            {
+              "lines": "maps/LIRF_AEM34R.json",
+              "floor": 4500,
+              "ceiling": 8500
+            }
+          ]
+        },
+        {
+          "name": "Roma Director",
+          "frequency": "119.200",
+          "short": "AWL",
+          "final": true,
+          "area": [
+            {
+              "lines": "maps/LIRF_AEM34L.json",
+              "floor": 0,
+              "ceiling": 4500
+            },
+            {
+              "lines": "maps/LIRF_AEM34R.json",
+              "floor": 0,
+              "ceiling": 4500
+            }
+          ]
+        },
+        {
+          "name": "Roma Arrivals",
+          "frequency": "127.950",
+          "short": "AET",
+          "area": [
+            {
+              "lines": "maps/LIRF_AET.json",
+              "floor": 0,
+              "ceiling": 19500
+            }
+          ]
+        },
+        {
+          "name": "Roma Departures",
+          "frequency": "130.900",
+          "short": "PN1",
+          "area": [
+            {
+              "lines": "maps/LIRF_PN1.json",
+              "floor": 0,
+              "ceiling": 28500
+            }
+          ]
+        },
+        {
+          "name": "Roma Departures",
+          "frequency": "131.100",
+          "short": "PS1",
+          "area": [
+            {
+              "lines": "maps/LIRF_PS1.json",
+              "floor": 0,
+              "ceiling": 28500
+            }
+          ]
+        }
+      ],
+      "arrivals": {
+        "LIRF": {
+          "traffic": "traffic/traffic_LIRF.json",
+          "arrivals": [
+            {
+              "star": "ELKAP3C",
+              "wake_categories": [],
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "ODULA",
+              "runway": "34R",
+              "from": "NW1",
+              "per_hour": 3,
+              "spawns": [
+                {
+                  "fix": "ELB",
+                  "inbound": "ELKAP",
+                  "min_nm": 5,
+                  "max_nm": 10,
+                  "station": "TW1"
+                },
+                {
+                  "fix": "KARDU",
+                  "inbound": "ELKAP",
+                  "min_nm": 5,
+                  "max_nm": 10,
+                  "station": "TW1"
+                }
+              ],
+              "altitude": 21000,
+              "expect": false
+            },
+            {
+              "star": "XIBIL3C",
+              "wake_categories": [],
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "ODULA",
+              "runway": "34R",
+              "from": "NW1",
+              "per_hour": 3,
+              "spawns": [
+                {
+                  "fix": "MAREL",
+                  "inbound": "XIBIL",
+                  "min_nm": 5,
+                  "max_nm": 10,
+                  "station": "TW1"
+                }
+              ],
+              "altitude": 25000,
+              "expect": false
+            },
+            {
+              "star": "GILIO3C",
+              "wake_categories": [],
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "ODULA",
+              "runway": "34R",
+              "from": "NW1",
+              "per_hour": 3,
+              "spawns": [
+                {
+                  "fix": "PODOX",
+                  "inbound": "GILIO",
+                  "min_nm": 10,
+                  "max_nm": 20,
+                  "station": "TW1"
+                },
+                {
+                  "fix": "NEMIT",
+                  "inbound": "GILIO",
+                  "min_nm": 10,
+                  "max_nm": 20,
+                  "station": "TW1"
+                },
+                {
+                  "fix": "DEDOM",
+                  "inbound": "GILIO",
+                  "min_nm": 10,
+                  "max_nm": 20,
+                  "station": "TW1"
+                }
+              ],
+              "altitude": 17000,
+              "expect": false
+            },
+            {
+              "star": "RITEB4C",
+              "wake_categories": [],
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "ODULA",
+              "runway": "34R",
+              "from": "NW1",
+              "per_hour": 3,
+              "spawns": [
+                {
+                  "fix": "AMTEL",
+                  "inbound": "RITEB",
+                  "min_nm": 5,
+                  "max_nm": 10,
+                  "station": "TW1"
+                },
+                {
+                  "fix": "NIKMA",
+                  "inbound": "RITEB",
+                  "min_nm": 5,
+                  "max_nm": 10,
+                  "station": "TW1"
+                },
+                {
+                  "fix": "GITOD",
+                  "inbound": "RITEB",
+                  "min_nm": 5,
+                  "max_nm": 10,
+                  "station": "TW1"
+                }
+              ],
+              "altitude": 15000,
+              "expect": false
+            },
+            {
+              "star": "MOPUV4C",
+              "wake_categories": [],
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "ODULA",
+              "runway": "34R",
+              "from": "NE1",
+              "per_hour": 3,
+              "spawns": [
+                {
+                  "fix": "ASPIR",
+                  "inbound": "MOPUV",
+                  "min_nm": 5,
+                  "max_nm": 10,
+                  "station": "AET"
+                },
+                {
+                  "fix": "EVULI",
+                  "inbound": "MOPUV",
+                  "min_nm": 5,
+                  "max_nm": 10,
+                  "station": "AET"
+                },
+                {
+                  "fix": "SUXUB",
+                  "inbound": "MOPUV",
+                  "min_nm": 5,
+                  "max_nm": 10,
+                  "station": "AET"
+                },
+                {
+                  "fix": "ERIKA",
+                  "inbound": "MOPUV",
+                  "min_nm": 5,
+                  "max_nm": 10,
+                  "station": "AET"
+                }
+              ],
+              "altitude": 16000,
+              "expect": false
+            },
+            {
+              "star": "LAT4C",
+              "wake_categories": [],
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "ODULA",
+              "runway": "34R",
+              "from": "NE1",
+              "per_hour": 3,
+              "spawns": [
+                {
+                  "fix": "SIPRO",
+                  "inbound": "LAT",
+                  "min_nm": 5,
+                  "max_nm": 10,
+                  "station": "AET"
+                }
+              ],
+              "altitude": 16000,
+              "expect": false
+            },
+            {
+              "star": "VALMA3C",
+              "wake_categories": [],
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "NEVUX",
+              "runway": "34R",
+              "from": "NW1",
+              "per_hour": 3,
+              "spawns": [
+                {
+                  "fix": "TINTO",
+                  "inbound": "VALMA",
+                  "min_nm": 5,
+                  "max_nm": 10,
+                  "station": "PS1"
+                }
+              ],
+              "altitude": 18000,
+              "expect": false
+            },
+            {
+              "star": "ESINO3C",
+              "wake_categories": [],
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "NEVUX",
+              "runway": "34R",
+              "from": "NW1",
+              "per_hour": 3,
+              "spawns": [
+                {
+                  "fix": "ROXAN",
+                  "inbound": "ESINO",
+                  "min_nm": 5,
+                  "max_nm": 10,
+                  "station": "PS1"
+                },
+                {
+                  "fix": "TURMO",
+                  "inbound": "ESINO",
+                  "min_nm": 5,
+                  "max_nm": 10,
+                  "station": "PS1"
+                }
+              ],
+              "altitude": 18000,
+              "expect": false
+            }
+          ]
+        }
+      },
+      "departures":{
+        "LIRF": {
+      "contacts": "PN1",
+      "release": [
+        {
+          "runway": "25",
+          "min_nm": 5,
+          "blocked_by": [
+            "25"
+          ]
+        }
+      ],
+      "streams": [
+        {
+          "runway": "25",
+          "per_hour": 16,
+          "wake_categories": [],
+          "initial_altitude_ft": 4000,
+          "remove_above_ceiling_ft": 3000,
+          "sids": [
+            {
+              "name": "SOSAK5DxESINO8H",
+              "exit_station": "OV1",
+              "final_xfl": 170,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "ROXAN"
+                ],
+                [
+                  "PIDUL"
+                ]
+              ]
+            },
+            {
+              "name": "SOSAK5DxKONUT8A",
+              "exit_station": "OV1",
+              "final_xfl": 230,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "TURMO"
+                ],
+                [
+                  "POKAV"
+                ]
+              ]
+            },
+            {
+              "name": "SOSIV5AxSOVAN1E",
+              "exit_station": "NE1",
+              "final_xfl": 240,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "LOMED"
+                ],
+                [
+                  "GAVRA"
+                ],
+                [
+                  "DIPVO"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI5AxOKUNO5R",
+              "exit_station": "US2",
+              "final_xfl": 140,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "NUTRO"
+                ],
+                [
+                  "INKIM"
+                ],
+                [
+                  "ETRIN"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI5AxSIPRO5R",
+              "exit_station": "US2",
+              "final_xfl": 150,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "SOR"
+                ],
+                [
+                  "EKTOL"
+                ],
+                [
+                  "AFCAM"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI5AxTIBER5R",
+              "exit_station": "US2",
+              "final_xfl": 140,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "NIKOL"
+                ],
+                [
+                  "TORPO"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI5AxPEPIX9A",
+              "exit_station": "TS1",
+              "final_xfl": 230,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "VELEX"
+                ],
+                [
+                  "RONAB"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI5AxROTUN8A",
+              "exit_station": "TS1",
+              "final_xfl": 230,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "BEROL"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI5AxRIFFI9G",
+              "exit_station": "TS1",
+              "final_xfl": 170,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "DELER"
+                ]
+              ]
+            },
+            {
+              "name": "XENOL5AxNEMBO7A",
+              "exit_station": "NW1",
+              "final_xfl": 240,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "DOBIM"
+                ],
+                [
+                  "MIRSA"
+                ]
+              ]
+            },
+            {
+              "name": "XENOL5AxPODOX9E",
+              "exit_station": "NW1",
+              "final_xfl": 240,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "DOKAR"
+                ],
+                [
+                  "MOULE"
+                ]
+              ]
+            },
+            {
+              "name": "NENIG5AxGILIO9G",
+              "exit_station": "NW1",
+              "final_xfl": 240,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "EVROG"
+                ],
+                [
+                  "JESSY"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
+  ],
   "settings": "settings/settings.json",
   "_aircraft": "Performance of each aircraft type the traffic flies: speeds, climb and descent rates.",
   "aircraft": "../../shared/aircraft.json",
@@ -28,16 +600,67 @@
     "stca": {
       "_descriptors": "The look-ahead (seconds) and the protection limits of each descriptor: vertical_ft (VerSepConv) and lateral_nm (PlaSepConv) while the two tracks close, vertical_div_ft (VerSepDiv) and lateral_div_nm (PlaSepDiv) while they draw apart. ENAV's descriptors 1 to 4. RVSM is not modelled (every aircraft is RVSM approved): descriptor 3's 800 ft stands for all.",
       "descriptors": {
-        "1": { "look_ahead_s": 70, "vertical_ft": 800, "vertical_div_ft": 700, "lateral_nm": 3.0, "lateral_div_nm": 3.01 },
-        "2": { "look_ahead_s": 90, "vertical_ft": 800, "vertical_div_ft": 700, "lateral_nm": 5.0, "lateral_div_nm": 4.98 },
-        "3": { "look_ahead_s": 110, "vertical_ft": 800, "vertical_div_ft": 700, "lateral_nm": 5.0, "lateral_div_nm": 4.98 },
-        "4": { "look_ahead_s": 110, "vertical_ft": 1800, "vertical_div_ft": 1700, "lateral_nm": 5.0, "lateral_div_nm": 4.98 }
+        "1": {
+          "look_ahead_s": 70,
+          "vertical_ft": 800,
+          "vertical_div_ft": 700,
+          "lateral_nm": 3.0,
+          "lateral_div_nm": 3.01
+        },
+        "2": {
+          "look_ahead_s": 90,
+          "vertical_ft": 800,
+          "vertical_div_ft": 700,
+          "lateral_nm": 5.0,
+          "lateral_div_nm": 4.98
+        },
+        "3": {
+          "look_ahead_s": 110,
+          "vertical_ft": 800,
+          "vertical_div_ft": 700,
+          "lateral_nm": 5.0,
+          "lateral_div_nm": 4.98
+        },
+        "4": {
+          "look_ahead_s": 110,
+          "vertical_ft": 1800,
+          "vertical_div_ft": 1700,
+          "lateral_nm": 5.0,
+          "lateral_div_nm": 4.98
+        }
       },
       "regions": [
-        { "name": "0", "descriptor": "1", "floor": 30, "ceiling": 195, "shape": { "circle": [41.803778, 12.237528], "radius_nm": 60 } },
-        { "name": "1", "descriptor": "2", "floor": 30, "ceiling": 290 },
-        { "name": "2", "descriptor": "3", "floor": 290, "ceiling": 410 },
-        { "name": "3", "descriptor": "4", "floor": 410, "ceiling": 600 }
+        {
+          "name": "0",
+          "descriptor": "1",
+          "floor": 30,
+          "ceiling": 195,
+          "shape": {
+            "circle": [
+              41.803778,
+              12.237528
+            ],
+            "radius_nm": 60
+          }
+        },
+        {
+          "name": "1",
+          "descriptor": "2",
+          "floor": 30,
+          "ceiling": 290
+        },
+        {
+          "name": "2",
+          "descriptor": "3",
+          "floor": 290,
+          "ceiling": 410
+        },
+        {
+          "name": "3",
+          "descriptor": "4",
+          "floor": 410,
+          "ceiling": 600
+        }
       ]
     }
   },
@@ -96,22 +719,16 @@
     },
     {
       "name": "Roma Arrivals",
-      "short": "TE1",
-      "area": [
-        {
-          "lines": "maps/LIRF_TE1.json",
-          "floor": 0,
-          "ceiling": 19500
-        }
-      ]
-    },
-    {
-      "name": "Roma Arrivals",
       "frequency": "127.950",
       "short": "AET",
       "area": [
         {
           "lines": "maps/LIRF_AET.json",
+          "floor": 0,
+          "ceiling": 19500
+        },
+        {
+          "lines": "maps/LIRF_TE1.json",
           "floor": 0,
           "ceiling": 19500
         }
@@ -377,21 +994,21 @@
               "inbound": "RITEB",
               "min_nm": 5,
               "max_nm": 10,
-              "station": "TE1"
+              "station": "TW1"
             },
             {
               "fix": "NIKMA",
               "inbound": "RITEB",
               "min_nm": 5,
               "max_nm": 10,
-              "station": "TE1"
+              "station": "TW1"
             },
             {
               "fix": "GITOD",
               "inbound": "RITEB",
               "min_nm": 5,
               "max_nm": 10,
-              "station": "TE1"
+              "station": "TW1"
             }
           ],
           "altitude": 15000,
@@ -505,7 +1122,7 @@
               "fix": "GITOD",
               "min_nm": 5,
               "max_nm": 5,
-              "station": "TE1"
+              "station": "TW1"
             }
           ],
           "altitude": 15000,
@@ -667,29 +1284,380 @@
           "crossing": [
             "16R"
           ],
-          "crossing_nm": 5
+          "crossing_nm": 5,
+          "crossing_interval_s": 60
+        },
+        {
+          "runway": "16R",
+          "min_nm": 5,
+          "blocked_by": [
+            "16R"
+          ],
+          "crossing": [
+            "25"
+          ],
+          "crossing_interval_s": 60
         }
       ],
       "streams": [
         {
           "runway": "25",
-          "per_hour": 26,
+          "per_hour": 16,
           "wake_categories": [],
           "initial_altitude_ft": 4000,
           "remove_above_ceiling_ft": 3000,
           "sids": [
-            { "name": "SOSAK5AxESINO8H", "exit_station": "OV1", "final_xfl": 170, "then_climb":true, "outbound_to": [["ROXAN"], ["PIDUL"]] },
-            { "name": "SOSAK5AxKONUT8A", "exit_station": "OV1", "final_xfl": 230, "then_climb":true, "outbound_to": [["TURMO"], ["POKAV"]] },
-            { "name": "SOSIV5AxSOVAN1E", "exit_station": "NE1", "final_xfl": 240, "then_climb":true, "outbound_to": [["LOMED"], ["GAVRA"], ["DIPVO"]] },
-            { "name": "XIBRI5AxOKUNO5R", "exit_station": "US2", "final_xfl": 140, "then_climb":true, "outbound_to": [["NUTRO"], ["INKIM"], ["ETRIN"]] },
-            { "name": "XIBRI5AxSIPRO5R", "exit_station": "US2", "final_xfl": 150, "then_climb":true, "outbound_to": [["SOR"], ["EKTOL"], ["AFCAM"]]},
-            { "name": "XIBRI5AxTIBER5R", "exit_station": "US2", "final_xfl": 140, "then_climb":true, "outbound_to": [["NIKOL"], ["TORPO"]] },
-            { "name": "XIBRI5AxPEPIX9A", "exit_station": "TS1", "final_xfl": 230, "then_climb":true, "outbound_to": [["VELEX"], ["RONAB"]] },
-            { "name": "XIBRI5AxROTUN8A", "exit_station": "TS1", "final_xfl": 230, "then_climb":true, "outbound_to": [["BEROL"]] },
-            { "name": "XIBRI5AxRIFFI9G", "exit_station": "TS1", "final_xfl": 170, "then_climb":true, "outbound_to": [["DELER"]] },
-            { "name": "XENOL5AxNEMBO7A", "exit_station": "NW1", "final_xfl": 240, "then_climb":true, "outbound_to": [["DOBIM"], ["MIRSA"]] },
-            { "name": "XENOL5AxPODOX9E", "exit_station": "NW1", "final_xfl": 240, "then_climb":true, "outbound_to": [["DOKAR"], ["ASKAG"]] },
-            { "name": "NENIG5AxGILIO9G", "exit_station": "NW1", "final_xfl": 240, "then_climb":true, "outbound_to": [["EVROG"], ["JESSY"]] }
+            {
+              "name": "SOSAK5AxESINO8H",
+              "exit_station": "OV1",
+              "final_xfl": 170,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "ROXAN"
+                ],
+                [
+                  "PIDUL"
+                ]
+              ]
+            },
+            {
+              "name": "SOSAK5AxKONUT8A",
+              "exit_station": "OV1",
+              "final_xfl": 230,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "TURMO"
+                ],
+                [
+                  "POKAV"
+                ]
+              ]
+            },
+            {
+              "name": "SOSIV5AxSOVAN1E",
+              "exit_station": "NE1",
+              "final_xfl": 240,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "LOMED"
+                ],
+                [
+                  "GAVRA"
+                ],
+                [
+                  "DIPVO"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI5AxOKUNO5R",
+              "exit_station": "US2",
+              "final_xfl": 140,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "NUTRO"
+                ],
+                [
+                  "INKIM"
+                ],
+                [
+                  "ETRIN"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI5AxSIPRO5R",
+              "exit_station": "US2",
+              "final_xfl": 150,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "SOR"
+                ],
+                [
+                  "EKTOL"
+                ],
+                [
+                  "AFCAM"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI5AxTIBER5R",
+              "exit_station": "US2",
+              "final_xfl": 140,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "NIKOL"
+                ],
+                [
+                  "TORPO"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI5AxPEPIX9A",
+              "exit_station": "TS1",
+              "final_xfl": 230,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "VELEX"
+                ],
+                [
+                  "RONAB"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI5AxROTUN8A",
+              "exit_station": "TS1",
+              "final_xfl": 230,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "BEROL"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI5AxRIFFI9G",
+              "exit_station": "TS1",
+              "final_xfl": 170,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "DELER"
+                ]
+              ]
+            },
+            {
+              "name": "XENOL5AxNEMBO7A",
+              "exit_station": "NW1",
+              "final_xfl": 240,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "DOBIM"
+                ],
+                [
+                  "MIRSA"
+                ]
+              ]
+            },
+            {
+              "name": "XENOL5AxPODOX9E",
+              "exit_station": "NW1",
+              "final_xfl": 240,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "DOKAR"
+                ],
+                [
+                  "MOULE"
+                ]
+              ]
+            },
+            {
+              "name": "NENIG5AxGILIO9G",
+              "exit_station": "NW1",
+              "final_xfl": 240,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "EVROG"
+                ],
+                [
+                  "JESSY"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "runway": "16R",
+          "per_hour": 10,
+          "wake_categories": [],
+          "initial_altitude_ft": 4000,
+          "remove_above_ceiling_ft": 3000,
+          "sids": [
+            {
+              "name": "SOSAK9BxESINO8H",
+              "exit_station": "OV1",
+              "final_xfl": 170,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "ROXAN"
+                ],
+                [
+                  "PIDUL"
+                ]
+              ]
+            },
+            {
+              "name": "SOSAK9BxKONUT8A",
+              "exit_station": "OV1",
+              "final_xfl": 230,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "TURMO"
+                ],
+                [
+                  "POKAV"
+                ]
+              ]
+            },
+            {
+              "name": "SOSIV7QxSOVAN1E",
+              "exit_station": "NE1",
+              "final_xfl": 240,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "LOMED"
+                ],
+                [
+                  "GAVRA"
+                ],
+                [
+                  "DIPVO"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI8BxOKUNO6A",
+              "exit_station": "US2",
+              "final_xfl": 140,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "NUTRO"
+                ],
+                [
+                  "INKIM"
+                ],
+                [
+                  "ETRIN"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI8BxSIPRO6A",
+              "exit_station": "US2",
+              "final_xfl": 150,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "SOR"
+                ],
+                [
+                  "EKTOL"
+                ],
+                [
+                  "AFCAM"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI8BxTIBER6A",
+              "exit_station": "US2",
+              "final_xfl": 140,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "NIKOL"
+                ],
+                [
+                  "TORPO"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI8BxPEPIX9A",
+              "exit_station": "TS1",
+              "final_xfl": 230,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "VELEX"
+                ],
+                [
+                  "RONAB"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI8BxROTUN8A",
+              "exit_station": "TS1",
+              "final_xfl": 230,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "BEROL"
+                ]
+              ]
+            },
+            {
+              "name": "XIBRI8BxRIFFI9G",
+              "exit_station": "TS1",
+              "final_xfl": 170,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "DELER"
+                ]
+              ]
+            },
+            {
+              "name": "XENOL7KxNEMBO7A",
+              "exit_station": "NW1",
+              "final_xfl": 240,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "DOBIM"
+                ],
+                [
+                  "MIRSA"
+                ]
+              ]
+            },
+            {
+              "name": "XENOL7KxPODOX9E",
+              "exit_station": "NW1",
+              "final_xfl": 240,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "DOKAR"
+                ],
+                [
+                  "MOULE"
+                ]
+              ]
+            },
+            {
+              "name": "NENIG8BxGILIO9G",
+              "exit_station": "NW1",
+              "final_xfl": 240,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "EVROG"
+                ],
+                [
+                  "JESSY"
+                ]
+              ]
+            }
           ]
         }
       ]
@@ -713,16 +1681,143 @@
           "initial_altitude_ft": 5000,
           "remove_above_ceiling_ft": 3000,
           "sids": [
-            { "name": "OST7ZxSOVAN6V", "exit_station": "NE1", "final_xfl": 240, "then_climb":true, "outbound_to": [["LOMED"], ["GAVRA"], ["DIPVO"]] },
-            { "name": "OST7ZxGILIO6V", "exit_station": "NW1", "final_xfl": 260, "then_climb":true, "outbound_to": [["EVROG"], ["JESSY"]] },
-            { "name": "OST7ZxPODOX6V", "exit_station": "NW1", "final_xfl": 260, "then_climb":true, "outbound_to": [["DOKAR"], ["ASKAG"]] },
-            { "name": "OST7ZxTIBER6S", "exit_station": "US2", "final_xfl": 140, "then_climb":true, "outbound_to": [["NIKOL"], ["TORPO"]] },
-            { "name": "OST7ZxPEMAR6S", "exit_station": "US2", "final_xfl": 140, "then_climb":true, "outbound_to": [["EKMIL"], ["SUXUB"]]},
-            { "name": "OST7ZxESINO6V", "exit_station": "OV1", "final_xfl": 170, "then_climb":true, "outbound_to": [["ROXAN"], ["PIDUL"]] },
-            { "name": "OST7ZxKONUT6V", "exit_station": "OV1", "final_xfl": 240, "then_climb":true, "outbound_to": [["TURMO"], ["POKAV"]] },
-            { "name": "OST7ZxPEPIX6V", "exit_station": "TS1", "final_xfl": 230, "then_climb":true, "outbound_to": [["VELEX"], ["RONAB"]] },
-            { "name": "OST7ZxRIFFI6V", "exit_station": "TS1", "final_xfl": 170, "then_climb":true, "outbound_to": [["DELER"]] },
-            { "name": "RATIR7ZxRIFFI6U", "exit_station": "TS1", "final_xfl": 170, "then_climb":true, "outbound_to": [["DELER"]] }
+            {
+              "name": "OST7ZxSOVAN6V",
+              "exit_station": "NE1",
+              "final_xfl": 240,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "LOMED"
+                ],
+                [
+                  "GAVRA"
+                ],
+                [
+                  "DIPVO"
+                ]
+              ]
+            },
+            {
+              "name": "OST7ZxGILIO6V",
+              "exit_station": "NW1",
+              "final_xfl": 260,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "EVROG"
+                ],
+                [
+                  "JESSY"
+                ]
+              ]
+            },
+            {
+              "name": "OST7ZxPODOX6V",
+              "exit_station": "NW1",
+              "final_xfl": 260,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "DOKAR"
+                ],
+                [
+                  "ASKAG"
+                ]
+              ]
+            },
+            {
+              "name": "OST7ZxTIBER6S",
+              "exit_station": "US2",
+              "final_xfl": 140,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "NIKOL"
+                ],
+                [
+                  "TORPO"
+                ]
+              ]
+            },
+            {
+              "name": "OST7ZxPEMAR6S",
+              "exit_station": "US2",
+              "final_xfl": 140,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "EKMIL"
+                ],
+                [
+                  "SUXUB"
+                ]
+              ]
+            },
+            {
+              "name": "OST7ZxESINO6V",
+              "exit_station": "OV1",
+              "final_xfl": 170,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "ROXAN"
+                ],
+                [
+                  "PIDUL"
+                ]
+              ]
+            },
+            {
+              "name": "OST7ZxKONUT6V",
+              "exit_station": "OV1",
+              "final_xfl": 240,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "TURMO"
+                ],
+                [
+                  "POKAV"
+                ]
+              ]
+            },
+            {
+              "name": "OST7ZxPEPIX6V",
+              "exit_station": "TS1",
+              "final_xfl": 230,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "VELEX"
+                ],
+                [
+                  "RONAB"
+                ]
+              ]
+            },
+            {
+              "name": "OST7ZxRIFFI6V",
+              "exit_station": "TS1",
+              "final_xfl": 170,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "DELER"
+                ]
+              ]
+            },
+            {
+              "name": "RATIR7ZxRIFFI6U",
+              "exit_station": "TS1",
+              "final_xfl": 170,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "DELER"
+                ]
+              ]
+            }
           ]
         }
       ]
