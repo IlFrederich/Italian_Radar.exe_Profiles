@@ -1196,21 +1196,21 @@
               "inbound": "RITEB",
               "min_nm": 5,
               "max_nm": 10,
-              "station": "TW1"
+              "station": "AET"
             },
             {
               "fix": "NIKMA",
               "inbound": "RITEB",
               "min_nm": 5,
               "max_nm": 10,
-              "station": "TW1"
+              "station": "AET"
             },
             {
               "fix": "GITOD",
               "inbound": "RITEB",
               "min_nm": 5,
               "max_nm": 10,
-              "station": "TW1"
+              "station": "AET"
             }
           ],
           "altitude": 15000,
