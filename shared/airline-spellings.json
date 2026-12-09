@@ -1,0 +1,13 @@
+{
+  "RYR": ["ryanair", "rein air", "rhein air", "rainier"],
+  "AEE": ["aegean", "egent"],
+  "AEZ": ["aeroitalia", "air italia"],
+  "BTI": ["airbaltic", "air baltic"],
+  "EXS": ["channex", "shutnex"],
+  "IBS": ["iberexpres", "iber express"],
+  "ITY": ["itarrow", "etaro"],
+  "TVF": ["france soleil", "transoleil"],
+  "VLG": ["vueling", "wheling"],
+  "WMT": ["wizz malta", "wist malta"],
+  "WZZ": ["wizzair", "witzair"]
+}

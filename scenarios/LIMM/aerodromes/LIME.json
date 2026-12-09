@@ -24,8 +24,7 @@
               "glide_slope_deg": 3.0,
               "intercept_altitude_ft": 3500,
               "transitions": [
-                ["TIXUM/6000/210", "LASAV/4000/185-", "FI28/3500/175-"],
-                ["LASAV/4000/185-", "FI28/3500/175-"]
+                ["TIXUM/6000/210", "LASAV/4000/185-", "FI28/3500/175-"]
               ],
               "go_around": {"station": "ADE", "altitude_ft": 4000, "route": ["BRL/190-", "L114", "C159/ELBOD/A4000/200"], "hold": true}
             },
@@ -35,8 +34,7 @@
               "glide_slope_deg": 3.0,
               "intercept_altitude_ft": 3500,
               "transitions": [
-                ["TIXUM/6000/210-", "AVHEB/4000/200", "BONXE/3400/185-", "FI28V/3000/175-"],
-                ["AVHEB/4000/200", "BONXE/3400/185-", "FI28V/3000/175-"]
+                ["TIXUM/6000/210-", "AVHEB/4000/200", "BONXE/3400/185-", "FI28V/3000/175-"]
               ],
               "go_around": {"station": "ADE", "altitude_ft": 4000, "route": ["BRL/190-", "L114", "C159/ELBOD/A4000/200"], "hold": true}
             }
