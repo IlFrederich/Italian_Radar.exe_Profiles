@@ -1,0 +1,51 @@
+{
+  "heard": {
+    "fixes": {
+      "GILIO": ["gilio", "giglio", "juliett", "genia"],
+      "GIPAP": ["cheap up"],
+      "LAT": ["latina"],
+      "RMC": ["ciampino", "champino"],
+      "URUXO": ["uruxo", "uruksu", "oruxo", "luxeuil"],
+      "USIRU": ["u zero"]
+    },
+    "stations": {
+      "ROMA": ["rome"]
+    }
+  },
+  "said": {
+    "AKILI": "a cay li",
+    "BIBEK": "bee beck",
+    "BITNI": "bit knee",
+    "CMP": "come pun yah no",
+    "DESUK": "day sook",
+    "EKRAX": "egg rax",
+    "ELKAP": "el cap",
+    "ELVIN": "el vin",
+    "ESALU": "ess ah loo",
+    "ESINO": "ess si no",
+    "EXAMA": "ex a ma",
+    "GILIO": "jill yo",
+    "GIPAP": "gee pap",
+    "GIXOM": "gee som",
+    "GOKBA": "gawk ba",
+    "GOPOL": "go pole",
+    "IPLEK": "eep lek",
+    "IRBES": "ear bes",
+    "LEDSA": "led saw",
+    "LIGBU": "league boo",
+    "LUNAK": "loo knack",
+    "MOPUV": "mo poof",
+    "OGTOM": "aught tom",
+    "OXERU": "ox a roo",
+    "RAVUX": "ra vox",
+    "RITEB": "writ ebb",
+    "RMC": "champ pea no",
+    "SUVOK": { "us": "/sˈu vˈɑk/", "gb": "/sˈuː vˈɒk/" },
+    "TUVEL": "too vell",
+    "URUXO": "you rook so",
+    "USIRU": "you si roo",
+    "VAKAB": "vac cab",
+    "VALMA": { "us": "/vˈɑlmə/", "gb": "/vˈalmə/" },
+    "XIBIL": "ze bill"
+  }
+}

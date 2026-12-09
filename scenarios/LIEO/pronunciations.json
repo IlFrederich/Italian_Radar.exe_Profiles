@@ -1,0 +1,17 @@
+{
+  "heard": {
+    "fixes": {
+      "AEA": ["alghero"],
+      "AJO": ["ayaccio", "ayaccho", "aglaiccio", "ajaccio", "a jacchio", "adjiacco", "adjacco"]
+    },
+    "stations": {
+      "ROMA": ["rome"]
+    }
+  },
+  "said": {
+    "AEA": "alghero",
+    "AJO": "ayaccio",
+    "POKAV": "pokav",
+    "ROXAN": "roxan"
+  }
+}
