@@ -1,0 +1,32 @@
+{
+  "heard": {
+    "fixes": {
+      "BIG": ["biggin"],
+      "BKY": ["barkway"],
+      "BNN": ["bovingdon"],
+      "CLN": ["clacton"],
+      "CPT": ["compton"],
+      "DET": ["detling"],
+      "DTY": ["daventry"],
+      "GWC": ["goodwood"],
+      "LAM": ["lambourne"],
+      "LYD": ["lydd", "lid"],
+      "OCK": ["ockham"],
+      "SAM": ["southampton"],
+      "WOD": ["woodley"]
+    }
+  },
+  "said": {
+    "BKY": { "us": "/bˈɑɹkwA/", "gb": "/bˈɑːkwA/" },
+    "BNN": "/bˈʌvɪŋdən/",
+    "CLN": { "us": "/klˈæktᵊn/", "gb": "/klˈæktən/" },
+    "CPT": { "us": "/kˈɑmptᵊn/", "gb": "/kˈɒmptən/" },
+    "DET": "/dˈɛtlɪŋ/",
+    "DTY": "/dˈævəntɹi/",
+    "GWC": "/ɡˈʊdwʊd/",
+    "HEATHROW": { "us": "/hˈiθɹO/", "gb": "/hˈiːθɹQ/" },
+    "LAM": { "us": "/lˈæmbɔɹn/", "gb": "/lˈambɔːn/" },
+    "LYD": "lid",
+    "OCK": { "us": "/ˈɑkəm/", "gb": "/ˈɒkəm/" }
+  }
+}

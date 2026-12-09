@@ -1,0 +1,12 @@
+{
+  "heard": {
+    "stations": {
+      "PADOVA": ["padua"],
+      "VENEZIA": ["venice"]
+    }
+  },
+  "said": {
+    "DIPVO": { "us": "/dˈɪpvO/", "gb": "/dˈɪpvQ/" },
+    "VIC": "vicenza"
+  }
+}
