@@ -6,7 +6,7 @@
       "name": "LUPIN1M",
       "runway": "09",
       "fixes": [
-        "ELPEZ/A7500",
+        "C290/ELPEZ/A7500",
         "LUPIN/A10500"
       ]
     },
@@ -14,7 +14,7 @@
       "name": "RCH1G",
       "runway": "09",
       "fixes": [
-        "ELPEZ/A5000",
+        "C290/ELPEZ/A7500",
         "RCH/A7500"
       ]
     },
@@ -22,7 +22,7 @@
       "name": "RIFEN1G",
       "runway": "09",
       "fixes": [
-        "ELPEZ/A5000",
+        "C290/ELPEZ/A7500",
         "RCH",
         "RIFEN/A8500"
       ]
@@ -31,7 +31,7 @@
       "name": "CHI1G",
       "runway": "09",
       "fixes": [
-        "ELPEZ/A5000",
+        "C290/ELPEZ/A7500",
         "IPINO",
         "OSLOP",
         "CHI"
@@ -41,7 +41,7 @@
       "name": "ROSKA6E",
       "runway": "09",
       "fixes": [
-        "ELPEZ/A5000",
+        "C290/ELPEZ/A7500",
         "IPINO",
         "OSLOP",
         "ROSKA/A11000/B21000"
