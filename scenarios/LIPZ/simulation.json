@@ -1,12 +1,9 @@
 {
-  "default_hmi": "Italian",
   "_comment": "Start with: radar simulation.json. Paths are relative to this file.",
   "sector": "sectors/LIPP.json",
   "airlines": "../../shared/airlines.json",
-  "_pronunciations": "How this scenario's fix names are heard (speech recognition matches what it heard to the sector's fixes by their names and these spellings) and how pilots say its words. Optional; without it a fix is heard as its name.",
-  "pronunciations": "pronunciations.json",
-  "airline_spellings": "../../shared/airline-spellings.json",
-  "said": "../../shared/said.json",
+  "_pronunciations": "How controllers say fix names (shared by every simulation): speech recognition matches what it heard to the sector's fixes by their names and these spellings. Optional; without it a fix is heard as its name.",
+  "pronunciations": "../../shared/pronunciations.json",
   "_cops": "Every fix's position (shared by every simulation): the procedures, approach transitions, STAR maps and spawns name their fixes, placed by this file.",
   "cops": "../../shared/cops.json",
   "_procedures": "One procedures file per aerodrome (or a single file): each names its airport, and each of its STARs is flown to the active runways it names (active_runways; every one of its airport if it names none; a STAR naming no runway in use is left out), ending with that runway's approach transition.",
@@ -131,6 +128,7 @@
           "transition": "LAREN",
           "from": "CW3",
           "per_hour": 8,
+          "descending_to": true,
           "spawns": [
             {
               "fix": "UPXUF",
@@ -150,6 +148,7 @@
           "transition": "LAREN",
           "from": "CW3",
           "per_hour": 8,
+          "descending_to": true,
           "spawns": [
             {
               "fix": "NIMUM",
@@ -169,6 +168,7 @@
           "transition": "LAREN",
           "from": "CE1",
           "per_hour": 8,
+          "descending_to": true,
           "spawns": [
             {
               "fix": "ROSKA",
@@ -193,6 +193,7 @@
           "transition": "LEIRA",
           "from": "CE1",
           "per_hour": 3,
+          "descending_to": true,
           "spawns": [
             {
               "fix": "GOREP",
@@ -212,6 +213,7 @@
           "transition": "LEIRA",
           "from": "LJLA",
           "per_hour": 2,
+          "descending_to": true,
           "spawns": [
             {
               "fix": "OGODI",
@@ -231,6 +233,7 @@
           "transition": "LEIRA",
           "from": "LJLA",
           "per_hour": 2,
+          "descending_to": true,
           "spawns": [
             {
               "fix": "TIBRO",
@@ -249,7 +252,7 @@
           "star_name": false,
           "transition": "LEIRA",
           "from": "CE1",
-          "per_hour": 0,
+          "per_hour": 0,"descending_to": true,
           "spawns": [
             {
               "fix": "NIORR",

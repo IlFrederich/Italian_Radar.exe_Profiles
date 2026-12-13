@@ -37,7 +37,6 @@
     "RN667": {"symbol": "diamond", "text": true},
     "RN658": {"symbol": "diamond", "text": true},
     "SOR": {"symbol": "vor_dme", "text": true},
-    "RN766": {"symbol": "diamond", "text": true},
-    "TEA": {"symbol": "vor_dme", "text": true}
+    "RN766": {"symbol": "diamond", "text": true}
   }
 }

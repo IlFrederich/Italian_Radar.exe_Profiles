@@ -89,7 +89,7 @@
     "COSJE": {"lat": 49.717529, "lon": 9.946999},
     "CPT": {"lat": 51.491572, "lon": -1.219692},
     "D003D": {"lat": 45.527539, "lon": 9.285189},
-    "D023J": {"lat": 40.732122, "lon": 14.431611},
+    "D022S": {"navaid": "SOR", "radial": 22, "dme": 10 },
     "D048B": {"lat": 45.479667, "lon": 9.307614},
     "D073L": {"lat": 36.862572, "lon": 12.207667},
     "D075O": {"lat": 45.611031, "lon": 9.855242},
@@ -114,7 +114,7 @@
     "DELER": {"lat": 40.185, "lon": 14.149167},
     "DEMAB": {"lat": 50.541053, "lon": 9.955874},
     "DER05": {"lat": 40.622808, "lon": 14.9174},
-    "DER24": {"lat": 40.879786, "lon": 14.277539},
+    "DER23": {"lat": 40.879786, "lon": 14.277539},
     "DESUK": {"lat": 41.994758, "lon": 13.135792},
     "DET": {"lat": 51.304003, "lon": 0.597275},
     "DEVOX": {"lat": 44.696111, "lon": 8.746944},
@@ -1208,7 +1208,9 @@
     "RF801": {"lat": 41.817889, "lon": 12.225361},
     "D261O": {"navaid": "OST", "radial": 261, "dme": 20},
     "RF821": {"lat": 41.960917, "lon": 12.006306},
-    "RF822": {"lat": 42.077722, "lon": 12.023417}
+    "RF822": {"lat": 42.077722, "lon": 12.023417},
+    "INPC": {"lat": 40.884333, "lon": 14.283583},
+    "D221I": {"navaid": "INPC", "radial": 221, "dme": 2}
   },
   "_holds": "Published holding patterns, by airport ICAO, then by fix: inbound is the inbound course in degrees magnetic (with that airport's magnetic variation), turn is left or right. A STAR to that airport whose last fix has a hold ends in it: the crew enters it (direct, offset or parallel entry as ICAO) and holds until given a heading or a direct. ATC can also send an aircraft to any hold of its airport on its route (\"hold BENTO as published\"), and a go-around with \"hold\": true holds at its route's last fix. Legs are 1 minute at or below FL140, 1.5 above. Only airports with an active runway in the simulation are used; every entry is checked. Sources: EGLL from the RNAV hold coding tables, AD 2.EGLL-7-18 and 7-19; LIRI TO BE COMPLETED from the LIRI RNP STARs RWY 05 chart (HP boxes); LIRN from the Lido RNAV STARs RWY 24 chart (HP boxes); LIRF CMP and IKNIF from the 16L and 16R missed approaches (user); EDDF from the ED Procedure data set of DFS (aip.dfs.de/datasets, CC BY 4.0); their levels and speeds are not used.",
   "holds": {
