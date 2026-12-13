@@ -14,10 +14,10 @@
     { "name": "MVAR", "kind": "lines", "style": "mva", "file": "../maps/LIRR_MVA.json", "color": "#4b4b4b", "active": true, "key": "Alt+4" },
     { "name": "MVANLABELS", "kind": "text", "style": "mva_labels", "file": "../maps/LIRN_MVA_labels.json", "color": "#7D7D7D", "active": true, "key": "Alt+4" },
     { "name": "MVARLABELS", "kind": "text", "style": "mva_labels", "file": "../maps/LIRR_MVA_labels.json", "color": "#7D7D7D", "active": true, "key": "Alt+4" },
-    { "name": "STARS24", "kind": "proc", "style": "procedure", "file": "../maps/LIRN_STARS_24.json", "color": "#868686", "line_color": "#868686", "active": true, "key": "Alt+3" },
+    { "name": "STARS23", "kind": "proc", "style": "procedure", "file": "../maps/LIRN_STARS_23.json", "color": "#868686", "line_color": "#868686", "active": true, "key": "Alt+3" },
     { "name": "STARS05", "kind": "proc", "style": "procedure", "file": "../maps/LIRI_STARS_05.json", "color": "#868686", "line_color": "#868686", "active": false, "key": "Alt+6" },
-    { "name": "ILS24",   "kind": "ils",   "style": "ils", "airport": "LIRN", "runway": "24", "length_nm": 19.4, "active": true, "key": "Alt+2" },
-    { "name": "ILS05",   "kind": "ils",   "style": "ils", "airport": "LIRI", "runway": "05", "length_nm": 11.9, "active": true, "key": "Alt+2" },
+    { "name": "ILS23",   "kind": "ils",   "style": "ils", "airport": "LIRN", "runway": "23", "length_nm": 18, "active": true, "key": "Alt+2" },
+    { "name": "ILS05",   "kind": "ils",   "style": "ils", "airport": "LIRI", "runway": "05", "length_nm": 12, "active": true, "key": "Alt+2" },
     { "name": "USX",     "kind": "lines", "style": "sector_boundary", "file": "../maps/usx.json", "color": "#E6E689", "active": false, "key": "Alt+5" }
   ]
 }

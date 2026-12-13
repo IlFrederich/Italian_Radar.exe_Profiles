@@ -10,13 +10,13 @@
       "_comment": "One physical runway; each end is a landing direction. The other end's threshold is where the landing roll heads.",
       "ends": [
         {
-          "name": "06",
+          "name": "05",
           "lat": 40.881683,
           "lon": 14.281558,
           "approaches": []
         },
         {
-          "name": "24",
+          "name": "23",
           "lat": 40.891375,
           "lon": 14.302111,
           "approaches": [

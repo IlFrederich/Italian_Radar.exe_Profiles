@@ -11,11 +11,11 @@
   "cops": "../../shared/cops.json",
   "_procedures": "One procedures file per aerodrome (or a single file): each names its airport, and each of its STARs is flown to the active runways it names (active_runways; every one of its airport if it names none; a STAR naming no runway in use is left out), ending with that runway's approach transition.",
   "procedures": [
-    "procedures/LIRN_RWY24_STARs.json",
+    "procedures/LIRN_RWY23_STARs.json",
     "procedures/LIRI_RWY05_STARs.json"
   ],
   "_active_runways": "The runways in use at each airport of the sector's aerodromes, one or more per airport (LIRF 16L and 16R), for landing or departing; the scenario's choice, not the map's (a sector file with active_runways is an error): each arrival lands on its STAR's runway and flies that runway's approach; ATC can move it to another active runway at the same airport (the tag's runway list, rwy: the route shown follows; the aircraft flies it once told \"expect ILS\"; typed EI16R moves the runway flown alone). The first is the screen's (bearing lines are magnetic there).",
-  "active_runways": [ { "airport": "LIRN", "runway": "24" }, { "airport": "LIRI", "runway": "05" } ],
+  "active_runways": [ { "airport": "LIRN", "runway": "23" }, { "airport": "LIRI", "runway": "05" } ],
   "settings": "settings/settings.json",
   "_aircraft": "Performance of each aircraft type the traffic flies: speeds, climb and descent rates.",
   "aircraft": "../../shared/aircraft.json",
@@ -121,7 +121,7 @@
       "traffic": "traffic/traffic_LIRN.json",
       "arrivals": [
         {
-          "star": "ERIKA1A",
+          "star": "ERIKA2A",
           "wake_categories": [],
           "callsign_only": false,
           "star_name": false,
@@ -138,10 +138,12 @@
             }
           ],
           "altitude": 19000,
+          "descending_to": true,
+          "descending_to_ft": 3000,
           "expect": false
         },
         {
-          "star": "ALAXI1A",
+          "star": "ALAXI2A",
           "wake_categories": [],
           "callsign_only": false,
           "star_name": false,
@@ -157,10 +159,12 @@
             }
           ],
           "altitude": 19000,
+          "descending_to": true,
+          "descending_to_ft": 3000,
           "expect": false
         },
         {
-          "star": "EKTOL1A",
+          "star": "EKTOL2A",
           "wake_categories": [],
           "callsign_only": false,
           "star_name": false,
@@ -176,10 +180,12 @@
             }
           ],
           "altitude": 16000,
+          "descending_to": true,
+          "descending_to_ft": 3000,
           "expect": false
         },
         {
-          "star": "PNZ1A",
+          "star": "PNZ2A",
           "wake_categories": [],
           "callsign_only": false,
           "star_name": false,
@@ -195,10 +201,12 @@
             }
           ],
           "altitude": 19000,
+          "descending_to": true,
+          "descending_to_ft": 3000,
           "expect": false
         },
         {
-          "star": "SOR1A",
+          "star": "SOR2A",
           "wake_categories": [],
           "callsign_only": false,
           "star_name": false,
@@ -214,6 +222,8 @@
             }
           ],
           "altitude": 18000,
+          "descending_to": true,
+          "descending_to_ft": 3000,
           "expect": false
         }
       ]
@@ -238,6 +248,8 @@
             }
           ],
           "altitude": 18000,
+          "descending_to": true,
+          "descending_to_ft": 3000,
           "expect": false
         },
         {
@@ -257,6 +269,8 @@
             }
           ],
           "altitude": 18000,
+          "descending_to": true,
+          "descending_to_ft": 3000,
           "expect": false
         },
         {
@@ -276,6 +290,8 @@
             }
           ],
           "altitude": 20000,
+          "descending_to": true,
+          "descending_to_ft": 3000,
           "expect": false
         },
         {
@@ -295,6 +311,8 @@
             }
           ],
           "altitude": 20000,
+          "descending_to": true,
+          "descending_to_ft": 3000,
           "expect": false
         },
         {
@@ -314,6 +332,8 @@
             }
           ],
           "altitude": 21000,
+          "descending_to": true,
+          "descending_to_ft": 3000,
           "expect": false
         },
         {
@@ -333,6 +353,8 @@
             }
           ],
           "altitude": 20000,
+          "descending_to": true,
+          "descending_to_ft": 3000,
           "expect": false
         }
       ]
@@ -349,16 +371,16 @@
       "contacts": "US0",
       "release": [
         {
-          "runway": "24",
+          "runway": "23",
           "min_nm": 4,
           "blocked_by": [
-            "24"
+            "23"
           ]
         }
       ],
       "streams": [
         {
-          "runway": "24",
+          "runway": "23",
           "per_hour": 25,
           "remove_above_ceiling_ft": 3000,
           "wake_categories": [],

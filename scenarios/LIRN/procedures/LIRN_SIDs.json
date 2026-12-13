@@ -4,162 +4,167 @@
   "sids": [
     {
       "name": "AGNIS7G",
-      "runway": "24",
+      "runway": "23",
       "fixes": [
-        "DER24",
+        "DER23/185-",
         "D220B",
-        "GEMMA",
-        "SOR",
-        "AGNIS"
+        "GEMMA/A6000/185-",
+        "SOR/A8000",
+        "AGNIS/A11000"
       ]
     },
     {
       "name": "ALAXI1N",
-      "runway": "24",
+      "runway": "23",
       "fixes": [
-        "DER24",
-        "RN612",
-        "RN615",
-        "VOLTU",
-        "TEA",
+        "DER23/210-",
+        "RN612/A4500/210-",
+        "RN615/A6000",
+        "VOLTU/A9000",
+        "TEA/A11000",
         "ALAXI"
       ]
     },
     {
       "name": "BEDPI7G",
-      "runway": "24",
+      "runway": "23",
       "fixes": [
-        "DER24",
+        "DER23/185-",
         "D220B",
-        "GEMMA",
-        "RN605",
-        "BENTO",
-        "BEDPI"
+        "GEMMA/A6000/185-",
+        "RN605/A8000/210-",
+        "BENTO/A12000",
+        "BEDPI/A21000"
       ]
     },
     {
       "name": "DELER7G",
-      "runway": "24",
+      "runway": "23",
       "fixes": [
-        "DER24",
+        "DER23/185-",
         "D220B",
-        "GEMMA",
-        "SOR",
-        "DELER"
+        "GEMMA/A6000/185-",
+        "SOR/A8000",
+        "DELER/A11000"
       ]
     },
     {
       "name": "EDOPA7G",
-      "runway": "24",
+      "runway": "23",
       "fixes": [
-        "DER24",
+        "DER23/185-",
         "D220B",
-        "GEMMA",
+        "GEMMA/A6000/185-",
         "RN617",
-        "EDOPA"
+        "EDOPA/A11000"
       ]
     },
     {
       "name": "GALTI7G",
-      "runway": "24",
+      "runway": "23",
       "fixes": [
-        "DER24",
+        "DER23/185-",
         "D220B",
-        "GEMMA",
-        "SOR",
-        "GALTI"
+        "GEMMA/A6000/185-",
+        "SOR/A8000",
+        "GALTI/A11000"
       ]
     },
     {
       "name": "ISKIA8J",
-      "runway": "24",
+      "runway": "23",
       "fixes": [
-        "DER24",
-        "D220B",
-        "GEMMA",
-        "SOR",
-        "ISKIA"
+        "DER23/185-",
+        "D221I",
+        "L177",
+        "C160/GEMMA/A6000/185-",
+        "SOR/A8000",
+        "C284/ISKIA/A10000"
       ]
     },
     {
       "name": "MALOG8J",
-      "runway": "24",
+      "runway": "23",
       "fixes": [
-        "DER24",
-        "D220B",
-        "GEMMA",
-        "SOR",
-        "MALOG"
+        "DER23/185-",
+        "D221I",
+        "L177",
+        "C160/GEMMA/A6000/185-",
+        "SOR/A8000",
+        "C261/MALOG/A10000"
       ]
     },
     {
       "name": "MOLUX8J",
-      "runway": "24",
+      "runway": "23",
       "fixes": [
-        "DER24",
-        "D220B",
-        "GEMMA",
-        "SOR",
-        "D023J",
-        "MOLUX"
+        "DER23/185-",
+        "D221I",
+        "L177",
+        "C160/GEMMA/A6000/185-",
+        "SOR/A8000",
+        "D022S",
+        "MOLUX/A21000"
       ]
     },
     {
       "name": "PEVIR7G",
-      "runway": "24",
+      "runway": "23",
       "fixes": [
-        "DER24",
+        "DER23/185-",
         "D220B",
-        "GEMMA",
+        "GEMMA/A6000/185-",
         "RN617",
-        "PEVIR"
+        "PEVIR/A11000"
       ]
     },
     {
       "name": "POLIT7G",
-      "runway": "24",
+      "runway": "23",
       "fixes": [
-        "DER24",
+        "DER23/185-",
         "D220B",
-        "GEMMA",
-        "SOR",
-        "POLIT"
+        "GEMMA/A6000/185-",
+        "SOR/A8000",
+        "POLIT/A9000"
       ]
     },
     {
       "name": "SIPRO1N",
-      "runway": "24",
+      "runway": "23",
       "fixes": [
-        "DER24",
-        "RN612",
-        "RN615",
-        "VOLTU",
-        "TEA",
+        "DER23/210-",
+        "RN612/A4500/210-",
+        "RN615/A6000",
+        "VOLTU/A9000",
+        "TEA/A11000",
         "SIPRO"
       ]
     },
     {
       "name": "TEA8J",
-      "runway": "24",
+      "runway": "23",
       "fixes": [
-        "DER24",
-        "D220B",
-        "GEMMA",
-        "SOR",
-        "MALFI",
-        "VUNHO",
-        "TEA"
+        "DER23/185-",
+        "D221I",
+        "L177",
+        "C160/GEMMA/A6000/185-",
+        "SOR/A8000",
+        "C084/MALFI/A8000",
+        "L350",
+        "C315/VUNHO/A10000",
+        "TEA/A11000"
       ]
     },
     {
       "name": "VEXUV8G",
-      "runway": "24",
+      "runway": "23",
       "fixes": [
-        "DER24",
+        "DER23/185-",
         "D220B",
-        "GEMMA",
+        "GEMMA/A6000/185-",
         "RN617",
-        "EDOPA",
+        "EDOPA/A11000",
         "VEXUV"
       ]
     }
