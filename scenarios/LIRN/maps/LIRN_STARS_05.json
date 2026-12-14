@@ -1,0 +1,199 @@
+{
+  "_comment": "Procedure map (display only: STARs, SIDs). lines: each a list of fixes joined in order. fixes: every fix is drawn with its symbol (triangle, square, diamond, vor: a hexagon with a dot, vor_dme: that hexagon in a rectangle, or dme: a square with a dot), whether or not a line uses it; a line may end a stretch with a DME arc, written on the fix it ends at (a radial / DME point, PNZ180015/ARC, /ARCL or /ARCR to turn that way); text: true shows its name (placed on the side of the fix where it crosses the fewest lines), false only the symbol. A fix is drawn where cops.json places it: each must be in it.",
+  "_min_zoom": "Optional min_zoom, in NM: the map is shown only while the view's range (centre to the nearest edge) is at most this, the same in every sector. A number for the whole map, or { \"lines\": 60, \"fixes\": 30 } for the lines and the fixes (either may be left out: always shown). Type .z to see the current range.",
+  "_min_zoom_off": {
+    "fixes": 68
+  },
+  "lines": [
+    [
+      "ALAXI",
+      "RN806",
+      "TEA",
+      "AMMOD",
+      "OVUNE",
+      "RN444",
+      "RN439",
+      "RN434",
+      "UKLUF",
+      "RN423",
+      "RN418",
+      "OLEVA"
+    ],
+    [
+      "ERIKA",
+      "TEA",
+      "AMMOD",
+      "OVUNE",
+      "RN444",
+      "RN439",
+      "RN434",
+      "UKLUF",
+      "RN423",
+      "RN418",
+      "OLEVA"
+    ],
+    [
+      "EKTOL",
+      "RN591",
+      "ASVEP",
+      "ETTOZ",
+      "ACCOT",
+      "RN544",
+      "RN539",
+      "RN534",
+      "UKLUF",
+      "RN423",
+      "RN418",
+      "OLEVA"
+    ],
+    [
+      "SOR",
+      "RN568",
+      "ETTOZ",
+      "ACCOT",
+      "RN544",
+      "RN539",
+      "RN534",
+      "UKLUF",
+      "RN423",
+      "RN418",
+      "OLEVA"
+    ],
+    [
+      "PNZ",
+      "RN677",
+      "ERFEL",
+      "RN657",
+      "RN652",
+      "RELPU",
+      "RN642",
+      "RN534",
+      "UKLUF",
+      "RN423",
+      "RN418",
+      "OLEVA"
+    ]
+  ],
+  "fixes": {
+    "ALAXI": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "RN806": {
+      "symbol": "diamond",
+      "text": true
+    },
+    "TEA": {
+      "symbol": "vor_dme",
+      "text": true
+    },
+    "AMMOD": {
+      "symbol": "square",
+      "text": true
+    },
+    "OVUNE": {
+      "symbol": "square",
+      "text": true
+    },
+    "RN444": {
+      "symbol": "diamond",
+      "text": true
+    },
+    "RN439": {
+      "symbol": "diamond",
+      "text": true
+    },
+    "RN434": {
+      "symbol": "diamond",
+      "text": true
+    },
+    "UKLUF": {
+      "symbol": "square",
+      "text": true
+    },
+    "RN423": {
+      "symbol": "diamond",
+      "text": true
+    },
+    "RN418": {
+      "symbol": "diamond",
+      "text": true
+    },
+    "OLEVA": {
+      "symbol": "square",
+      "text": true
+    },
+    "ERIKA": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "EKTOL": {
+      "symbol": "triangle",
+      "text": true
+    },
+    "RN591": {
+      "symbol": "diamond",
+      "text": true
+    },
+    "ASVEP": {
+      "symbol": "square",
+      "text": true
+    },
+    "ETTOZ": {
+      "symbol": "square",
+      "text": true
+    },
+    "ACCOT": {
+      "symbol": "square",
+      "text": true
+    },
+    "RN544": {
+      "symbol": "diamond",
+      "text": true
+    },
+    "RN539": {
+      "symbol": "diamond",
+      "text": true
+    },
+    "RN534": {
+      "symbol": "diamond",
+      "text": true
+    },
+    "SOR": {
+      "symbol": "vor_dme",
+      "text": true
+    },
+    "RN568": {
+      "symbol": "diamond",
+      "text": true
+    },
+    "PNZ": {
+      "symbol": "vor_dme",
+      "text": true
+    },
+    "RN677": {
+      "symbol": "diamond",
+      "text": true
+    },
+    "ERFEL": {
+      "symbol": "square",
+      "text": true
+    },
+    "RN657": {
+      "symbol": "diamond",
+      "text": true
+    },
+    "RN652": {
+      "symbol": "diamond",
+      "text": true
+    },
+    "RELPU": {
+      "symbol": "square",
+      "text": true
+    },
+    "RN642": {
+      "symbol": "diamond",
+      "text": true
+    }
+  }
+}

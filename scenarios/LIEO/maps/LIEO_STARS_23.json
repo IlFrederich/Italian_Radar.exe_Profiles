@@ -261,6 +261,18 @@
         "SUKUN": {
             "symbol": "triangle",
             "text": true
+        },
+        "SME": {
+            "symbol": "vor_dme",
+            "text": false
+        },
+        "ALG": {
+            "symbol": "vor_dme",
+            "text": false
+        },
+        "AHO": {
+            "symbol": "vor_dme",
+            "text": false
         }
     }
 }
