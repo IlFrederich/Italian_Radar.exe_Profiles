@@ -124,8 +124,8 @@
                 {
                   "fix": "RIFFI",
                   "inbound": "PNZ",
-                  "min_nm": 5,
-                  "max_nm": 10
+                  "min_nm": 12,
+                  "max_nm": 17
                 }
               ],
               "altitude": 19000,
@@ -329,7 +329,7 @@
                 },
                 {
                   "name": "AGNIS8G",
-                  "final_xfl": 180,
+                  "final_xfl": 170,
                   "then_climb": true,
                   "outbound_to": [
                     [
