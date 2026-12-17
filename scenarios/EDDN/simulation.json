@@ -1,12 +1,16 @@
 {
   "default_hmi": "German",
+  "information": [
+    "Nürnberg (EDDN), worked by Nuernberg Arrival, 119.525, alone: arrivals and departures.",
+    "Runway 28 in use. Four STARs (DODAS, PIVIR, UPALA, LETKU 1V) to the ILS or the RNP; five SIDs (BOLSI, ERETO, RODIS, SUKAD, SULUS 1G). Transition altitude 5000 ft, transition level FL60.",
+    "Nuernberg Tower 118.305; Muenchen Radar 129.525 hands over the arrivals and takes the departures. Data: DFS, CC BY 4.0."
+  ],
   "_comment": "Start with: radar simulation.json. Paths are relative to this file. Nuernberg Arrival (EDDN): procedures, fixes, holds, MVA, airspace and frequencies from DFS Deutsche Flugsicherung GmbH (aip.dfs.de/datasets, AIRAC 2026-10-29, CC BY 4.0).",
   "sector": "sectors/EDDN.json",
-  "airlines": "../../shared/airlines.json",
   "airline_spellings": "../../shared/airline-spellings.json",
   "said": "../../shared/said.json",
   "_cops": "Every fix's position (shared by every simulation): the procedures, approach transitions, STAR maps and spawns name their fixes, placed by this file.",
-  "cops": "../../shared/cops.json",
+  "cops": "procedures/EDDN_fixes.json",
   "_procedures": "One procedures file per aerodrome (or a single file): each names its airport, and each of its STARs is flown to the active runways it names (active_runways; every one of its airport if it names none; a STAR naming no runway in use is left out), ending with that runway's approach transition.",
   "procedures": [
     "procedures/EDDN_STARs.json"
@@ -18,9 +22,6 @@
       "runway": "28"
     }
   ],
-  "settings": "settings/settings.json",
-  "_aircraft": "Performance of each aircraft type the traffic flies: speeds, climb and descent rates.",
-  "aircraft": "../../shared/aircraft.json",
   "_transition_level": "Lowest flight level (90 = FL90) and highest altitude in feet. A level typed is read back as FL090 at or above the transition level and in feet below it; one spoken, as it was said: a flight level is flown on 1013 hPa and an altitude on the QNH, whatever the transition level (a flight level below it, or an altitude above the transition altitude, is noted in the chat as a mistake); the cleared-level list offers flight levels down to the transition level and altitudes from the transition altitude down, nothing in the transition layer between.",
   "transition_level": 60,
   "transition_altitude": 5000,

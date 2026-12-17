@@ -1,14 +1,18 @@
 {
   "default_hmi": "Italian",
+  "information": [
+    "Milano Approach: Malpensa (LIMC), Linate (LIML) and Orio al Serio (LIME), worked by six Milano Radar splits: ANE 126.750 (primary), ASW 125.630, ANW 134.175, ADE 126.300, and the finals LAR 133.180 and MAR 132.705.",
+    "Runways in use: LIMC 35L and 35R, LIML 35, LIME 28; departures from all three. Transition altitude 6000 ft, transition level FL70.",
+    "Towers: Malpensa 128.350, Linate 118.100, Orio 125.875."
+  ],
   "_comment": "Milano Approach (LIMM): arrivals on runways 35L and 35R at LIMC, 35 at LIML, and 28 at LIME. Start with: radar data/scenarios/LIMM/simulation.json. Paths are relative to this file. Sectors, STARs and fixes are from the VATITA LIXX-Italy EuroScope files (AIRAC 2610).",
   "sector": "sectors/LIMM_MP.json",
-  "airlines": "../../shared/airlines.json",
   "_pronunciations": "How this scenario's fix names are heard (speech recognition matches what it heard to the sector's fixes by their names and these spellings) and how pilots say its words. Optional; without it a fix is heard as its name.",
   "pronunciations": "pronunciations.json",
   "airline_spellings": "../../shared/airline-spellings.json",
   "said": "../../shared/said.json",
   "_cops": "Every fix's position (shared by every simulation): the procedures, approach transitions, STAR maps and spawns name their fixes, placed by this file.",
-  "cops": "../../shared/cops.json",
+  "cops": "procedures/LIMM_fixes.json",
   "_procedures": "One procedures file per aerodrome (or a single file): each names its airport, and each of its STARs is flown to the active runways it names (active_runways; every one of its airport if it names none; a STAR naming no runway in use is left out), ending with that runway's approach transition.",
   "procedures": [
     "procedures/LIMC_RWY35_STARS.json",
@@ -34,9 +38,6 @@
       "runway": "28"
     }
   ],
-  "settings": "settings/settings.json",
-  "_aircraft": "Performance of each aircraft type the traffic flies: speeds, climb and descent rates.",
-  "aircraft": "../../shared/aircraft.json",
   "_transition_level": "Lowest flight level (90 = FL90) and highest altitude in feet. A level typed is read back as FL090 at or above the transition level and in feet below it; one spoken, as it was said: a flight level is flown on 1013 hPa and an altitude on the QNH, whatever the transition level (a flight level below it, or an altitude above the transition altitude, is noted in the chat as a mistake); the cleared-level list offers flight levels down to the transition level and altitudes from the transition altitude down, nothing in the transition layer between.",
   "_transition_level_limm": "Milano transition altitude is 6000 ft; this simulation uses FL70 as its transition level.",
   "transition_level": 70,
