@@ -5,8 +5,8 @@ Put your simulation files here: the launcher lists each .json file in this folde
 that is a simulation (it names a "sector"), under MY SCENARIOS.
 
 A scenario can also be a folder, as the game keeps its own: scenarios\<Name>\simulation.json
-with the files it uses beside it, and the five files every scenario shares in shared\
-(cops.json, aircraft.json, airlines.json, airline-spellings.json, said.json). The launcher lists it by
+with the files it uses beside it (its fixes too), and the two files every scenario shares in
+shared\ (airline-spellings.json, said.json). The launcher lists it by
 the folder's name. To share a scenario, send its folder and shared\: whoever gets them puts
 both here, as scenarios\<Name> and shared.
 

@@ -1,12 +1,16 @@
 {
   "default_hmi": "German",
+  "information": [
+    "Frankfurt Main (EDDF), worked by Langen Radar's pickups DFAN 120.805 (primary) and DFAS 125.355, Frankfurt Arrival DFFN 127.280 and DFFS 118.505 on the finals, and departures DFDN 120.155 and DFDS 136.130.",
+    "Configuration 25: arrivals land on 25R and 25L, departures leave from 25C and 18. Configuration 07: 07L and 07R landing, 07C and 18 departing. Transition altitude 5000 ft, transition level FL60.",
+    "Frankfurt Tower 119.905. Data: DFS, CC BY 4.0."
+  ],
   "_comment": "Start with: radar simulation.json. Paths are relative to this file. Frankfurt Approach (EDDF), runways 25 (25L and 25R for landing, 25C and 18 for departures): procedures, fixes, holds, MVA, airspace, the approach sectors and frequencies from DFS Deutsche Flugsicherung GmbH (aip.dfs.de/datasets, AIRAC 2026-10-29, CC BY 4.0). The directors' boxes over the finals are made up: DFS publishes no airspace for them.",
   "sector": "sectors/EDDF.json",
-  "airlines": "../../shared/airlines.json",
   "airline_spellings": "../../shared/airline-spellings.json",
   "said": "../../shared/said.json",
   "_cops": "Every fix's position (shared by every simulation): the procedures, approach transitions, STAR maps and spawns name their fixes, placed by this file.",
-  "cops": "../../shared/cops.json",
+  "cops": "procedures/EDDF_fixes.json",
   "_procedures": "One procedures file per aerodrome (or a single file): each names its airport, and each of its STARs is flown to the active runways it names (active_runways; every one of its airport if it names none; a STAR naming no runway in use is left out), ending with that runway's approach transition.",
   "procedures": [
     "procedures/EDDF_STARs.json"
@@ -402,9 +406,6 @@
       }
     }
   ],
-  "settings": "settings/settings.json",
-  "_aircraft": "Performance of each aircraft type the traffic flies: speeds, climb and descent rates.",
-  "aircraft": "../../shared/aircraft.json",
   "_transition_level": "Lowest flight level (90 = FL90) and highest altitude in feet. A level typed is read back as FL090 at or above the transition level and in feet below it; one spoken, as it was said: a flight level is flown on 1013 hPa and an altitude on the QNH, whatever the transition level (a flight level below it, or an altitude above the transition altitude, is noted in the chat as a mistake); the cleared-level list offers flight levels down to the transition level and altitudes from the transition altitude down, nothing in the transition layer between.",
   "transition_level": 60,
   "transition_altitude": 5000,

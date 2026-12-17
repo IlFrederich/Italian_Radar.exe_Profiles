@@ -1,14 +1,18 @@
 {
   "default_hmi": "Italian",
+  "information": [
+    "Napoli Capodichino (LIRN) and Salerno Costa d'Amalfi (LIRI), worked by Roma Radar's southern approach sectors: US1 (134.200, primary, 11500 to 19500 ft) and US0 (124.350, below 11500 ft).",
+    "Runways in use: LIRN 23, LIRI 05. Transition altitude 8000 ft, transition level FL90 (FL95 to FL105 at lower QNH).",
+    "Arrivals are handed over by Roma Radar NE1 above. Transfer them to Napoli Tower 118.500 or Salerno Tower 119.175; departures from both airports call US0."
+  ],
   "_comment": "Start with: radar simulation.json. Paths are relative to this file.",
   "sector": "sectors/LIRN_US.json",
-  "airlines": "../../shared/airlines.json",
   "_pronunciations": "How this scenario's fix names are heard (speech recognition matches what it heard to the sector's fixes by their names and these spellings) and how pilots say its words. Optional; without it a fix is heard as its name.",
   "pronunciations": "pronunciations.json",
   "airline_spellings": "../../shared/airline-spellings.json",
   "said": "../../shared/said.json",
   "_cops": "Every fix's position (shared by every simulation): the procedures, approach transitions, STAR maps and spawns name their fixes, placed by this file.",
-  "cops": "../../shared/cops.json",
+  "cops": "procedures/LIRN_fixes.json",
   "_procedures": "One procedures file per aerodrome (or a single file): each names its airport, and each of its STARs is flown to the active runways it names (active_runways; every one of its airport if it names none; a STAR naming no runway in use is left out), ending with that runway's approach transition.",
   "procedures": [
     "procedures/LIRN_RWY23_STARs.json",
@@ -16,9 +20,6 @@
   ],
   "_active_runways": "The runways in use at each airport of the sector's aerodromes, one or more per airport (LIRF 16L and 16R), for landing or departing; the scenario's choice, not the map's (a sector file with active_runways is an error): each arrival lands on its STAR's runway and flies that runway's approach; ATC can move it to another active runway at the same airport (the tag's runway list, rwy: the route shown follows; the aircraft flies it once told \"expect ILS\"; typed EI16R moves the runway flown alone). The first is the screen's (bearing lines are magnetic there).",
   "active_runways": [ { "airport": "LIRN", "runway": "23" }, { "airport": "LIRI", "runway": "05" } ],
-  "settings": "settings/settings.json",
-  "_aircraft": "Performance of each aircraft type the traffic flies: speeds, climb and descent rates.",
-  "aircraft": "../../shared/aircraft.json",
   "_transition_level": "Lowest flight level (90 = FL90) and highest altitude in feet. A level typed is read back as FL090 at or above the transition level and in feet below it; one spoken, as it was said: a flight level is flown on 1013 hPa and an altitude on the QNH, whatever the transition level (a flight level below it, or an altitude above the transition altitude, is noted in the chat as a mistake); the cleared-level list offers flight levels down to the transition level and altitudes from the transition altitude down, nothing in the transition layer between.",
   "transition_level": 90,
   "transition_altitude": 8000,
@@ -114,7 +115,7 @@
   "_from": "Per arrival, optional: the station the sim plays (other_stations, by its short name) that has the tag of a new arrival. Until the arrival reaches its transfer point (min_nm to max_nm) the tag is that station's, locked (nobody can assume it), with the spawn's station as its next sector (shown in the inbound colour to whoever holds it); then that station transfers the tag to the spawn's station and the pilot calls it a few seconds later. Without from, the tag is simply incoming to the spawn's station.",
   "_first_call": "Per arrival, optional: how its pilots first call. callsign_only: true makes the first call the callsign alone (the controller then asks for the rest); default false. star_name: false leaves the STAR's name out of the first call (\"ITY1232, FL120, expecting ILS runway 24\"); default true. Both apply to a first call made straight away and to the call after the centre's transfer.",
   "_descending_to": "Per arrival, optional: descending_to: true makes its aircraft appear higher, descending to its altitude, so as to be 0 to descending_to_ft feet above it when they are transferred (the centre's transfer, or the first call); the crew keeps descending to it after. descending_to_ft: 100 to 10000, default 1000, only with descending_to. Default false: level at its altitude from the start.",
-  "_wake_categories": "In every arrival (per STAR) and departure stream, and optionally a SID object of a stream: the wake categories (L, M, H, J; from aircraft.json) that may spawn there, e.g. [\"M\", \"H\"]. Empty: no filter. A SID's own list, if not empty, replaces its stream's. A list that leaves no aircraft of the traffic file is a start-up error.",
+  "_wake_categories": "In every arrival (per STAR) and departure stream, and optionally a SID object of a stream: the wake categories (L, M, H, J; the aircraft type's) that may spawn there, e.g. [\"M\", \"H\"]. Empty: no filter. A SID's own list, if not empty, replaces its stream's. A list that leaves no aircraft of the traffic file is a start-up error.",
   "_flight_plans": "Optional, shown only (the HMI pack's ADEP, ADES and RFL); nothing flies differently. An arrival (per STAR) may give origins (ICAO codes, one picked at random: its ADEP) and rfl ([300, 380]: a flight level picked between the two, a multiple of 10); a departure stream destinations (its ADES) and rfl. The scenario's own airport is always the other end. Left out: ADEP (or ADES) and RFL empty.",
   "arrivals": {
     "LIRN": {

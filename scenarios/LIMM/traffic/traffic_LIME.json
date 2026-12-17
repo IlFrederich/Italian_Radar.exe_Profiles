@@ -1,6 +1,6 @@
 {
   "_route_nm": "_route_nm: each entry's route_nm is the flight's length in NM, whichever way it flies: the great-circle distance between its _from airport and this file's airport, plus 8 % for airways, SIDs and STARs, rounded to 10 NM; a _from ending (estimate) is a guess from the callsign. docs/route-lengths.md lists them.",
-  "_comment": "Callsigns and aircraft types the simulation draws arrivals from. Each type must be in aircraft.json, which sets how it flies. _from is only a note: where the flight comes from. Airlines that serve Milano Bergamo / Orio al Serio (LIME; major Ryanair hub, DHL cargo base, Wizz Air and others); flight numbers are examples in each airline's style, not a timetable.",
+  "_comment": "Callsigns and aircraft types the simulation draws arrivals from. Each type must be one of the game's aircraft types, which sets how it flies. _from is only a note: where the flight comes from. Airlines that serve Milano Bergamo / Orio al Serio (LIME; major Ryanair hub, DHL cargo base, Wizz Air and others); flight numbers are examples in each airline's style, not a timetable.",
   "aircraft": [
     {
       "callsign": "RYR8001",
