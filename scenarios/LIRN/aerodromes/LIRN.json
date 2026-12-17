@@ -13,7 +13,20 @@
           "name": "05",
           "lat": 40.881683,
           "lon": 14.281558,
-          "approaches": []
+          "approaches": [
+            {
+              "type": "ILS",
+              "letter": "Z",
+              "glide_slope_deg": 3.5,
+              "course_deg": 51,
+               "course_crosses_nm": 0.75,
+              "intercept_altitude_ft": 3000,
+              "transitions": [
+              ["OLEVA/A4000/185-", "RN561", "FF05"]
+              ],
+              "go_around": {"station": "US0", "altitude_ft": 6000, "route": ["RN564/185-", "RN565/185-", "RN449", "RN567", "RELPU/A6000/200-"], "hold": true}
+            }
+          ]
         },
         {
           "name": "23",

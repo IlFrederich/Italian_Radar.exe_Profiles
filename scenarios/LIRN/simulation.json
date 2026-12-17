@@ -15,19 +15,450 @@
   "cops": "procedures/LIRN_fixes.json",
   "_procedures": "One procedures file per aerodrome (or a single file): each names its airport, and each of its STARs is flown to the active runways it names (active_runways; every one of its airport if it names none; a STAR naming no runway in use is left out), ending with that runway's approach transition.",
   "procedures": [
-    "procedures/LIRN_RWY23_STARs.json",
+    "procedures/LIRN_STARs.json",
     "procedures/LIRI_RWY05_STARs.json"
   ],
   "_active_runways": "The runways in use at each airport of the sector's aerodromes, one or more per airport (LIRF 16L and 16R), for landing or departing; the scenario's choice, not the map's (a sector file with active_runways is an error): each arrival lands on its STAR's runway and flies that runway's approach; ATC can move it to another active runway at the same airport (the tag's runway list, rwy: the route shown follows; the aircraft flies it once told \"expect ILS\"; typed EI16R moves the runway flown alone). The first is the screen's (bearing lines are magnetic there).",
-  "active_runways": [ { "airport": "LIRN", "runway": "23" }, { "airport": "LIRI", "runway": "05" } ],
+  "active_runways": [
+    {
+      "airport": "LIRN",
+      "runway": "23"
+    },
+    {
+      "airport": "LIRI",
+      "runway": "05"
+    }
+  ],
+  "configurations": [
+    {
+      "name": "LIRN_23",
+      "label": "LIRN 23"
+    },
+    {
+      "name": "LIRN_05",
+      "label": "LIRN 05",
+      "active_runways": [
+        {
+          "airport": "LIRN",
+          "runway": "05"
+        },
+        {
+          "airport": "LIRI",
+          "runway": "05"
+        }
+      ],
+      "sector": "sectors/LIRN_05.json",
+      "arrivals": {
+        "LIRN": {
+          "traffic": "traffic/traffic_LIRN.json",
+          "arrivals": [
+            {
+              "star": "ERIKA2C",
+              "wake_categories": [],
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "OLEVA",
+              "from": "NE1",
+              "per_hour": 6,
+              "spawns": [
+                {
+                  "fix": "EKMIL",
+                  "inbound": "ERIKA",
+                  "min_nm": 7,
+                  "max_nm": 12,
+                  "station": "US1"
+                }
+              ],
+              "altitude": 19000,
+              "descending_to": true,
+              "descending_to_ft": 3000,
+              "expect": false
+            },
+            {
+              "star": "ALAXI2C",
+              "wake_categories": [],
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "OLEVA",
+              "from": "NE1",
+              "per_hour": 6,
+              "spawns": [
+                {
+                  "fix": "OKDEB",
+                  "inbound": "ALAXI",
+                  "min_nm": 5,
+                  "max_nm": 10
+                }
+              ],
+              "altitude": 19000,
+              "descending_to": true,
+              "descending_to_ft": 3000,
+              "expect": false
+            },
+            {
+              "star": "EKTOL2C",
+              "wake_categories": [],
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "OLEVA",
+              "from": "NE1",
+              "per_hour": 6,
+              "spawns": [
+                {
+                  "fix": "DOGUS",
+                  "inbound": "EKTOL",
+                  "min_nm": 5,
+                  "max_nm": 10
+                }
+              ],
+              "altitude": 16000,
+              "descending_to": true,
+              "descending_to_ft": 3000,
+              "expect": false
+            },
+            {
+              "star": "PNZ2C",
+              "wake_categories": [],
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "OLEVA",
+              "from": "NE1",
+              "per_hour": 6,
+              "spawns": [
+                {
+                  "fix": "RIFFI",
+                  "inbound": "PNZ",
+                  "min_nm": 8,
+                  "max_nm": 12
+                }
+              ],
+              "altitude": 19000,
+              "descending_to": true,
+              "descending_to_ft": 3000,
+              "expect": false
+            },
+            {
+              "star": "SOR2C",
+              "wake_categories": [],
+              "callsign_only": false,
+              "star_name": false,
+              "transition": "OLEVA",
+              "from": "NE1",
+              "per_hour": 6,
+              "spawns": [
+                {
+                  "fix": "DELER",
+                  "inbound": "SOR",
+                  "min_nm": 14,
+                  "max_nm": 21
+                }
+              ],
+              "altitude": 18000,
+              "descending_to": true,
+              "descending_to_ft": 3000,
+              "expect": false
+            }
+          ]
+        }
+      },
+      "sids": [
+        "procedures/LIRN_SIDs_05.json",
+        "procedures/LIRI_SIDs.json"
+      ],
+      "_departures": "Departures, by airport (one that has arrivals above too: its traffic file flies them). The sim plays the tower: a departure appears on the runway rolling and takes off, starts its SID at 400 ft, and at 1000 ft above the field the tower transfers its tag to `contacts` (the station the pilot then calls: a short name or a name only one station has; the primary if not given; the old name `station` is an error). `tower`: the short name of the airport's tower in other_stations (default: its tower). `release`: a rule per runway used, checked once, when a departure is about to appear: it waits (retrying every 15 s) while an arrival on a `blocked_by` runway (\"24\", or \"LIRF/16R\" at another airport) is nearer its threshold than `min_nm`, an arrival on a `crossing` runway nearer than `crossing_nm` (default min_nm), a departure from a `crossing` runway still rolling or lifted off less than `crossing_interval_s` ago (default 0: only while rolling; 0 to 600), or the last departure from it lifted off less than `min_interval_s` ago (default 90). A stream, or a SID entry of `sids`, may give its own `release` (the same keys, without `runway`): a SID's replaces its stream's, and a stream's the airport's for its runway; the airport's is then needed only by what has none of its own. The SID is chosen first and waits for its own rule. `streams`: `per_hour` (0 to 60, scaled by .rate), `initial_altitude_ft` (the level it climbs to, unless the SID's file or its entry in `sids` gives one; optional when every SID has its own, needed without SIDs), `sids` (picked at random; SIDs it names must exist for the runway; each is a name, or `{ \"name\": \"AGNIS8J\", \"contacts\": \"US0\", \"initial_altitude_ft\": 5000 }` for its own station to call and its own level, over `contacts` and the stream's level, and `\"next\": \"NE1\"`, `\"final_xfl\": 150` for its own next station and final level, over the stream's; the pilot's first call never names the SID; `outbound_to`: a list of routes, one picked at random per departure and flown after the SID's last fix, each a list of fixes of cops.json written as a STAR's, restrictions too: `[[\"ROXAN\"], [\"PIDUL/B17000/250-\", \"XIBRI\"]]`, an at or at-or-below level holding the climb and a speed binding until its fix is passed) or, without SIDs, an `exit` fix (runway heading, then direct to it), and `next`: the station a departure goes to once its path enters no other controller's area (its automatic nxs then; a short name or a name only one station has, not a tower; default: the first station of other_stations that is not a tower), and `final_xfl`: the flight level (190: FL190) it is handed to that station at, optional: its nxs is worked out as if it climbs to it (or to its cleared level, if higher), so it shows the split above it climbs into, not only the area of the level it is cleared to; at least that level. LIRN and LIRI: FL190, the top of US1 (a guess), so US0's departures show US1 next. A departure nobody takes on is removed at the end of its SID; one told to contact a station the sim plays, a little after.",
+      "departures": {
+        "LIRN": {
+          "contacts": "US0",
+          "release": [
+            {
+              "runway": "05",
+              "min_nm": 4,
+              "blocked_by": [
+                "05"
+              ]
+            }
+          ],
+          "streams": [
+            {
+              "runway": "05",
+              "per_hour": 17,
+              "remove_above_ceiling_ft": 3000,
+              "wake_categories": [],
+              "initial_altitude_ft": 5000,
+              "exit_station": "TS1",
+              "sids": [
+                {
+                  "name": "VEXUV9G",
+                  "final_xfl": 180,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "RIFFI"
+                    ],
+                    [
+                      "NEKPI"
+                    ]
+                  ]
+                },
+                {
+                  "name": "TEA9J",
+                  "final_xfl": 180,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "EKMIL"
+                    ],
+                    [
+                      "TIXIR"
+                    ]
+                  ]
+                },
+                {
+                  "name": "SIPRO8G",
+                  "final_xfl": 180,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "RMC"
+                    ],
+                    [
+                      "LUNAK"
+                    ]
+                  ]
+                },
+                {
+                  "name": "POLIT8G",
+                  "final_xfl": 170,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "NILTO"
+                    ],
+                    [
+                      "INGAB"
+                    ]
+                  ]
+                },
+                {
+                  "name": "PEVIR8G",
+                  "final_xfl": 170,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "GIANO"
+                    ]
+                  ]
+                },
+                {
+                  "name": "MALOG9J",
+                  "final_xfl": 170,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "BETOT"
+                    ]
+                  ]
+                },
+                {
+                  "name": "ISKIA9J",
+                  "final_xfl": 180,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "LAT"
+                    ]
+                  ]
+                },
+                {
+                  "name": "GALTI8G",
+                  "final_xfl": 180,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "DOGUS"
+                    ],
+                    [
+                      "ARGIR"
+                    ]
+                  ]
+                },
+                {
+                  "name": "EDOPA8G",
+                  "final_xfl": 170,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "BEROL"
+                    ]
+                  ]
+                },
+                {
+                  "name": "DELER8G",
+                  "final_xfl": 170,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "AMANO"
+                    ],
+                    [
+                      "NERAR"
+                    ]
+                  ]
+                },
+                {
+                  "name": "BEDPI8G",
+                  "final_xfl": 180,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "VELUG"
+                    ],
+                    [
+                      "XOLTA"
+                    ]
+                  ]
+                },
+                {
+                  "name": "ALAXI8G",
+                  "final_xfl": 180,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "RAVUX"
+                    ],
+                    [
+                      "KATAR"
+                    ]
+                  ]
+                },
+                {
+                  "name": "AGNIS8G",
+                  "final_xfl": 170,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "SOBRI"
+                    ],
+                    [
+                      "ARBUM"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "LIRI": {
+          "contacts": "US0",
+          "release": [
+            {
+              "runway": "05",
+              "min_nm": 10,
+              "blocked_by": [
+                "05"
+              ]
+            }
+          ],
+          "streams": [
+            {
+              "runway": "05",
+              "per_hour": 3,
+              "wake_categories": [],
+              "initial_altitude_ft": 5000,
+              "final_xfl": 180,
+              "sids": [
+                {
+                  "name": "VARAL6C",
+                  "final_xfl": 170,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "VACCE"
+                    ],
+                    [
+                      "ARBUM"
+                    ]
+                  ]
+                },
+                {
+                  "name": "SOR6C",
+                  "final_xfl": 180,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "SIPRO"
+                    ],
+                    [
+                      "EKMOT"
+                    ]
+                  ]
+                },
+                {
+                  "name": "POLIT6C",
+                  "final_xfl": 170,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "ULKEN"
+                    ],
+                    [
+                      "NILTO"
+                    ]
+                  ]
+                },
+                {
+                  "name": "AMANO6C",
+                  "final_xfl": 170,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "LURON"
+                    ],
+                    [
+                      "VAKOR"
+                    ]
+                  ]
+                },
+                {
+                  "name": "PEVIR6C",
+                  "final_xfl": 180,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "ROTUN"
+                    ],
+                    [
+                      "BETOT"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
   "_transition_level": "Lowest flight level (90 = FL90) and highest altitude in feet. A level typed is read back as FL090 at or above the transition level and in feet below it; one spoken, as it was said: a flight level is flown on 1013 hPa and an altitude on the QNH, whatever the transition level (a flight level below it, or an altitude above the transition altitude, is noted in the chat as a mistake); the cleared-level list offers flight levels down to the transition level and altitudes from the transition altitude down, nothing in the transition layer between.",
   "transition_level": 90,
   "transition_altitude": 8000,
   "transition_levels": [
-    { "qnh_from": 1013, "level": 90 },
-    { "qnh_from": 995, "level": 95 },
-    { "qnh_from": 977, "level": 100 },
-    { "qnh_from": 0, "level": 105 }
+    {
+      "qnh_from": 1013,
+      "level": 90
+    },
+    {
+      "qnh_from": 995,
+      "level": 95
+    },
+    {
+      "qnh_from": 977,
+      "level": 100
+    },
+    {
+      "qnh_from": 0,
+      "level": 105
+    }
   ],
   "_qnh": "Altimeter setting in hPa (fixed for now): one number for every airport, or one per airport with an active runway ({ \"LIRN\": 1013, \"LIRI\": 1012 }; every such airport listed). Pilots are given and read back their own airport's (an arrival's destination, a departure's origin); the HUD shows the screen's airport's. Clear an aircraft to an altitude (below the transition level) or for the approach with the QNH (descend 6000 ft, QNH 1013 / typed Q or Q1013): without it the crew asks for it (noted in the chat as a mistake) and descends all the same, flying the altitude on 1013 until given it. They read back the QNH they were given.",
   "qnh": 1015,
@@ -37,16 +468,67 @@
     "stca": {
       "_descriptors": "The look-ahead (seconds) and the protection limits of each descriptor: vertical_ft (VerSepConv) and lateral_nm (PlaSepConv) while the two tracks close, vertical_div_ft (VerSepDiv) and lateral_div_nm (PlaSepDiv) while they draw apart. ENAV's descriptors 1 to 4. RVSM is not modelled (every aircraft is RVSM approved): descriptor 3's 800 ft stands for all.",
       "descriptors": {
-        "1": { "look_ahead_s": 70, "vertical_ft": 800, "vertical_div_ft": 700, "lateral_nm": 3.0, "lateral_div_nm": 3.01 },
-        "2": { "look_ahead_s": 90, "vertical_ft": 800, "vertical_div_ft": 700, "lateral_nm": 5.0, "lateral_div_nm": 4.98 },
-        "3": { "look_ahead_s": 110, "vertical_ft": 800, "vertical_div_ft": 700, "lateral_nm": 5.0, "lateral_div_nm": 4.98 },
-        "4": { "look_ahead_s": 110, "vertical_ft": 1800, "vertical_div_ft": 1700, "lateral_nm": 5.0, "lateral_div_nm": 4.98 }
+        "1": {
+          "look_ahead_s": 70,
+          "vertical_ft": 800,
+          "vertical_div_ft": 700,
+          "lateral_nm": 3.0,
+          "lateral_div_nm": 3.01
+        },
+        "2": {
+          "look_ahead_s": 90,
+          "vertical_ft": 800,
+          "vertical_div_ft": 700,
+          "lateral_nm": 5.0,
+          "lateral_div_nm": 4.98
+        },
+        "3": {
+          "look_ahead_s": 110,
+          "vertical_ft": 800,
+          "vertical_div_ft": 700,
+          "lateral_nm": 5.0,
+          "lateral_div_nm": 4.98
+        },
+        "4": {
+          "look_ahead_s": 110,
+          "vertical_ft": 1800,
+          "vertical_div_ft": 1700,
+          "lateral_nm": 5.0,
+          "lateral_div_nm": 4.98
+        }
       },
       "regions": [
-        { "name": "0", "descriptor": "1", "floor": 30, "ceiling": 195, "shape": { "circle": [41.803778, 12.237528], "radius_nm": 60 } },
-        { "name": "1", "descriptor": "2", "floor": 30, "ceiling": 290 },
-        { "name": "2", "descriptor": "3", "floor": 290, "ceiling": 410 },
-        { "name": "3", "descriptor": "4", "floor": 410, "ceiling": 600 }
+        {
+          "name": "0",
+          "descriptor": "1",
+          "floor": 30,
+          "ceiling": 195,
+          "shape": {
+            "circle": [
+              41.803778,
+              12.237528
+            ],
+            "radius_nm": 60
+          }
+        },
+        {
+          "name": "1",
+          "descriptor": "2",
+          "floor": 30,
+          "ceiling": 290
+        },
+        {
+          "name": "2",
+          "descriptor": "3",
+          "floor": 290,
+          "ceiling": 410
+        },
+        {
+          "name": "3",
+          "descriptor": "4",
+          "floor": 410,
+          "ceiling": 600
+        }
       ]
     }
   },
@@ -128,7 +610,7 @@
           "star_name": false,
           "transition": "BENTO",
           "from": "NE1",
-          "per_hour": 4,
+          "per_hour": 6,
           "spawns": [
             {
               "fix": "EKMIL",
@@ -150,7 +632,7 @@
           "star_name": false,
           "transition": "BENTO",
           "from": "NE1",
-          "per_hour": 5,
+          "per_hour": 6,
           "spawns": [
             {
               "fix": "OKDEB",
@@ -171,7 +653,7 @@
           "star_name": false,
           "transition": "BENTO",
           "from": "NE1",
-          "per_hour": 4,
+          "per_hour": 6,
           "spawns": [
             {
               "fix": "DOGUS",
@@ -192,7 +674,7 @@
           "star_name": false,
           "transition": "BENTO",
           "from": "NE1",
-          "per_hour": 3,
+          "per_hour": 6,
           "spawns": [
             {
               "fix": "RIFFI",
@@ -213,7 +695,7 @@
           "star_name": false,
           "transition": "BENTO",
           "from": "NE1",
-          "per_hour": 3,
+          "per_hour": 6,
           "spawns": [
             {
               "fix": "DELER",
@@ -382,25 +864,169 @@
       "streams": [
         {
           "runway": "23",
-          "per_hour": 25,
+          "per_hour": 17,
           "remove_above_ceiling_ft": 3000,
           "wake_categories": [],
           "initial_altitude_ft": 5000,
           "exit_station": "TS1",
           "sids": [
-            { "name": "VEXUV8G", "final_xfl": 180, "then_climb":true, "outbound_to": [["RIFFI"], ["NEKPI"]] },
-            { "name": "TEA8J", "final_xfl": 180, "then_climb":true, "outbound_to": [["EKMIL"], ["TIXIR"]] },
-            { "name": "SIPRO1N", "final_xfl": 180, "then_climb":true, "outbound_to": [["RMC"], ["LUNAK"]] },
-            { "name": "POLIT7G", "final_xfl": 170, "then_climb":true, "outbound_to": [["NILTO"], ["INGAB"]] },
-            { "name": "PEVIR7G", "final_xfl": 170, "then_climb":true, "outbound_to": [["GIANO"]] },
-            { "name": "MALOG8J", "final_xfl": 170, "then_climb":true, "outbound_to": [["BETOT"]] },
-            { "name": "ISKIA8J", "final_xfl": 180, "then_climb":true, "outbound_to": [["LAT"]] },
-            { "name": "GALTI7G", "final_xfl": 180, "then_climb":true, "outbound_to": [["DOGUS"], ["ARGIR"]] },
-            { "name": "EDOPA7G", "final_xfl": 170, "then_climb":true, "outbound_to": [["BEROL"]] },
-            { "name": "DELER7G", "final_xfl": 170, "then_climb":true, "outbound_to": [["AMANO"], ["NERAR"]] },
-            { "name": "BEDPI7G", "final_xfl": 180, "then_climb":true, "outbound_to": [["VELUG"], ["XOLTA"]] },
-            { "name": "ALAXI1N", "final_xfl": 180, "then_climb":true, "outbound_to": [["RAVUX"], ["KATAR"]] },
-            { "name": "AGNIS7G", "final_xfl": 180, "then_climb":true, "outbound_to": [["SOBRI"], ["ARBUM"]] }
+            {
+              "name": "VEXUV9G",
+              "final_xfl": 180,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "RIFFI"
+                ],
+                [
+                  "NEKPI"
+                ]
+              ]
+            },
+            {
+              "name": "TEA9J",
+              "final_xfl": 180,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "EKMIL"
+                ],
+                [
+                  "TIXIR"
+                ]
+              ]
+            },
+            {
+              "name": "SIPRO2N",
+              "final_xfl": 180,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "RMC"
+                ],
+                [
+                  "LUNAK"
+                ]
+              ]
+            },
+            {
+              "name": "POLIT8G",
+              "final_xfl": 170,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "NILTO"
+                ],
+                [
+                  "INGAB"
+                ]
+              ]
+            },
+            {
+              "name": "PEVIR8G",
+              "final_xfl": 170,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "GIANO"
+                ]
+              ]
+            },
+            {
+              "name": "MALOG9J",
+              "final_xfl": 170,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "BETOT"
+                ]
+              ]
+            },
+            {
+              "name": "ISKIA9J",
+              "final_xfl": 180,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "LAT"
+                ]
+              ]
+            },
+            {
+              "name": "GALTI8G",
+              "final_xfl": 180,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "DOGUS"
+                ],
+                [
+                  "ARGIR"
+                ]
+              ]
+            },
+            {
+              "name": "EDOPA8G",
+              "final_xfl": 170,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "BEROL"
+                ]
+              ]
+            },
+            {
+              "name": "DELER8G",
+              "final_xfl": 170,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "AMANO"
+                ],
+                [
+                  "NERAR"
+                ]
+              ]
+            },
+            {
+              "name": "BEDPI8G",
+              "final_xfl": 180,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "VELUG"
+                ],
+                [
+                  "XOLTA"
+                ]
+              ]
+            },
+            {
+              "name": "ALAXI2N",
+              "final_xfl": 180,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "RAVUX"
+                ],
+                [
+                  "KATAR"
+                ]
+              ]
+            },
+            {
+              "name": "AGNIS8G",
+              "final_xfl": 180,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "SOBRI"
+                ],
+                [
+                  "ARBUM"
+                ]
+              ]
+            }
           ]
         }
       ]
@@ -424,11 +1050,71 @@
           "initial_altitude_ft": 5000,
           "final_xfl": 180,
           "sids": [
-            { "name": "VARAL6C", "final_xfl": 170, "then_climb":true, "outbound_to": [["VACCE"], ["ARBUM"]] },
-            { "name": "SOR6C", "final_xfl": 180, "then_climb":true, "outbound_to": [["SIPRO"], ["EKMOT"]] },
-            { "name": "POLIT6C", "final_xfl": 170, "then_climb":true, "outbound_to": [["ULKEN"], ["NILTO"]] },
-            { "name": "AMANO6C", "final_xfl": 170, "then_climb":true, "outbound_to": [["LURON"], ["VAKOR"]] },
-            { "name": "PEVIR6C", "final_xfl": 180, "then_climb":true, "outbound_to": [["ROTUN"], ["BETOT"]] }
+            {
+              "name": "VARAL6C",
+              "final_xfl": 170,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "VACCE"
+                ],
+                [
+                  "ARBUM"
+                ]
+              ]
+            },
+            {
+              "name": "SOR6C",
+              "final_xfl": 180,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "SIPRO"
+                ],
+                [
+                  "EKMOT"
+                ]
+              ]
+            },
+            {
+              "name": "POLIT6C",
+              "final_xfl": 170,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "ULKEN"
+                ],
+                [
+                  "NILTO"
+                ]
+              ]
+            },
+            {
+              "name": "AMANO6C",
+              "final_xfl": 170,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "LURON"
+                ],
+                [
+                  "VAKOR"
+                ]
+              ]
+            },
+            {
+              "name": "PEVIR6C",
+              "final_xfl": 180,
+              "then_climb": true,
+              "outbound_to": [
+                [
+                  "ROTUN"
+                ],
+                [
+                  "BETOT"
+                ]
+              ]
+            }
           ]
         }
       ]
