@@ -3,7 +3,7 @@
   "airport": "LIRN",
   "sids": [
     {
-      "name": "AGNIS7G",
+      "name": "AGNIS8G",
       "runway": "23",
       "fixes": [
         "DER23/185-",
@@ -14,7 +14,7 @@
       ]
     },
     {
-      "name": "ALAXI1N",
+      "name": "ALAXI2N",
       "runway": "23",
       "fixes": [
         "DER23/210-",
@@ -26,7 +26,7 @@
       ]
     },
     {
-      "name": "BEDPI7G",
+      "name": "BEDPI8G",
       "runway": "23",
       "fixes": [
         "DER23/185-",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "name": "DELER7G",
+      "name": "DELER8G",
       "runway": "23",
       "fixes": [
         "DER23/185-",
@@ -49,7 +49,7 @@
       ]
     },
     {
-      "name": "EDOPA7G",
+      "name": "EDOPA8G",
       "runway": "23",
       "fixes": [
         "DER23/185-",
@@ -60,7 +60,7 @@
       ]
     },
     {
-      "name": "GALTI7G",
+      "name": "GALTI8G",
       "runway": "23",
       "fixes": [
         "DER23/185-",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "name": "ISKIA8J",
+      "name": "ISKIA9J",
       "runway": "23",
       "fixes": [
         "DER23/185-",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "name": "MALOG8J",
+      "name": "MALOG9J",
       "runway": "23",
       "fixes": [
         "DER23/185-",
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "name": "MOLUX8J",
+      "name": "MOLUX9J",
       "runway": "23",
       "fixes": [
         "DER23/185-",
@@ -108,7 +108,7 @@
       ]
     },
     {
-      "name": "PEVIR7G",
+      "name": "PEVIR8G",
       "runway": "23",
       "fixes": [
         "DER23/185-",
@@ -119,7 +119,7 @@
       ]
     },
     {
-      "name": "POLIT7G",
+      "name": "POLIT8G",
       "runway": "23",
       "fixes": [
         "DER23/185-",
@@ -130,7 +130,7 @@
       ]
     },
     {
-      "name": "SIPRO1N",
+      "name": "SIPRO2N",
       "runway": "23",
       "fixes": [
         "DER23/210-",
@@ -142,7 +142,7 @@
       ]
     },
     {
-      "name": "TEA8J",
+      "name": "TEA9J",
       "runway": "23",
       "fixes": [
         "DER23/185-",
@@ -151,13 +151,13 @@
         "C160/GEMMA/A6000/185-",
         "SOR/A8000",
         "C084/MALFI/A8000",
-        "L350",
+        "C084",
         "C315/VUNHO/A10000",
         "TEA/A11000"
       ]
     },
     {
-      "name": "VEXUV8G",
+      "name": "VEXUV9G",
       "runway": "23",
       "fixes": [
         "DER23/185-",

@@ -1,6 +1,10 @@
 {
   "_note": "Every fix of this scenario, by name: its position in decimal degrees (WGS84), or, for a radial / DME point the charts name, its navaid (a fix here with lat and lon), radial (magnetic) and distance in NM: \"D200P\": {\"navaid\": \"PNZ\", \"radial\": 200, \"dme\": 16}. Such a fix is flown, drawn and read back by its name, and /ARC in a route can end at it as at PNZ200016. Named by simulation.json's cops; the procedures files, holds, approach transitions, STAR maps, NODE maps (FIX points) and spawns take their fixes from here. A fix the scenario does not use is fine. The SIDs' fixes are from the LIXX-Italy EuroScope sector file (licence unknown).",
   "fixes": {
+    "ACCOT": {
+      "lat": 40.6775,
+      "lon": 14.125556
+    },
     "AGNIS": {
       "lat": 39.8075,
       "lon": 14.750833
@@ -17,6 +21,10 @@
       "lat": 39.421667,
       "lon": 13.796667
     },
+    "AMMOD": {
+      "lat": 40.940556,
+      "lon": 14.160833
+    },
     "ANZOM": {
       "lat": 40.975833,
       "lon": 14.733056
@@ -28,6 +36,10 @@
     "ARGIR": {
       "lat": 40.787433,
       "lon": 16.418814
+    },
+    "ASVEP": {
+      "lat": 40.851667,
+      "lon": 14.500833
     },
     "BAGIX": {
       "lat": 38.990278,
@@ -111,13 +123,25 @@
       "lat": 41.045833,
       "lon": 14.883056
     },
+    "ERFEL": {
+      "lat": 40.740278,
+      "lon": 13.450833
+    },
     "ERIKA": {
       "lat": 41.622778,
       "lon": 14.031111
     },
+    "ETTOZ": {
+      "lat": 40.783333,
+      "lon": 14.324722
+    },
     "EXFUP": {
       "lat": 41.626111,
       "lon": 15.023611
+    },
+    "FF05": {
+      "lat": 40.8138,
+      "lon": 14.151881
     },
     "FI24Z": {
       "lat": 40.939203,
@@ -179,9 +203,17 @@
       "lat": 40.533056,
       "lon": 13.585
     },
+    "MEZHO": {
+      "lat": 41.434444,
+      "lon": 14.068333
+    },
     "MOLUX": {
       "lat": 41.306667,
       "lon": 14.806944
+    },
+    "MORCI": {
+      "lat": 41.110833,
+      "lon": 14.3375
     },
     "NEKPI": {
       "lat": 41.333333,
@@ -211,6 +243,10 @@
       "lat": 40.804722,
       "lon": 14.660556
     },
+    "OVUNE": {
+      "lat": 40.841667,
+      "lon": 13.974444
+    },
     "PALCU": {
       "lat": 41.216111,
       "lon": 14.743889
@@ -234,6 +270,10 @@
     "RAVUX": {
       "lat": 42.476389,
       "lon": 12.341111
+    },
+    "RELPU": {
+      "lat": 40.538889,
+      "lon": 13.638056
     },
     "RI401": {
       "lat": 40.384375,
@@ -287,6 +327,70 @@
       "lat": 41.804667,
       "lon": 12.588
     },
+    "RN418": {
+      "lat": 40.711503,
+      "lon": 13.960114
+    },
+    "RN423": {
+      "lat": 40.663481,
+      "lon": 13.870558
+    },
+    "RN434": {
+      "lat": 40.697106,
+      "lon": 13.705297
+    },
+    "RN439": {
+      "lat": 40.745453,
+      "lon": 13.795225
+    },
+    "RN444": {
+      "lat": 40.793533,
+      "lon": 13.884836
+    },
+    "RN449": {
+      "lat": 40.864819,
+      "lon": 13.957269
+    },
+    "RN534": {
+      "lat": 40.533622,
+      "lon": 13.856781
+    },
+    "RN539": {
+      "lat": 40.58175,
+      "lon": 13.946408
+    },
+    "RN544": {
+      "lat": 40.629711,
+      "lon": 14.035914
+    },
+    "RN561": {
+      "lat": 40.78835,
+      "lon": 14.104019
+    },
+    "RN564": {
+      "lat": 40.921942,
+      "lon": 14.356194
+    },
+    "RN565": {
+      "lat": 40.925214,
+      "lon": 14.204236
+    },
+    "RN567": {
+      "lat": 40.782358,
+      "lon": 13.75275
+    },
+    "RN568": {
+      "lat": 40.6598,
+      "lon": 14.438608
+    },
+    "RN591": {
+      "lat": 41.017172,
+      "lon": 14.932417
+    },
+    "RN601": {
+      "lat": 40.858022,
+      "lon": 14.229742
+    },
     "RN605": {
       "lat": 40.732411,
       "lon": 14.4318
@@ -302,6 +406,18 @@
     "RN617": {
       "lat": 40.502839,
       "lon": 14.049814
+    },
+    "RN642": {
+      "lat": 40.456967,
+      "lon": 13.713731
+    },
+    "RN652": {
+      "lat": 40.606869,
+      "lon": 13.575031
+    },
+    "RN657": {
+      "lat": 40.674936,
+      "lon": 13.511792
     },
     "RN658": {
       "lat": 41.006928,
@@ -322,6 +438,10 @@
     "RN676": {
       "lat": 40.8445,
       "lon": 13.933161
+    },
+    "RN677": {
+      "lat": 40.844681,
+      "lon": 13.1519
     },
     "RN706": {
       "lat": 40.818106,
@@ -350,6 +470,10 @@
     "RN777": {
       "lat": 40.992358,
       "lon": 14.994139
+    },
+    "RN806": {
+      "lat": 41.525011,
+      "lon": 13.647667
     },
     "RN901": {
       "lat": 41.542475,
@@ -394,6 +518,10 @@
     "UCCOV": {
       "lat": 41.172778,
       "lon": 14.358056
+    },
+    "UKLUF": {
+      "lat": 40.615278,
+      "lon": 13.781111
     },
     "ULKEN": {
       "lat": 39.615,
@@ -472,6 +600,10 @@
       "ISKIA": {
         "inbound": 57,
         "turn": "right"
+      },
+      "RELPU": {
+        "inbound": 141,
+        "turn": "left"
       }
     }
   }

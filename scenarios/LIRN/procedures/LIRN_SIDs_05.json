@@ -1,0 +1,186 @@
+{
+  "_note": "SIDs imported from a EuroScope sector file by tools/import_ese_sids.py (the import has fixes only; a fix can carry restrictions written as a STAR's, \"SOSAK/B3000\" (at or below) or \"SOSAK/B3000/220-\" (and 220 kt or less): an at or at-or-below level holds the climb until the fix is passed; the departure stream or its `sids` entry gives the level). Community data of unknown licence: replace from the AIP before a sale (docs/before-a-sale.md). Each SID names its runway(s); simulation.json's `sids` lists the files and a `departures` stream lists the SIDs it flies.",
+  "airport": "LIRN",
+  "sids": [
+    {
+      "name": "AGNIS8G",
+      "runway": "05",
+      "fixes": [
+        "VUNHO/A2000/210-",
+        "L290",
+        "C207/RN601/A3000/210-",
+        "GEMMA/A6000/185-",
+        "SOR/A8000",
+        "AGNIS/A11000"
+      ]
+    },
+    {
+      "name": "BEDPI8G",
+      "runway": "05",
+      "fixes": [
+        "VUNHO/A2000/210-",
+        "L290",
+        "C207/RN601/A3000/210-",
+        "GEMMA/A6000/185-",
+        "RN605/A8000/210-",
+        "BENTO/A12000",
+        "BEDPI/A21000"
+      ]
+    },
+    {
+      "name": "DELER8G",
+      "runway": "05",
+      "fixes": [
+        "VUNHO/A2000/210-",
+        "L290",
+        "C207/RN601/A3000/210-",
+        "GEMMA/A6000/185-",
+        "SOR/A8000",
+        "DELER/A11000"
+      ]
+    },
+    {
+      "name": "EDOPA8G",
+      "runway": "05",
+      "fixes": [
+        "VUNHO/A2000/210-",
+        "L290",
+        "C207/RN601/A3000/210-",
+        "GEMMA/A6000/185-",
+        "RN617",
+        "EDOPA/A11000"
+      ]
+    },
+    {
+      "name": "GALTI8G",
+      "runway": "05",
+      "fixes": [
+        "VUNHO/A2000/210-",
+        "L290",
+        "C207/RN601/A3000/210-",
+        "GEMMA/A6000/185-",
+        "SOR/A8000",
+        "GALTI/A11000"
+      ]
+    },
+    {
+      "name": "ISKIA9J",
+      "runway": "05",
+      "fixes": [
+        "VUNHO/A2000/210-",
+        "L290",
+        "C207/RN601/A3000/210-",
+        "GEMMA/A6000/185-",
+        "SOR/A8000",
+        "C284/ISKIA/A10000"
+      ]
+    },
+    {
+      "name": "MALOG9J",
+      "runway": "05",
+      "fixes": [
+        "VUNHO/A2000/210-",
+        "L290",
+        "C207/RN601/A3000/210-",
+        "GEMMA/A6000/185-",
+        "SOR/A8000",
+        "C261/MALOG/A10000"
+      ]
+    },
+    {
+      "name": "MOLUX9J",
+      "runway": "05",
+      "fixes": [
+        "VUNHO/A2000/210-",
+        "L290",
+        "C207/RN601/A3000/210-",
+        "GEMMA/A6000/185-",
+        "SOR/A8000",
+        "D022S",
+        "MOLUX/A21000"
+      ]
+    },
+    {
+      "name": "PEVIR8G",
+      "runway": "05",
+      "fixes": [
+        "VUNHO/A2000/210-",
+        "L290",
+        "C207/RN601/A3000/210-",
+        "GEMMA/A6000/185-",
+        "RN617",
+        "PEVIR/A11000"
+      ]
+    },
+    {
+      "name": "POLIT8G",
+      "runway": "05",
+      "fixes": [
+        "VUNHO/A2000/210-",
+        "L290",
+        "C207/RN601/A3000/210-",
+        "GEMMA/A6000/185-",
+        "SOR/A8000",
+        "POLIT/A9000"
+      ]
+    },
+    {
+      "name": "TEA9J",
+      "runway": "05",
+      "fixes": [
+        "VUNHO/A2000/210-",
+        "L290",
+        "C207/RN601/A3000/210-",
+        "GEMMA/A6000/185-",
+        "SOR/A8000",
+        "C084/MALFI/A8000",
+        "C084",
+        "C315/VUNHO/A10000",
+        "TEA/A11000"
+      ]
+    },
+    {
+      "name": "VEXUV9G",
+      "runway": "05",
+      "fixes": [
+        "VUNHO/A2000/210-",
+        "L290",
+        "C207/RN601/A3000/210-",
+        "GEMMA/A6000/185-",
+        "RN617",
+        "EDOPA/A11000",
+        "VEXUV"
+      ]
+    },
+    {
+      "name": "ALAXI8G",
+      "runway": "05",
+      "fixes": [
+        "VUNHO/A2000/210-",
+        "L290",
+        "C207/RN601/A3000/210-",
+        "GEMMA/A6000/185-",
+        "RN605/A8000/210-",
+        "VUNHO/A10000/210-",
+        "MORCI/A11000/220-",
+        "MEZHO/A13000",
+        "ALAXI"
+      ]
+    },
+    {
+      "name": "SIPRO8G",
+      "runway": "05",
+      "fixes": [
+        "VUNHO/A2000/210-",
+        "L290",
+        "C207/RN601/A3000/210-",
+        "GEMMA/A6000/185-",
+        "RN605/A8000/210-",
+        "VUNHO/A10000/210-",
+        "MORCI/A11000/220-",
+        "MEZHO/A13000",
+        "SIPRO"
+      ]
+    }
+  ]
+}
