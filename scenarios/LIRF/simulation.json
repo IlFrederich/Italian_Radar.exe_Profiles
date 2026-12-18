@@ -1,14 +1,18 @@
 {
   "default_hmi": "Italian",
+  "information": [
+    "Roma Fiumicino (LIRF) and Ciampino (LIRA), worked by Roma Arrivals (TW1 125.500, AET 127.950), the Roma Directors (AEM 131.250, AWL 119.200, each on one final) and Roma Departures (PN1 130.900, PS1 131.100).",
+    "Arrivals land on 16L and 16R, departures leave from 25 (crossing 16R) and Ciampino's 15. Transition altitude 6000 ft, transition level FL70 (FL75 to FL85 at lower QNH).",
+    "Towers: Fiume Tower 118.700, Ciampino Tower 120.500."
+  ],
   "_comment": "Roma Approach, Fiumicino (LIRF), south configuration: arrivals on runways 16L and 16R. Start with: radar data/scenarios/LIRF/simulation.json. Paths are relative to this file. Sectors, STARs and fixes from the VATITA LIXX-Italy EuroScope files (AIRAC 2610); elevation, transition altitude and frequencies cross-checked against the VATITA LIRF pilot briefing v1.8.",
   "sector": "sectors/LIRF_APP.json",
-  "airlines": "../../shared/airlines.json",
   "_pronunciations": "How this scenario's fix names are heard (speech recognition matches what it heard to the sector's fixes by their names and these spellings) and how pilots say its words. Optional; without it a fix is heard as its name.",
   "pronunciations": "pronunciations.json",
   "airline_spellings": "../../shared/airline-spellings.json",
   "said": "../../shared/said.json",
   "_cops": "Every fix's position (shared by every simulation): the procedures, approach transitions, STAR maps and spawns name their fixes, placed by this file.",
-  "cops": "../../shared/cops.json",
+  "cops": "procedures/LIRF_fixes.json",
   "_procedures": "One procedures file per aerodrome (or a single file): each names its airport, and each of its STARs is flown to the active runways it names (active_runways; every one of its airport if it names none; a STAR naming no runway in use is left out), ending with that runway's approach transition.",
   "procedures": [
     "procedures/LIRF_RWY16_STARs.json",
@@ -933,9 +937,6 @@
       }
     }
   ],
-  "settings": "settings/settings.json",
-  "_aircraft": "Performance of each aircraft type the traffic flies: speeds, climb and descent rates.",
-  "aircraft": "../../shared/aircraft.json",
   "_transition_level": "Lowest flight level (90 = FL90) and highest altitude in feet. A level typed is read back as FL090 at or above the transition level and in feet below it; one spoken, as it was said: a flight level is flown on 1013 hPa and an altitude on the QNH, whatever the transition level (a flight level below it, or an altitude above the transition altitude, is noted in the chat as a mistake); the cleared-level list offers flight levels down to the transition level and altitudes from the transition altitude down, nothing in the transition layer between.",
   "_transition_level_lirf": "Roma: transition altitude 6000 ft (VATITA LIRF briefing); transition level from TopSky's QNH table for LIRF: FL70 with QNH 1013 to 1050 (FL75 from 995, FL80 from 977, FL85 below).",
   "transition_level": 70,
@@ -1172,7 +1173,7 @@
   "_descending_to": "Per arrival, optional: descending_to: true makes its aircraft appear higher, descending to its altitude, so as to be 0 to descending_to_ft feet above it when they are transferred (the centre's transfer, or the first call); the crew keeps descending to it after. descending_to_ft: 100 to 10000, default 1000, only with descending_to. Default false: level at its altitude from the start.",
   "_arrivals_lirf": "The A STARs (VATITA: plan for the 3A STARs with runways 16), each to the trombone on its side: west (GIPAP, the RF42x points, SUVOK) or east (VAKAB, the RF44x points, EXAMA). Each arrival first calls the split its entry fix is in or leads into: TW1 for XIBIL, ELKAP and GILIO, PN1 for VALMA, PS1 for ESINO and RIFFI, TE1 for RITEB, AET for LAT and MOPUV. Entry levels from TopSky's STAR map labels where it has one (XIBIL FL250+, ELKAP FL190-230, GILIO FL170-, VALMA and ESINO FL180, RITEB FL150), otherwise a guess. Each spawns at a fix before its entry, picked at random from the fixes feeding it (GILIO: PODOX, NEMIT, DEDOM; ELKAP: ELB, KARDU; XIBIL: MAREL; RITEB: AMTEL, NIKMA, GITOD; MOPUV: ASPIR, EVULI, SUXUB, ERIKA; LAT: SIPRO; RIFFI: PNZ, ROTUN; ESINO: ROXAN, TURMO, KONUT; VALMA: TINTO), flies to the entry fix and is transferred to (and calls) its first split 0 to 10 NM before the entry fix. About 24 an hour. The splits bring them down the STARs to the trombones (GIPAP west, VAKAB east), where they enter the Directors' box below 8500 ft.",
   "_arrivals_lira": "Ciampino (LIRA) to runway 15, from its own traffic file: one G STAR per entry fix (via RMC, then RA407 and LOCRI onto the ILS 15), ELKAP5F for ELKAP (no G STAR from ELKAP). The F and H STARs are in the procedures file too. Entry levels as for Fiumicino where they share an entry fix, guesses for GITOD and ALAXI; first station by entry fix as for Fiumicino (GITOD with RITEB: TE1, ALAXI with MOPUV: AET). Those sharing an entry fix with a Fiumicino STAR (ELKAP, VALMA, ESINO, MOPUV, LAT) spawn at the same fixes before it, called 0 to 10 NM before it; GITOD and ALAXI spawn at their entry fix. About 7 an hour.",
-  "_wake_categories": "In every arrival (per STAR) and departure stream, and optionally a SID object of a stream: the wake categories (L, M, H, J; from aircraft.json) that may spawn there, e.g. [\"M\", \"H\"]. Empty: no filter. A SID's own list, if not empty, replaces its stream's. A list that leaves no aircraft of the traffic file is a start-up error.",
+  "_wake_categories": "In every arrival (per STAR) and departure stream, and optionally a SID object of a stream: the wake categories (L, M, H, J; the aircraft type's) that may spawn there, e.g. [\"M\", \"H\"]. Empty: no filter. A SID's own list, if not empty, replaces its stream's. A list that leaves no aircraft of the traffic file is a start-up error.",
   "arrivals": {
     "LIRF": {
       "traffic": "traffic/traffic_LIRF.json",

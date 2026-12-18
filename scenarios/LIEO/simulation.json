@@ -1,14 +1,18 @@
 {
   "default_hmi": "Italian",
+  "information": [
+    "Olbia Costa Smeralda (LIEO) and Alghero Fertilia (LIEA) in Sardinia, worked by Roma Radar EW0.",
+    "Four configurations: LIEO 05 or 23 with LIEA 20 or 02. Transition altitude 6000 ft, transition level FL70.",
+    "Towers: Olbia 118.975, Alghero 118.850. Above: Roma Radar EW1 127.125; to the west, Marseille Control 133.760."
+  ],
   "_comment": "Start with: radar simulation.json. Paths are relative to this file. Frankfurt Approach (EDDF), runways 25 (25L and 25R for landing, 25C and 18 for departures): procedures, fixes, holds, MVA, airspace, the approach sectors and frequencies from DFS Deutsche Flugsicherung GmbH (aip.dfs.de/datasets, AIRAC 2026-10-29, CC BY 4.0). The directors' boxes over the finals are made up: DFS publishes no airspace for them.",
   "sector": "sectors/LIEO.json",
-  "airlines": "../../shared/airlines.json",
   "_pronunciations": "How this scenario's fix names are heard (speech recognition matches what it heard to the sector's fixes by their names and these spellings) and how pilots say its words. Optional; without it a fix is heard as its name.",
   "pronunciations": "pronunciations.json",
   "airline_spellings": "../../shared/airline-spellings.json",
   "said": "../../shared/said.json",
   "_cops": "Every fix's position (shared by every simulation): the procedures, approach transitions, STAR maps and spawns name their fixes, placed by this file.",
-  "cops": "../../shared/cops.json",
+  "cops": "procedures/LIEO_fixes.json",
   "_procedures": "One procedures file per aerodrome (or a single file): each names its airport, and each of its STARs is flown to the active runways it names (active_runways; every one of its airport if it names none; a STAR naming no runway in use is left out), ending with that runway's approach transition.",
   "procedures": [
     "procedures/LIEO_RWY23_STARS.json",
@@ -1534,9 +1538,6 @@
       }
     }
   ],
-  "settings": "settings/settings.json",
-  "_aircraft": "Performance of each aircraft type the traffic flies: speeds, climb and descent rates.",
-  "aircraft": "../../shared/aircraft.json",
   "_transition_level": "Lowest flight level (90 = FL90) and highest altitude in feet. Readbacks say FL090 at or above the transition level and feet below it; the cleared-level list offers flight levels down to the transition level and altitudes from the transition altitude down, nothing in the transition layer between.",
   "transition_level": 70,
   "transition_altitude": 6000,

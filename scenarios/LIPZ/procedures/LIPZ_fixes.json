@@ -1,0 +1,276 @@
+{
+  "_note": "Every fix of this scenario, by name: its position in decimal degrees (WGS84), or, for a radial / DME point the charts name, its navaid (a fix here with lat and lon), radial (magnetic) and distance in NM: \"D200P\": {\"navaid\": \"PNZ\", \"radial\": 200, \"dme\": 16}. Such a fix is flown, drawn and read back by its name, and /ARC in a route can end at it as at PNZ200016. Named by simulation.json's cops; the procedures files, holds, approach transitions, STAR maps, NODE maps (FIX points) and spawns take their fixes from here. A fix the scenario does not use is fine. The SIDs' fixes are from the LIXX-Italy EuroScope sector file (licence unknown).",
+  "fixes": {
+    "AGOMO": {
+      "lat": 45.016944,
+      "lon": 12.801944
+    },
+    "AKADO": {
+      "lat": 45.333333,
+      "lon": 12.5
+    },
+    "ALBET": {
+      "lat": 45.426667,
+      "lon": 11.509167
+    },
+    "ARLUK": {
+      "lat": 45.723889,
+      "lon": 11.838611
+    },
+    "BARPI": {
+      "lat": 45.585806,
+      "lon": 13.522864
+    },
+    "BASOG": {
+      "lat": 45.1325,
+      "lon": 12.493333
+    },
+    "BELOV": {
+      "lat": 44.5425,
+      "lon": 12.713333
+    },
+    "BRENO": {
+      "lat": 46.98,
+      "lon": 11.376667
+    },
+    "CHI": {
+      "lat": 45.071083,
+      "lon": 12.281444
+    },
+    "DIPVO": {
+      "lat": 43.626389,
+      "lon": 12.208056
+    },
+    "ELPEZ": {
+      "lat": 45.828889,
+      "lon": 13.360278
+    },
+    "FF04R": {
+      "lat": 45.379819,
+      "lon": 12.191353
+    },
+    "GIMIX": {
+      "lat": 46.522989,
+      "lon": 13.714081
+    },
+    "GOREP": {
+      "lat": 44.918333,
+      "lon": 12.099722
+    },
+    "IDREK": {
+      "lat": 45.646111,
+      "lon": 10.819444
+    },
+    "IPINO": {
+      "lat": 45.707222,
+      "lon": 13.284167
+    },
+    "KIZAF": {
+      "lat": 45.330278,
+      "lon": 12.128056
+    },
+    "KOPRY": {
+      "lat": 46.240278,
+      "lon": 16.962778
+    },
+    "LAREN": {
+      "lat": 45.278056,
+      "lon": 12.061667
+    },
+    "LEIRA": {
+      "lat": 45.828611,
+      "lon": 13.29
+    },
+    "LUPIN": {
+      "lat": 46.006111,
+      "lon": 13.411944
+    },
+    "NIMUM": {
+      "lat": 44.778333,
+      "lon": 11.883333
+    },
+    "NIORR": {
+      "lat": 45.720278,
+      "lon": 13.423333
+    },
+    "OGODI": {
+      "lat": 45.974742,
+      "lon": 13.895464
+    },
+    "OSLOP": {
+      "lat": 45.640278,
+      "lon": 13.176944
+    },
+    "OTGIG": {
+      "lat": 44.999722,
+      "lon": 12.118056
+    },
+    "PQ401": {
+      "lat": 45.828939,
+      "lon": 13.206103
+    },
+    "PQ402": {
+      "lat": 45.829158,
+      "lon": 13.122664
+    },
+    "PQ403": {
+      "lat": 45.667156,
+      "lon": 12.94045
+    },
+    "PQ409": {
+      "lat": 45.958611,
+      "lon": 13.430353
+    },
+    "PZ481": {
+      "lat": 45.523008,
+      "lon": 12.204583
+    },
+    "PZ484": {
+      "lat": 45.58145,
+      "lon": 11.936114
+    },
+    "PZ485": {
+      "lat": 45.860553,
+      "lon": 11.744081
+    },
+    "PZ488": {
+      "lat": 45.537408,
+      "lon": 12.397031
+    },
+    "PZ489": {
+      "lat": 45.522381,
+      "lon": 12.544917
+    },
+    "PZ490": {
+      "lat": 45.456617,
+      "lon": 12.509308
+    },
+    "PZ497": {
+      "lat": 45.427917,
+      "lon": 12.689
+    },
+    "PZ655": {
+      "lat": 45.067667,
+      "lon": 12.111778
+    },
+    "PZ702": {
+      "lat": 45.543308,
+      "lon": 12.400947
+    },
+    "PZ703": {
+      "lat": 45.487158,
+      "lon": 12.6232
+    },
+    "PZ725": {
+      "lat": 45.178556,
+      "lon": 11.936167
+    },
+    "PZ730": {
+      "lat": 45.116333,
+      "lon": 11.857944
+    },
+    "PZ735": {
+      "lat": 45.054028,
+      "lon": 11.779917
+    },
+    "PZ740": {
+      "lat": 45.10925,
+      "lon": 11.691889
+    },
+    "PZ745": {
+      "lat": 45.171611,
+      "lon": 11.769917
+    },
+    "PZ750": {
+      "lat": 45.233917,
+      "lon": 11.848111
+    },
+    "PZ755": {
+      "lat": 45.296167,
+      "lon": 11.926472
+    },
+    "PZ760": {
+      "lat": 45.3515,
+      "lon": 11.838222
+    },
+    "PZ768": {
+      "lat": 45.342528,
+      "lon": 11.642333
+    },
+    "PZ840": {
+      "lat": 44.998722,
+      "lon": 11.86775
+    },
+    "PZ845": {
+      "lat": 45.060972,
+      "lon": 11.945806
+    },
+    "PZ850": {
+      "lat": 45.123139,
+      "lon": 12.024056
+    },
+    "PZ855": {
+      "lat": 45.185278,
+      "lon": 12.102472
+    },
+    "PZ862": {
+      "lat": 45.193694,
+      "lon": 12.260167
+    },
+    "RCH": {
+      "lat": 45.829722,
+      "lon": 13.480278
+    },
+    "RIFEN": {
+      "lat": 45.851111,
+      "lon": 13.589722
+    },
+    "ROKIB": {
+      "lat": 45.935556,
+      "lon": 11.692222
+    },
+    "ROSKA": {
+      "lat": 45.314167,
+      "lon": 12.861667
+    },
+    "ROTAR": {
+      "lat": 45.262778,
+      "lon": 12.995556
+    },
+    "TIBRO": {
+      "lat": 46.218333,
+      "lon": 13.472778
+    },
+    "TULIK": {
+      "lat": 45.283889,
+      "lon": 12.789167
+    },
+    "UPXUF": {
+      "lat": 45.591667,
+      "lon": 11.143889
+    },
+    "URAVA": {
+      "lat": 46.416111,
+      "lon": 13.532222
+    },
+    "VIC": {
+      "lat": 45.637306,
+      "lon": 11.676361
+    }
+  },
+  "_holds": "Published holding patterns, by airport ICAO, then by fix: inbound is the inbound course in degrees magnetic (with that airport's magnetic variation), turn is left or right. A STAR to that airport whose last fix has a hold ends in it: the crew enters it (direct, offset or parallel entry as ICAO) and holds until given a heading or a direct. ATC can also send an aircraft to any hold of its airport on its route (\"hold BENTO as published\"), and a go-around with \"hold\": true holds at its route's last fix. Legs are 1 minute at or below FL140, 1.5 above. Only airports with an active runway in the simulation are used; every entry is checked. Their levels and speeds are not used.",
+  "holds": {
+    "LIPQ": {
+      "NIORR": {
+        "inbound": 16,
+        "turn": "left"
+      }
+    },
+    "LIPZ": {
+      "AKADO": {
+        "inbound": 206,
+        "turn": "left"
+      }
+    }
+  }
+}

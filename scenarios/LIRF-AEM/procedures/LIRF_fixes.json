@@ -1,0 +1,254 @@
+{
+  "_note": "Every fix of this scenario, by name: its position in decimal degrees (WGS84), or, for a radial / DME point the charts name, its navaid (a fix here with lat and lon), radial (magnetic) and distance in NM: \"D200P\": {\"navaid\": \"PNZ\", \"radial\": 200, \"dme\": 16}. Such a fix is flown, drawn and read back by its name, and /ARC in a route can end at it as at PNZ200016. Named by simulation.json's cops; the procedures files, holds, approach transitions, STAR maps, NODE maps (FIX points) and spawns take their fixes from here. A fix the scenario does not use is fine. The SIDs' fixes are from the LIXX-Italy EuroScope sector file (licence unknown).",
+  "fixes": {
+    "AKILI": {
+      "lat": 41.830556,
+      "lon": 12.319444
+    },
+    "BIBEK": {
+      "lat": 42.440978,
+      "lon": 11.251514
+    },
+    "BITNI": {
+      "lat": 41.748056,
+      "lon": 12.0325
+    },
+    "CI16R": {
+      "lat": 41.968583,
+      "lon": 12.162117
+    },
+    "CMP": {
+      "lat": 42.123833,
+      "lon": 12.381528
+    },
+    "DESUK": {
+      "lat": 41.994758,
+      "lon": 13.135792
+    },
+    "EKRAX": {
+      "lat": 41.907222,
+      "lon": 12.208056
+    },
+    "ELKAP": {
+      "lat": 42.721053,
+      "lon": 10.644111
+    },
+    "ELVIN": {
+      "lat": 41.493889,
+      "lon": 12.161389
+    },
+    "ESALU": {
+      "lat": 42.219722,
+      "lon": 12.492222
+    },
+    "ESINO": {
+      "lat": 41.384719,
+      "lon": 11.794722
+    },
+    "EXAMA": {
+      "lat": 42.15,
+      "lon": 12.192222
+    },
+    "FI16R": {
+      "lat": 41.936767,
+      "lon": 12.175497
+    },
+    "FL16L": {
+      "lat": 41.967283,
+      "lon": 12.210572
+    },
+    "GILIO": {
+      "lat": 42.366667,
+      "lon": 10.926111
+    },
+    "GIPAP": {
+      "lat": 42.083056,
+      "lon": 11.890556
+    },
+    "GIXOM": {
+      "lat": 42.261944,
+      "lon": 11.648889
+    },
+    "GOKBA": {
+      "lat": 41.860278,
+      "lon": 12.382222
+    },
+    "GOPOL": {
+      "lat": 42.403611,
+      "lon": 11.582778
+    },
+    "IKNIF": {
+      "lat": 41.497778,
+      "lon": 12.128333
+    },
+    "IPLEK": {
+      "lat": 42.544167,
+      "lon": 11.516667
+    },
+    "IRBES": {
+      "lat": 42.068611,
+      "lon": 12.167778
+    },
+    "LAT": {
+      "lat": 41.541111,
+      "lon": 12.918056
+    },
+    "LEDSA": {
+      "lat": 41.979722,
+      "lon": 11.934444
+    },
+    "LIGBU": {
+      "lat": 42.361389,
+      "lon": 12.4325
+    },
+    "LUNAK": {
+      "lat": 41.70325,
+      "lon": 11.870475
+    },
+    "MAVEN": {
+      "lat": 42.061944,
+      "lon": 12.122778
+    },
+    "MOPUV": {
+      "lat": 42.059722,
+      "lon": 13.281944
+    },
+    "OGTOM": {
+      "lat": 42.044444,
+      "lon": 12.565
+    },
+    "OXERU": {
+      "lat": 42.015833,
+      "lon": 12.190278
+    },
+    "RAVUX": {
+      "lat": 42.476389,
+      "lon": 12.341111
+    },
+    "RF401": {
+      "lat": 42.020028,
+      "lon": 12.852833
+    },
+    "RF412": {
+      "lat": 41.882194,
+      "lon": 12.810333
+    },
+    "RF414": {
+      "lat": 41.671,
+      "lon": 12.755889
+    },
+    "RF422": {
+      "lat": 42.162444,
+      "lon": 11.856639
+    },
+    "RF423": {
+      "lat": 42.241833,
+      "lon": 11.822639
+    },
+    "RF424": {
+      "lat": 42.321222,
+      "lon": 11.788556
+    },
+    "RF426": {
+      "lat": 42.356667,
+      "lon": 11.938611
+    },
+    "RF427": {
+      "lat": 42.277222,
+      "lon": 11.972556
+    },
+    "RF428": {
+      "lat": 42.197778,
+      "lon": 12.006389
+    },
+    "RF431": {
+      "lat": 42.038194,
+      "lon": 12.638417
+    },
+    "RF442": {
+      "lat": 42.264444,
+      "lon": 12.308722
+    },
+    "RF443": {
+      "lat": 42.344,
+      "lon": 12.275222
+    },
+    "RF444": {
+      "lat": 42.423528,
+      "lon": 12.241611
+    },
+    "RF446": {
+      "lat": 42.3885,
+      "lon": 12.091194
+    },
+    "RF447": {
+      "lat": 42.309,
+      "lon": 12.124972
+    },
+    "RF448": {
+      "lat": 42.2295,
+      "lon": 12.158639
+    },
+    "RIFFI": {
+      "lat": 41.224444,
+      "lon": 12.532222
+    },
+    "RITEB": {
+      "lat": 42.698611,
+      "lon": 12.163611
+    },
+    "RMC": {
+      "lat": 41.804667,
+      "lon": 12.588
+    },
+    "SUVOK": {
+      "lat": 42.118333,
+      "lon": 12.040278
+    },
+    "TUVEL": {
+      "lat": 41.898333,
+      "lon": 12.461667
+    },
+    "URUXO": {
+      "lat": 42.116111,
+      "lon": 12.371111
+    },
+    "USIRU": {
+      "lat": 42.0475,
+      "lon": 11.741111
+    },
+    "VAKAB": {
+      "lat": 42.185,
+      "lon": 12.342222
+    },
+    "VALMA": {
+      "lat": 41.577225,
+      "lon": 11.421389
+    },
+    "XIBIL": {
+      "lat": 42.796997,
+      "lon": 10.983911
+    },
+    "YUTMI": {
+      "lat": 41.859722,
+      "lon": 11.820833
+    }
+  },
+  "_holds": "Published holding patterns, by airport ICAO, then by fix: inbound is the inbound course in degrees magnetic (with that airport's magnetic variation), turn is left or right. A STAR to that airport whose last fix has a hold ends in it: the crew enters it (direct, offset or parallel entry as ICAO) and holds until given a heading or a direct. ATC can also send an aircraft to any hold of its airport on its route (\"hold BENTO as published\"), and a go-around with \"hold\": true holds at its route's last fix. Legs are 1 minute at or below FL140, 1.5 above. Only airports with an active runway in the simulation are used; every entry is checked. Sources: LIRF CMP and IKNIF from the 16L and 16R missed approaches (user); their levels and speeds are not used.",
+  "holds": {
+    "LIRF": {
+      "CMP": {
+        "inbound": 207,
+        "turn": "right"
+      },
+      "IKNIF": {
+        "inbound": 12,
+        "turn": "right"
+      },
+      "YUTMI": {
+        "inbound": 97,
+        "turn": "right"
+      }
+    }
+  }
+}

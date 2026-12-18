@@ -1,0 +1,610 @@
+{
+  "_note": "Every fix of this scenario, by name: its position in decimal degrees (WGS84), or, for a radial / DME point the charts name, its navaid (a fix here with lat and lon), radial (magnetic) and distance in NM: \"D200P\": {\"navaid\": \"PNZ\", \"radial\": 200, \"dme\": 16}. Such a fix is flown, drawn and read back by its name, and /ARC in a route can end at it as at PNZ200016. Named by simulation.json's cops; the procedures files, holds, approach transitions, STAR maps, NODE maps (FIX points) and spawns take their fixes from here. A fix the scenario does not use is fine. The SIDs' fixes are from the LIXX-Italy EuroScope sector file (licence unknown).",
+  "fixes": {
+    "ACCOT": {
+      "lat": 40.6775,
+      "lon": 14.125556
+    },
+    "AGNIS": {
+      "lat": 39.8075,
+      "lon": 14.750833
+    },
+    "ALAXI": {
+      "lat": 41.734756,
+      "lon": 13.347667
+    },
+    "ALDAF": {
+      "lat": 41.073611,
+      "lon": 14.439722
+    },
+    "AMANO": {
+      "lat": 39.421667,
+      "lon": 13.796667
+    },
+    "AMMOD": {
+      "lat": 40.940556,
+      "lon": 14.160833
+    },
+    "ANZOM": {
+      "lat": 40.975833,
+      "lon": 14.733056
+    },
+    "ARBUM": {
+      "lat": 39.278611,
+      "lon": 15.8025
+    },
+    "ARGIR": {
+      "lat": 40.787433,
+      "lon": 16.418814
+    },
+    "ASVEP": {
+      "lat": 40.851667,
+      "lon": 14.500833
+    },
+    "BAGIX": {
+      "lat": 38.990278,
+      "lon": 15.491111
+    },
+    "BEDPI": {
+      "lat": 41.25,
+      "lon": 14.769444
+    },
+    "BENTO": {
+      "lat": 41.060833,
+      "lon": 14.663611
+    },
+    "BEROL": {
+      "lat": 40.204722,
+      "lon": 13.013056
+    },
+    "BETOT": {
+      "lat": 40.385833,
+      "lon": 11.631667
+    },
+    "CERCO": {
+      "lat": 40.903889,
+      "lon": 14.579167
+    },
+    "CI24Z": {
+      "lat": 40.973917,
+      "lon": 14.477622
+    },
+    "D022S": {
+      "navaid": "SOR",
+      "radial": 22,
+      "dme": 10
+    },
+    "D220B": {
+      "lat": 40.860336,
+      "lon": 14.253064
+    },
+    "D221I": {
+      "navaid": "INPC",
+      "radial": 221,
+      "dme": 2
+    },
+    "DELER": {
+      "lat": 40.185,
+      "lon": 14.149167
+    },
+    "DER05": {
+      "lat": 40.622808,
+      "lon": 14.9174
+    },
+    "DER23": {
+      "lat": 40.879786,
+      "lon": 14.277539
+    },
+    "DIRED": {
+      "lat": 39.564167,
+      "lon": 14.515833
+    },
+    "DOGUS": {
+      "lat": 41.02,
+      "lon": 15.703333
+    },
+    "EDOPA": {
+      "lat": 40.4225,
+      "lon": 13.765278
+    },
+    "EKMIL": {
+      "lat": 42.168056,
+      "lon": 14.133611
+    },
+    "EKMOT": {
+      "lat": 41.683056,
+      "lon": 14.807222
+    },
+    "EKTOL": {
+      "lat": 41.107778,
+      "lon": 15.171389
+    },
+    "ENZEP": {
+      "lat": 41.045833,
+      "lon": 14.883056
+    },
+    "ERFEL": {
+      "lat": 40.740278,
+      "lon": 13.450833
+    },
+    "ERIKA": {
+      "lat": 41.622778,
+      "lon": 14.031111
+    },
+    "ETTOZ": {
+      "lat": 40.783333,
+      "lon": 14.324722
+    },
+    "EXFUP": {
+      "lat": 41.626111,
+      "lon": 15.023611
+    },
+    "FF05": {
+      "lat": 40.8138,
+      "lon": 14.151881
+    },
+    "FI24Z": {
+      "lat": 40.939203,
+      "lon": 14.403736
+    },
+    "GALTI": {
+      "lat": 40.64,
+      "lon": 14.899167
+    },
+    "GEMMA": {
+      "lat": 40.710556,
+      "lon": 14.286111
+    },
+    "GIANO": {
+      "lat": 38.869167,
+      "lon": 12.4475
+    },
+    "GIPOR": {
+      "lat": 40.427139,
+      "lon": 14.606944
+    },
+    "INGAB": {
+      "lat": 40.016111,
+      "lon": 15.8075
+    },
+    "INPC": {
+      "lat": 40.884333,
+      "lon": 14.283583
+    },
+    "ISKIA": {
+      "lat": 40.690833,
+      "lon": 13.890833
+    },
+    "KATAR": {
+      "lat": 43.051667,
+      "lon": 12.677778
+    },
+    "KUFED": {
+      "lat": 41.146111,
+      "lon": 14.592778
+    },
+    "LAT": {
+      "lat": 41.541111,
+      "lon": 12.918056
+    },
+    "LUNAK": {
+      "lat": 41.70325,
+      "lon": 11.870475
+    },
+    "LURON": {
+      "lat": 38.858889,
+      "lon": 13.115833
+    },
+    "MALFI": {
+      "lat": 40.588889,
+      "lon": 14.619444
+    },
+    "MALOG": {
+      "lat": 40.533056,
+      "lon": 13.585
+    },
+    "MEZHO": {
+      "lat": 41.434444,
+      "lon": 14.068333
+    },
+    "MOLUX": {
+      "lat": 41.306667,
+      "lon": 14.806944
+    },
+    "MORCI": {
+      "lat": 41.110833,
+      "lon": 14.3375
+    },
+    "NEKPI": {
+      "lat": 41.333333,
+      "lon": 13.083333
+    },
+    "NERAR": {
+      "lat": 39.304167,
+      "lon": 14.266944
+    },
+    "NILTO": {
+      "lat": 40.344444,
+      "lon": 15.618611
+    },
+    "OKDEB": {
+      "lat": 41.909444,
+      "lon": 13.094722
+    },
+    "OKEFO": {
+      "lat": 40.745278,
+      "lon": 13.723889
+    },
+    "OLEVA": {
+      "lat": 40.759722,
+      "lon": 14.05
+    },
+    "OTAFI": {
+      "lat": 40.804722,
+      "lon": 14.660556
+    },
+    "OVUNE": {
+      "lat": 40.841667,
+      "lon": 13.974444
+    },
+    "PALCU": {
+      "lat": 41.216111,
+      "lon": 14.743889
+    },
+    "PAZUB": {
+      "lat": 41.423889,
+      "lon": 14.319444
+    },
+    "PEVIR": {
+      "lat": 40.281667,
+      "lon": 13.994167
+    },
+    "PNZ": {
+      "lat": 40.911806,
+      "lon": 12.957278
+    },
+    "POLIT": {
+      "lat": 40.146667,
+      "lon": 14.833333
+    },
+    "RAVUX": {
+      "lat": 42.476389,
+      "lon": 12.341111
+    },
+    "RELPU": {
+      "lat": 40.538889,
+      "lon": 13.638056
+    },
+    "RI401": {
+      "lat": 40.384375,
+      "lon": 14.540536
+    },
+    "RI402": {
+      "lat": 40.326464,
+      "lon": 14.450811
+    },
+    "RI403": {
+      "lat": 40.268728,
+      "lon": 14.361603
+    },
+    "RI404": {
+      "lat": 40.158364,
+      "lon": 14.1918
+    },
+    "RI405": {
+      "lat": 40.117008,
+      "lon": 14.529058
+    },
+    "RI406": {
+      "lat": 40.207858,
+      "lon": 14.581361
+    },
+    "RI407": {
+      "lat": 40.454539,
+      "lon": 14.309133
+    },
+    "RI501": {
+      "lat": 40.490628,
+      "lon": 14.693458
+    },
+    "RI502": {
+      "lat": 40.551925,
+      "lon": 14.797108
+    },
+    "RI601": {
+      "lat": 40.099503,
+      "lon": 14.590147
+    },
+    "RI602": {
+      "lat": 40.121178,
+      "lon": 14.30065
+    },
+    "RIFFI": {
+      "lat": 41.224444,
+      "lon": 12.532222
+    },
+    "RMC": {
+      "lat": 41.804667,
+      "lon": 12.588
+    },
+    "RN418": {
+      "lat": 40.711503,
+      "lon": 13.960114
+    },
+    "RN423": {
+      "lat": 40.663481,
+      "lon": 13.870558
+    },
+    "RN434": {
+      "lat": 40.697106,
+      "lon": 13.705297
+    },
+    "RN439": {
+      "lat": 40.745453,
+      "lon": 13.795225
+    },
+    "RN444": {
+      "lat": 40.793533,
+      "lon": 13.884836
+    },
+    "RN449": {
+      "lat": 40.864819,
+      "lon": 13.957269
+    },
+    "RN534": {
+      "lat": 40.533622,
+      "lon": 13.856781
+    },
+    "RN539": {
+      "lat": 40.58175,
+      "lon": 13.946408
+    },
+    "RN544": {
+      "lat": 40.629711,
+      "lon": 14.035914
+    },
+    "RN561": {
+      "lat": 40.78835,
+      "lon": 14.104019
+    },
+    "RN564": {
+      "lat": 40.921942,
+      "lon": 14.356194
+    },
+    "RN565": {
+      "lat": 40.925214,
+      "lon": 14.204236
+    },
+    "RN567": {
+      "lat": 40.782358,
+      "lon": 13.75275
+    },
+    "RN568": {
+      "lat": 40.6598,
+      "lon": 14.438608
+    },
+    "RN591": {
+      "lat": 41.017172,
+      "lon": 14.932417
+    },
+    "RN601": {
+      "lat": 40.858022,
+      "lon": 14.229742
+    },
+    "RN605": {
+      "lat": 40.732411,
+      "lon": 14.4318
+    },
+    "RN612": {
+      "lat": 40.931175,
+      "lon": 14.123153
+    },
+    "RN615": {
+      "lat": 41.003864,
+      "lon": 14.112722
+    },
+    "RN617": {
+      "lat": 40.502839,
+      "lon": 14.049814
+    },
+    "RN642": {
+      "lat": 40.456967,
+      "lon": 13.713731
+    },
+    "RN652": {
+      "lat": 40.606869,
+      "lon": 13.575031
+    },
+    "RN657": {
+      "lat": 40.674936,
+      "lon": 13.511792
+    },
+    "RN658": {
+      "lat": 41.006928,
+      "lon": 14.291861
+    },
+    "RN664": {
+      "lat": 41.239572,
+      "lon": 14.501558
+    },
+    "RN667": {
+      "lat": 40.921581,
+      "lon": 14.102853
+    },
+    "RN671": {
+      "lat": 41.337175,
+      "lon": 14.420781
+    },
+    "RN676": {
+      "lat": 40.8445,
+      "lon": 13.933161
+    },
+    "RN677": {
+      "lat": 40.844681,
+      "lon": 13.1519
+    },
+    "RN706": {
+      "lat": 40.818106,
+      "lon": 14.244592
+    },
+    "RN711": {
+      "lat": 40.744667,
+      "lon": 14.212114
+    },
+    "RN714": {
+      "lat": 41.013436,
+      "lon": 14.562153
+    },
+    "RN727": {
+      "lat": 41.130953,
+      "lon": 14.813503
+    },
+    "RN766": {
+      "lat": 40.692911,
+      "lon": 14.492678
+    },
+    "RN767": {
+      "lat": 40.883361,
+      "lon": 14.827694
+    },
+    "RN777": {
+      "lat": 40.992358,
+      "lon": 14.994139
+    },
+    "RN806": {
+      "lat": 41.525011,
+      "lon": 13.647667
+    },
+    "RN901": {
+      "lat": 41.542475,
+      "lon": 13.952731
+    },
+    "RN907": {
+      "lat": 40.837703,
+      "lon": 13.302128
+    },
+    "ROSAS": {
+      "lat": 38.850556,
+      "lon": 13.539444
+    },
+    "ROTUN": {
+      "lat": 40.883333,
+      "lon": 12.305556
+    },
+    "SIPRO": {
+      "lat": 41.446019,
+      "lon": 13.680528
+    },
+    "SOBRI": {
+      "lat": 39.084444,
+      "lon": 15.13
+    },
+    "SOR": {
+      "lat": 40.582444,
+      "lon": 14.335028
+    },
+    "TADIX": {
+      "lat": 38.830278,
+      "lon": 14.361111
+    },
+    "TEA": {
+      "lat": 41.296778,
+      "lon": 13.970667
+    },
+    "TIXIR": {
+      "lat": 42.255278,
+      "lon": 13.891667
+    },
+    "UCCOV": {
+      "lat": 41.172778,
+      "lon": 14.358056
+    },
+    "UKLUF": {
+      "lat": 40.615278,
+      "lon": 13.781111
+    },
+    "ULKEN": {
+      "lat": 39.615,
+      "lon": 16.039167
+    },
+    "URRUC": {
+      "lat": 40.989722,
+      "lon": 14.511389
+    },
+    "VACCE": {
+      "lat": 38.703056,
+      "lon": 15.088611
+    },
+    "VAKOR": {
+      "lat": 38.836111,
+      "lon": 14.153611
+    },
+    "VARAL": {
+      "lat": 40.014167,
+      "lon": 14.641389
+    },
+    "VELUG": {
+      "lat": 42.9075,
+      "lon": 15.4375
+    },
+    "VEXUV": {
+      "lat": 40.706111,
+      "lon": 13.299722
+    },
+    "VOLTU": {
+      "lat": 41.195,
+      "lon": 14.085278
+    },
+    "VUNHO": {
+      "lat": 40.929444,
+      "lon": 14.383056
+    },
+    "XOLTA": {
+      "lat": 42.703889,
+      "lon": 15.748333
+    }
+  },
+  "_holds": "Published holding patterns, by airport ICAO, then by fix: inbound is the inbound course in degrees magnetic (with that airport's magnetic variation), turn is left or right. A STAR to that airport whose last fix has a hold ends in it: the crew enters it (direct, offset or parallel entry as ICAO) and holds until given a heading or a direct. ATC can also send an aircraft to any hold of its airport on its route (\"hold BENTO as published\"), and a go-around with \"hold\": true holds at its route's last fix. Legs are 1 minute at or below FL140, 1.5 above. Only airports with an active runway in the simulation are used; every entry is checked. Sources: LIRI TO BE COMPLETED from the LIRI RNP STARs RWY 05 chart (HP boxes); LIRN from the Lido RNAV STARs RWY 24 chart (HP boxes); their levels and speeds are not used.",
+  "holds": {
+    "LIRI": {
+      "GIPOR": {
+        "inbound": 46,
+        "turn": "left"
+      }
+    },
+    "LIRN": {
+      "ALDAF": {
+        "inbound": 55,
+        "turn": "left"
+      },
+      "BENTO": {
+        "inbound": 235,
+        "turn": "right"
+      },
+      "OKEFO": {
+        "inbound": 53,
+        "turn": "right"
+      },
+      "OTAFI": {
+        "inbound": 234,
+        "turn": "left"
+      },
+      "PAZUB": {
+        "inbound": 109,
+        "turn": "right"
+      },
+      "SOR": {
+        "inbound": 315,
+        "turn": "left"
+      },
+      "ISKIA": {
+        "inbound": 57,
+        "turn": "right"
+      },
+      "RELPU": {
+        "inbound": 141,
+        "turn": "left"
+      }
+    }
+  }
+}
