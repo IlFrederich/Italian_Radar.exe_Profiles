@@ -1,9 +1,0 @@
-{
-  "_comment": "Director South (Frankfurt Arrival, 07R/25L): as maps/EDDF_DFFN.json, south of the line, over the 25L final.",
-  "segments": [
-    [50.03192, 8.51409, 49.89136, 8.59564],
-    [49.89136, 8.59564, 50.1352, 9.6142],
-    [50.1352, 9.6142, 50.27575, 9.53265],
-    [50.27575, 9.53265, 50.03192, 8.51409]
-  ]
-}

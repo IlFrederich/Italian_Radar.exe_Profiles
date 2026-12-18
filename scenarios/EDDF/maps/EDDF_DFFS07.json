@@ -1,9 +1,0 @@
-{
-  "_comment": "Director South (Frankfurt Arrival, 07R/25L) with runways 07 in use: as maps/EDDF_DFFN07.json, south of the line, over the 07R final.",
-  "segments": [
-    [50.04143, 8.55381, 49.90087, 8.63536],
-    [49.90087, 8.63536, 49.66957, 7.66915],
-    [49.66957, 7.66915, 49.81012, 7.5876],
-    [49.81012, 7.5876, 50.04143, 8.55381]
-  ]
-}
