@@ -780,6 +780,155 @@
               ]
             }
           ]
+        },
+        "LIRA": {
+          "contacts": "PN1",
+          "release": [
+            {
+              "runway": "15",
+              "min_nm": 5,
+              "blocked_by": [
+                "15"
+              ]
+            }
+          ],
+          "streams": [
+            {
+              "runway": "15",
+              "per_hour": 8,
+              "wake_categories": [],
+              "initial_altitude_ft": 5000,
+              "remove_above_ceiling_ft": 3000,
+              "sids": [
+                {
+                  "name": "OST7YxSOVAN6V",
+                  "exit_station": "NE1",
+                  "final_xfl": 240,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "LOMED"
+                    ],
+                    [
+                      "GAVRA"
+                    ],
+                    [
+                      "DIPVO"
+                    ]
+                  ]
+                },
+                {
+                  "name": "OST7YxGILIO6V",
+                  "exit_station": "NW1",
+                  "final_xfl": 260,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "EVROG"
+                    ],
+                    [
+                      "JESSY"
+                    ]
+                  ]
+                },
+                {
+                  "name": "OST7YxPODOX6V",
+                  "exit_station": "NW1",
+                  "final_xfl": 260,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "DOKAR"
+                    ],
+                    [
+                      "ASKAG"
+                    ]
+                  ]
+                },
+                {
+                  "name": "OST7YxTIBER6S",
+                  "exit_station": "US2",
+                  "final_xfl": 140,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "NIKOL"
+                    ],
+                    [
+                      "TORPO"
+                    ]
+                  ]
+                },
+                {
+                  "name": "OST7YxPEMAR6S",
+                  "exit_station": "US2",
+                  "final_xfl": 140,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "EKMIL"
+                    ],
+                    [
+                      "SUXUB"
+                    ]
+                  ]
+                },
+                {
+                  "name": "OST7YxESINO6V",
+                  "exit_station": "OV1",
+                  "final_xfl": 170,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "ROXAN"
+                    ],
+                    [
+                      "PIDUL"
+                    ]
+                  ]
+                },
+                {
+                  "name": "OST7YxKONUT6V",
+                  "exit_station": "OV1",
+                  "final_xfl": 240,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "TURMO"
+                    ],
+                    [
+                      "POKAV"
+                    ]
+                  ]
+                },
+                {
+                  "name": "OST7YxPEPIX6V",
+                  "exit_station": "TS1",
+                  "final_xfl": 230,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "VELEX"
+                    ],
+                    [
+                      "RONAB"
+                    ]
+                  ]
+                },
+                {
+                  "name": "OST7YxRIFFI6V",
+                  "exit_station": "TS1",
+                  "final_xfl": 170,
+                  "then_climb": true,
+                  "outbound_to": [
+                    [
+                      "DELER"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
         }
       }
     }
@@ -792,10 +941,22 @@
   "transition_level": 70,
   "transition_altitude": 6000,
   "transition_levels": [
-    { "qnh_from": 1013, "level": 70 },
-    { "qnh_from": 995, "level": 75 },
-    { "qnh_from": 977, "level": 80 },
-    { "qnh_from": 0, "level": 85 }
+    {
+      "qnh_from": 1013,
+      "level": 70
+    },
+    {
+      "qnh_from": 995,
+      "level": 75
+    },
+    {
+      "qnh_from": 977,
+      "level": 80
+    },
+    {
+      "qnh_from": 0,
+      "level": 85
+    }
   ],
   "_qnh": "Altimeter setting in hPa (fixed for now). Clear an aircraft to an altitude (below the transition level) or for the approach with the QNH (descend 6000 ft, QNH 1013 / typed Q or Q1013): without it the crew asks for it (noted in the chat as a mistake) and descends all the same, flying the altitude on 1013 until given it. They read back the QNH they were given.",
   "qnh": 1015,
@@ -2003,17 +2164,6 @@
             },
             {
               "name": "OST7ZxRIFFI6V",
-              "exit_station": "TS1",
-              "final_xfl": 170,
-              "then_climb": true,
-              "outbound_to": [
-                [
-                  "DELER"
-                ]
-              ]
-            },
-            {
-              "name": "RATIR7ZxRIFFI6U",
               "exit_station": "TS1",
               "final_xfl": 170,
               "then_climb": true,

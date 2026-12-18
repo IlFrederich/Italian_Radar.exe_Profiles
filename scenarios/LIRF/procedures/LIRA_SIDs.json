@@ -6,7 +6,9 @@
       "name": "OST7ZxTIBER6S",
       "runway": "15",
       "fixes": [
-        "RA604/A2500",
+        "LIRA15",
+        "C151",
+        "C283/RA604/A2500/210-",
         "RA507/A3500",
         "OST/A5000",
         "XIBRI",
@@ -20,7 +22,9 @@
       "name": "OST7ZxPEMAR6S",
       "runway": "15",
       "fixes": [
-        "RA604/A2500",
+        "LIRA15",
+        "C151",
+        "C283/RA604/A2500/210-",
         "RA507/A3500",
         "OST/A5000",
         "XIBRI",
@@ -34,7 +38,9 @@
       "name": "OST7ZxESINO6V",
       "runway": "15",
       "fixes": [
-        "RA604/A2500",
+        "LIRA15",
+        "C151",
+        "C283/RA604/A2500/210-",
         "RA507/A3500",
         "OST/A5000",
         "TORLI",
@@ -45,7 +51,9 @@
       "name": "OST7ZxKONUT6V",
       "runway": "15",
       "fixes": [
-        "RA604/A2500",
+        "LIRA15",
+        "C151",
+        "C283/RA604/A2500/210-",
         "RA507/A3500",
         "OST/A5000",
         "TORLI",
@@ -56,7 +64,9 @@
       "name": "OST7ZxPEPIX6V",
       "runway": "15",
       "fixes": [
-        "RA604/A2500",
+        "LIRA15",
+        "C151",
+        "C283/RA604/A2500/210-",
         "RA507/A3500",
         "OST/A5000",
         "XIBRI",
@@ -68,7 +78,9 @@
       "name": "OST7ZxRIFFI6V",
       "runway": "15",
       "fixes": [
-        "RA604/A2500",
+        "LIRA15",
+        "C151",
+        "C283/RA604/A2500/210-",
         "RA507/A3500",
         "OST/A5000",
         "XIBRI",
@@ -80,7 +92,9 @@
       "name": "OST7ZxSOVAN6V",
       "runway": "15",
       "fixes": [
-        "RA604/A2500",
+        "LIRA15",
+        "C151",
+        "C283/RA604/A2500/210-",
         "RA507/A3500",
         "OST/A5000",
         "RA531/A11000",
@@ -91,7 +105,9 @@
       "name": "OST7ZxGILIO6V",
       "runway": "15",
       "fixes": [
-        "RA604/A2500",
+        "LIRA15",
+        "C151",
+        "C283/RA604/A2500/210-",
         "RA507/A3500",
         "OST/A5000",
         "NENIG",
@@ -102,7 +118,9 @@
       "name": "OST7ZxPODOX6V",
       "runway": "15",
       "fixes": [
-        "RA604/A2500",
+        "LIRA15",
+        "C151",
+        "C283/RA604/A2500/210-",
         "RA507/A3500",
         "OST/A5000",
         "XENOL/A4000",
@@ -111,12 +129,138 @@
       ]
     },
     {
-      "name": "RATIR7ZxRIFFI6U",
+      "name": "OST7YxTIBER6S",
       "runway": "15",
       "fixes": [
-        "RA603/A2500",
-        "RATIR/A3000/210-",
+        "LIRA15",
+        "D145D/210-",
+        "R287",
+        "C307/RA508/A2500/210-",
+        "RA506/A3500",
+        "OST/A5000",
+        "XIBRI",
+        "DIBVI/A6000",
+        "RMC",
+        "GEGDU/A11000",
+        "TIBER"
+      ]
+    },
+    {
+      "name": "OST7YxPEMAR6S",
+      "runway": "15",
+      "fixes": [
+        "LIRA15",
+        "D145D/210-",
+        "R287",
+        "C307/RA508/A2500/210-",
+        "RA506/A3500",
+        "OST/A5000",
+        "XIBRI",
+        "DIBVI/A6000",
+        "RMC",
+        "RA536",
+        "PEMAR/A11000"
+      ]
+    },
+    {
+      "name": "OST7YxESINO6V",
+      "runway": "15",
+      "fixes": [
+        "LIRA15",
+        "D145D/210-",
+        "R287",
+        "C307/RA508/A2500/210-",
+        "RA506/A3500",
+        "OST/A5000",
+        "TORLI",
+        "ESINO/A10000"
+      ]
+    },
+    {
+      "name": "OST7YxKONUT6V",
+      "runway": "15",
+      "fixes": [
+        "LIRA15",
+        "D145D/210-",
+        "R287",
+        "C307/RA508/A2500/210-",
+        "RA506/A3500",
+        "OST/A5000",
+        "TORLI",
+        "KONUT/A10000"
+      ]
+    },
+    {
+      "name": "OST7YxPEPIX6V",
+      "runway": "15",
+      "fixes": [
+        "LIRA15",
+        "D145D/210-",
+        "R287",
+        "C307/RA508/A2500/210-",
+        "RA506/A3500",
+        "OST/A5000",
+        "XIBRI",
+        "ADMOP",
+        "PEPIX/A10000"
+      ]
+    },
+    {
+      "name": "OST7YxRIFFI6V",
+      "runway": "15",
+      "fixes": [
+        "LIRA15",
+        "D145D/210-",
+        "R287",
+        "C307/RA508/A2500/210-",
+        "RA506/A3500",
+        "OST/A5000",
+        "XIBRI",
+        "ELVIN",
         "RIFFI/A9000"
+      ]
+    },
+        {
+      "name": "OST7YxSOVAN6V",
+      "runway": "15",
+      "fixes": [
+        "LIRA15",
+        "D145D/210-",
+        "R287",
+        "C307/RA508/A2500/210-",
+        "RA506/A3500",
+        "OST/A5000",
+        "RA531/A11000",
+        "SOVAN"
+      ]
+    },
+    {
+      "name": "OST7YxGILIO6V",
+      "runway": "15",
+      "fixes": [
+        "LIRA15",
+        "D145D/210-",
+        "R287",
+        "C307/RA508/A2500/210-",
+        "RA506/A3500",
+        "OST/A5000",
+        "NENIG",
+        "GILIO/A10000"
+      ]
+    },
+    {
+      "name": "OST7YxPODOX6V",
+      "runway": "15",
+      "fixes": [
+        "LIRA15",
+        "D145D/210-",
+        "R287",
+        "C307/RA508/A2500/210-",
+        "RA506/A3500",
+        "OST/A5000",
+        "XENOL/A4000",
+        "GISPA/A5500",
+        "PODOX/A10000"
       ]
     }
   ]
