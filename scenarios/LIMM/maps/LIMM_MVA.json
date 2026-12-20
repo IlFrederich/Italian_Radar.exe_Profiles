@@ -1,5 +1,4 @@
 {
-  "_comment": "Line segments [lat1, lon1, lat2, lon2], decimal degrees. LIMM (Milano) MVA area outlines, from TopSkyMaps.txt MAP:LIMM MVA (LIXX package), zero-length and repeated segments left out. Altitude labels in LIMM_MVA_labels.json.",
   "segments": [
     [45.558056, 8.4675, 45.499444, 8.4625],
     [45.499444, 8.4625, 45.356667, 8.451389],

@@ -5,20 +5,15 @@
     "Runways in use: LIRN 23, LIRI 05. Transition altitude 8000 ft, transition level FL90 (FL95 to FL105 at lower QNH).",
     "Arrivals are handed over by Roma Radar NE1 above. Transfer them to Napoli Tower 118.500 or Salerno Tower 119.175; departures from both airports call US0."
   ],
-  "_comment": "Start with: radar simulation.json. Paths are relative to this file.",
   "sector": "sectors/LIRN_US.json",
-  "_pronunciations": "How this scenario's fix names are heard (speech recognition matches what it heard to the sector's fixes by their names and these spellings) and how pilots say its words. Optional; without it a fix is heard as its name.",
   "pronunciations": "pronunciations.json",
   "airline_spellings": "../../shared/airline-spellings.json",
   "said": "../../shared/said.json",
-  "_cops": "Every fix's position (shared by every simulation): the procedures, approach transitions, STAR maps and spawns name their fixes, placed by this file.",
   "cops": "procedures/LIRN_fixes.json",
-  "_procedures": "One procedures file per aerodrome (or a single file): each names its airport, and each of its STARs is flown to the active runways it names (active_runways; every one of its airport if it names none; a STAR naming no runway in use is left out), ending with that runway's approach transition.",
   "procedures": [
     "procedures/LIRN_STARs.json",
     "procedures/LIRI_RWY05_STARs.json"
   ],
-  "_active_runways": "The runways in use at each airport of the sector's aerodromes, one or more per airport (LIRF 16L and 16R), for landing or departing; the scenario's choice, not the map's (a sector file with active_runways is an error): each arrival lands on its STAR's runway and flies that runway's approach; ATC can move it to another active runway at the same airport (the tag's runway list, rwy: the route shown follows; the aircraft flies it once told \"expect ILS\"; typed EI16R moves the runway flown alone). The first is the screen's (bearing lines are magnetic there).",
   "active_runways": [
     {
       "airport": "LIRN",
@@ -165,7 +160,6 @@
         "procedures/LIRN_SIDs_05.json",
         "procedures/LIRI_SIDs.json"
       ],
-      "_departures": "Departures, by airport (one that has arrivals above too: its traffic file flies them). The sim plays the tower: a departure appears on the runway rolling and takes off, starts its SID at 400 ft, and at 1000 ft above the field the tower transfers its tag to `contacts` (the station the pilot then calls: a short name or a name only one station has; the primary if not given; the old name `station` is an error). `tower`: the short name of the airport's tower in other_stations (default: its tower). `release`: a rule per runway used, checked once, when a departure is about to appear: it waits (retrying every 15 s) while an arrival on a `blocked_by` runway (\"24\", or \"LIRF/16R\" at another airport) is nearer its threshold than `min_nm`, an arrival on a `crossing` runway nearer than `crossing_nm` (default min_nm), a departure from a `crossing` runway still rolling or lifted off less than `crossing_interval_s` ago (default 0: only while rolling; 0 to 600), or the last departure from it lifted off less than `min_interval_s` ago (default 90). A stream, or a SID entry of `sids`, may give its own `release` (the same keys, without `runway`): a SID's replaces its stream's, and a stream's the airport's for its runway; the airport's is then needed only by what has none of its own. The SID is chosen first and waits for its own rule. `streams`: `per_hour` (0 to 60, scaled by .rate), `initial_altitude_ft` (the level it climbs to, unless the SID's file or its entry in `sids` gives one; optional when every SID has its own, needed without SIDs), `sids` (picked at random; SIDs it names must exist for the runway; each is a name, or `{ \"name\": \"AGNIS8J\", \"contacts\": \"US0\", \"initial_altitude_ft\": 5000 }` for its own station to call and its own level, over `contacts` and the stream's level, and `\"next\": \"NE1\"`, `\"final_xfl\": 150` for its own next station and final level, over the stream's; the pilot's first call never names the SID; `outbound_to`: a list of routes, one picked at random per departure and flown after the SID's last fix, each a list of fixes of cops.json written as a STAR's, restrictions too: `[[\"ROXAN\"], [\"PIDUL/B17000/250-\", \"XIBRI\"]]`, an at or at-or-below level holding the climb and a speed binding until its fix is passed) or, without SIDs, an `exit` fix (runway heading, then direct to it), and `next`: the station a departure goes to once its path enters no other controller's area (its automatic nxs then; a short name or a name only one station has, not a tower; default: the first station of other_stations that is not a tower), and `final_xfl`: the flight level (190: FL190) it is handed to that station at, optional: its nxs is worked out as if it climbs to it (or to its cleared level, if higher), so it shows the split above it climbs into, not only the area of the level it is cleared to; at least that level. LIRN and LIRI: FL190, the top of US1 (a guess), so US0's departures show US1 next. A departure nobody takes on is removed at the end of its SID; one told to contact a station the sim plays, a little after.",
       "departures": {
         "LIRN": {
           "contacts": "US0",
@@ -439,7 +433,6 @@
       }
     }
   ],
-  "_transition_level": "Lowest flight level (90 = FL90) and highest altitude in feet. A level typed is read back as FL090 at or above the transition level and in feet below it; one spoken, as it was said: a flight level is flown on 1013 hPa and an altitude on the QNH, whatever the transition level (a flight level below it, or an altitude above the transition altitude, is noted in the chat as a mistake); the cleared-level list offers flight levels down to the transition level and altitudes from the transition altitude down, nothing in the transition layer between.",
   "transition_level": 90,
   "transition_altitude": 8000,
   "transition_levels": [
@@ -460,13 +453,9 @@
       "level": 105
     }
   ],
-  "_qnh": "Altimeter setting in hPa (fixed for now): one number for every airport, or one per airport with an active runway ({ \"LIRN\": 1013, \"LIRI\": 1012 }; every such airport listed). Pilots are given and read back their own airport's (an arrival's destination, a departure's origin); the HUD shows the screen's airport's. Clear an aircraft to an altitude (below the transition level) or for the approach with the QNH (descend 6000 ft, QNH 1013 / typed Q or Q1013): without it the crew asks for it (noted in the chat as a mistake) and descends all the same, flying the altitude on 1013 until given it. They read back the QNH they were given.",
   "qnh": 1015,
-  "_hmi_settings": "Optional. Values for the HMI pack's scripts, read with radar.setting(\"name\") (docs/hmi-packs.md); the game itself never reads them, and a pack that does not know a key leaves it alone. Keys starting with _ are notes.",
   "hmi_settings": {
-    "_stca": "The Italian pack's STCA (hmi/Italian/scripts/stca.luau): regions, each a shape (circle or square by its centre [lat, lon], any or all of shapes; none: everywhere), a floor and a ceiling (flight levels, the ceiling out) and its descriptor; a flight is in the first region listed it is in, and one in no region (below FL30) is in no pair. Roma ACC's: region 0, where the 3 NM minimum applies (a 60 NM circle around the OST VOR, below FL195), descriptor 1; then Milano's 5 NM descriptors by level band everywhere (Roma's own are not known yet).",
     "stca": {
-      "_descriptors": "The look-ahead (seconds) and the protection limits of each descriptor: vertical_ft (VerSepConv) and lateral_nm (PlaSepConv) while the two tracks close, vertical_div_ft (VerSepDiv) and lateral_div_nm (PlaSepDiv) while they draw apart. ENAV's descriptors 1 to 4. RVSM is not modelled (every aircraft is RVSM approved): descriptor 3's 800 ft stands for all.",
       "descriptors": {
         "1": {
           "look_ahead_s": 70,
@@ -532,10 +521,6 @@
       ]
     }
   },
-  "_ssr_codes": "Optional. The SSR codes aircraft are given when they appear, each unique among those present: octal ranges or single codes ([\"1201-1277\", \"4301-4377\"]), never 7500, 7600, 7700, 7000 or 2000. Left out: 2001-2777. Only shown (there is no squawk instruction); fewer than 50 codes is a warning: with more aircraft than codes, the oldest aircraft's code is given again.",
-  "_stca": "Optional. The STCA (short-term conflict alert) worked out after each radar sweep from the tracks flown straight ahead: a pair closer than lateral_nm (default 5) and vertical_ft (default 1000) at once, now or within look_ahead_s (default 120); while the two draw apart, lateral_div_nm and vertical_div_ft instead when given. Every pair goes to the HMI pack's scripts, which choose what to show; the game draws nothing. enabled: false turns it off.",
-  "_stations": "The stations players hold (the splits), the primary first: arrivals call it unless their spawn names another station. Alone you hold them all; in a multiplayer session (--host / --join) each player logs in as one and may take others (.st), and a station nobody else holds is the primary holder's. Each has a name (what pilots call: every word needs phonemes), an optional frequency (read back after contact, e.g. \"127.350\") and short, how tags show it as the next sector (nxs, up to 6 characters): what tags, menus and multiplayer (--station, .st) know it by. Short names are unique across stations and other_stations; names may repeat (two sectors pilots both call \"Roma Radar\", told apart by their short names and frequencies).",
-  "_area": "Optional split boundary: one or more volumes, each a lines map file of the split's outline (segments of [lat1, lon1, lat2, lon2] joined end to end into closed shapes; relative to this file) with a floor and a ceiling in feet. The floor is part of the volume, the ceiling is not. With areas, a tag's nxs (unless noted by hand) is the first other station whose volume the aircraft's path enters, along the route the system shows (never its heading: a DCT picked in the tag changes it, a vector does not) and to its cleared level; when it enters none, its airport's tower. Where volumes of two stations overlap, the smaller volume (ground area times level band) is its station's there, the one listed first if equal: a box carved out of a bigger split is the box's. To see a split's outline, list its file as a lines map in the sector file.",
   "stations": [
     {
       "name": "Roma Radar",
@@ -563,7 +548,6 @@
       ]
     }
   ],
-  "_other_stations": "Stations the sim plays itself: a tag can be transferred to any station of either list (click the callsign, Transfer), and one transferred here assumes the tag when the pilot is told to contact it (until then the nxs of the controller who transferred it shows its frequency). Fields as in stations; tower: the airport (ICAO) whose tower it is, one tower per airport with an active runway: arrivals to that airport cleared for the approach are sent there next (their automatic nxs), and contact there gets the landing clearance.",
   "other_stations": [
     {
       "name": "Napoli Tower",
@@ -593,12 +577,6 @@
       "frequency": "128.300"
     }
   ],
-  "_arrivals": "By destination airport (ICAO, one with an active runway): traffic, the file its aircraft are drawn from (callsigns and types, relative to this file; airports may share one, and a callsign in two files must have the same type), and arrivals, a list per STAR leading there: runway, the active runway it lands on (needed only when the STAR leads to several, e.g. LIRF 16L and 16R; ATC changes it in the tag's runway list, flown once told \"expect ILS\"), transition, the approach transition its STAR ends with, by name (its first fix, e.g. \"SUVOK\"; one of the runway's approaches' in the aerodrome file): the STAR's waypoints from that fix on are dropped and the transition's flown, also to another runway it is moved to (that runway's transition of the same name); if not given, the first transition whose first fix the STAR passes, else the STAR as published; one transition per STAR, per_hour arrivals (0: none for now), at altitude (ft). spawns: where they appear, one picked at random each time: fix is any fix of cops.json (add one there to appear off the STAR), inbound the STAR fix they head for first (the STAR's first fix if not given), station the one they call first (of stations, by its short name, or by its name when no other station has it; the primary if not given). They are transferred to it (and call it) a random distance between min_nm and max_nm before reaching the inbound fix (straight away when they appear closer than that); when fix and inbound are the same, after flying that distance along the STAR. Until then they are on another frequency and do not answer. e.g. { \"fix\": \"ALAXI\", \"min_nm\": 5, \"max_nm\": 10, \"station\": \"Napoli Radar\" }. expect: true if the crews were already told to expect the approach before reaching you; false and you must tell them (EI / expect ILS approach, ER / expect RNP approach) before clearing them, or they answer that they were not told to expect an approach.",
-  "_from": "Per arrival, optional: the station the sim plays (other_stations, by its short name) that has the tag of a new arrival. Until the arrival reaches its transfer point (min_nm to max_nm) the tag is that station's, locked (nobody can assume it), with the spawn's station as its next sector (shown in the inbound colour to whoever holds it); then that station transfers the tag to the spawn's station and the pilot calls it a few seconds later. Without from, the tag is simply incoming to the spawn's station.",
-  "_first_call": "Per arrival, optional: how its pilots first call. callsign_only: true makes the first call the callsign alone (the controller then asks for the rest); default false. star_name: false leaves the STAR's name out of the first call (\"ITY1232, FL120, expecting ILS runway 24\"); default true. Both apply to a first call made straight away and to the call after the centre's transfer.",
-  "_descending_to": "Per arrival, optional: descending_to: true makes its aircraft appear higher, descending to its altitude, so as to be 0 to descending_to_ft feet above it when they are transferred (the centre's transfer, or the first call); the crew keeps descending to it after. descending_to_ft: 100 to 10000, default 1000, only with descending_to. Default false: level at its altitude from the start.",
-  "_wake_categories": "In every arrival (per STAR) and departure stream, and optionally a SID object of a stream: the wake categories (L, M, H, J; the aircraft type's) that may spawn there, e.g. [\"M\", \"H\"]. Empty: no filter. A SID's own list, if not empty, replaces its stream's. A list that leaves no aircraft of the traffic file is a start-up error.",
-  "_flight_plans": "Optional, shown only (the HMI pack's ADEP, ADES and RFL); nothing flies differently. An arrival (per STAR) may give origins (ICAO codes, one picked at random: its ADEP) and rfl ([300, 380]: a flight level picked between the two, a multiple of 10); a departure stream destinations (its ADES) and rfl. The scenario's own airport is always the other end. Left out: ADEP (or ADES) and RFL empty.",
   "arrivals": {
     "LIRN": {
       "traffic": "traffic/traffic_LIRN.json",
@@ -843,12 +821,10 @@
       ]
     }
   },
-  "_sids": "SID files, one per aerodrome (or one file alone): the SIDs from the active runways, imported from a EuroScope sector file by tools/import_ese_sids.py (the import has fixes only; a fix can carry restrictions written as a STAR's, \"SOSAK/B3000\" (at or below) or \"SOSAK/B3000/220-\" (and 220 kt or less): an at or at-or-below level holds the climb until the fix is passed; the departure stream or its `sids` entry gives the level). A SID is flown only if a departure stream below lists it.",
   "sids": [
     "procedures/LIRN_SIDs.json",
     "procedures/LIRI_SIDs.json"
   ],
-  "_departures": "Departures, by airport (one that has arrivals above too: its traffic file flies them). The sim plays the tower: a departure appears on the runway rolling and takes off, starts its SID at 400 ft, and at 1000 ft above the field the tower transfers its tag to `contacts` (the station the pilot then calls: a short name or a name only one station has; the primary if not given; the old name `station` is an error). `tower`: the short name of the airport's tower in other_stations (default: its tower). `release`: a rule per runway used, checked once, when a departure is about to appear: it waits (retrying every 15 s) while an arrival on a `blocked_by` runway (\"24\", or \"LIRF/16R\" at another airport) is nearer its threshold than `min_nm`, an arrival on a `crossing` runway nearer than `crossing_nm` (default min_nm), a departure from a `crossing` runway still rolling or lifted off less than `crossing_interval_s` ago (default 0: only while rolling; 0 to 600), or the last departure from it lifted off less than `min_interval_s` ago (default 90). A stream, or a SID entry of `sids`, may give its own `release` (the same keys, without `runway`): a SID's replaces its stream's, and a stream's the airport's for its runway; the airport's is then needed only by what has none of its own. The SID is chosen first and waits for its own rule. `streams`: `per_hour` (0 to 60, scaled by .rate), `initial_altitude_ft` (the level it climbs to, unless the SID's file or its entry in `sids` gives one; optional when every SID has its own, needed without SIDs), `sids` (picked at random; SIDs it names must exist for the runway; each is a name, or `{ \"name\": \"AGNIS8J\", \"contacts\": \"US0\", \"initial_altitude_ft\": 5000 }` for its own station to call and its own level, over `contacts` and the stream's level, and `\"next\": \"NE1\"`, `\"final_xfl\": 150` for its own next station and final level, over the stream's; the pilot's first call never names the SID; `outbound_to`: a list of routes, one picked at random per departure and flown after the SID's last fix, each a list of fixes of cops.json written as a STAR's, restrictions too: `[[\"ROXAN\"], [\"PIDUL/B17000/250-\", \"XIBRI\"]]`, an at or at-or-below level holding the climb and a speed binding until its fix is passed) or, without SIDs, an `exit` fix (runway heading, then direct to it), and `next`: the station a departure goes to once its path enters no other controller's area (its automatic nxs then; a short name or a name only one station has, not a tower; default: the first station of other_stations that is not a tower), and `final_xfl`: the flight level (190: FL190) it is handed to that station at, optional: its nxs is worked out as if it climbs to it (or to its cleared level, if higher), so it shows the split above it climbs into, not only the area of the level it is cleared to; at least that level. LIRN and LIRI: FL190, the top of US1 (a guess), so US0's departures show US1 next. A departure nobody takes on is removed at the end of its SID; one told to contact a station the sim plays, a little after.",
   "departures": {
     "LIRN": {
       "contacts": "US0",
@@ -1120,7 +1096,6 @@
       ]
     }
   },
-  "_voices": "Pilot voices: each new aircraft gets a random one, a different one while any are free. Kokoro-82M (hexgrad, Apache 2.0) in voices/kokoro, next to the exe (or in the project folder for a dev build): a name is one of its English voices, voices/<name>.bin; af_ and am_ are American (female, male), bf_ and bm_ British. Leave out any you do not like: af_nicole whispers, so it is not listed. Kokoro grades its voices (VOICES.md on its model page): best af_heart, af_bella, then bf_emma, af_nicole; am_adam, am_santa, af_jessica, af_river, bf_alice, bf_lily, bm_daniel, bm_lewis and most other am_ voices are graded D or lower.",
   "voices": [
     "af_alloy",
     "af_aoede",

@@ -1,5 +1,4 @@
 {
-  "_comment": "LIEO (Olbia) MVA altitude labels from the LIEO MRVA LABELs of the LIXX-Italy .ese [FREETEXT] (hundreds of feet, as written there: 65 is 6500 ft).",
   "labels": [
     {"text": "6", "lat": 40.926905, "lon": 8.075397},
     {"text": "6", "lat": 41.096485, "lon": 8.581701},

@@ -1,0 +1,218 @@
+{
+    "_min_zoom_off": {
+        "fixes": 40,
+        "lines": 96
+    },
+    "lines": [
+        [
+            "ALAXI",
+            "PEMAR",
+            "RA404",
+            "RA406",
+            "RA407",
+            "LOCRI"
+        ],
+        [
+            "ALAXI",
+            "RA413",
+            "RA414",
+            "RMC",
+            "RA407",
+            "LOCRI"
+        ],
+        [
+            "ELKAP",
+            "BIBEK",
+            "RA421",
+            "TIBER",
+            "RA406",
+            "RA407",
+            "LOCRI"
+        ],
+        [
+            "ELKAP",
+            "BIBEK",
+            "RA411",
+            "CMP",
+            "RA407",
+            "LOCRI"
+        ],
+        [
+            "ESINO",
+            "TORLI",
+            "OST",
+            "RA417",
+            "RA404",
+            "RA406",
+            "RA407",
+            "LOCRI"
+        ],
+        [
+            "ESINO",
+            "TORLI",
+            "OST",
+            "RA409",
+            "RA408",
+            "RA407",
+            "LOCRI"
+        ],
+        [
+            "GITOD",
+            "RA421",
+            "TIBER",
+            "RA406",
+            "RA407",
+            "LOCRI"
+        ],
+        [
+            "LAT",
+            "RA417",
+            "RA404",
+            "RA406",
+            "RA407",
+            "LOCRI"
+        ],
+        [
+            "MOPUV",
+            "DESUK",
+            "PEMAR",
+            "RA404",
+            "RA406",
+            "RA407",
+            "LOCRI"
+        ],
+        [
+            "VALMA",
+            "LUNAK",
+            "OST",
+            "RA417",
+            "RA404",
+            "RA406",
+            "RA407",
+            "LOCRI"
+        ],
+        [
+            "VALMA",
+            "LUNAK",
+            "OST",
+            "RA409",
+            "RA408",
+            "RA407",
+            "LOCRI"
+        ]
+    ],
+    "fixes": {
+        "ALAXI": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "PEMAR": {
+            "symbol": "square",
+            "text": true
+        },
+        "RA404": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RA406": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RA407": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "LOCRI": {
+            "symbol": "square",
+            "text": true
+        },
+        "RA413": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RA414": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RMC": {
+            "symbol": "square",
+            "text": true
+        },
+        "ELKAP": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "BIBEK": {
+            "symbol": "square",
+            "text": true
+        },
+        "RA421": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "TIBER": {
+            "symbol": "square",
+            "text": true
+        },
+        "RA411": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "CMP": {
+            "symbol": "square",
+            "text": true
+        },
+        "ESINO": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "TORLI": {
+            "symbol": "square",
+            "text": true
+        },
+        "OST": {
+            "symbol": "square",
+            "text": true
+        },
+        "RA417": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RA409": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RA408": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "GITOD": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "LAT": {
+            "symbol": "vor_dme",
+            "text": true
+        },
+        "RA416": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "MOPUV": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "DESUK": {
+            "symbol": "square",
+            "text": true
+        },
+        "VALMA": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "LUNAK": {
+            "symbol": "square",
+            "text": true
+        }
+    }
+}

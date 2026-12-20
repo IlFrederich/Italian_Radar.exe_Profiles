@@ -1,5 +1,4 @@
 {
- "_comment": "Ronchi APP (LIPQ_CE0_APP, sector CE0 = LIMM·LIPP-CE0·000·135) outer perimeter, taken from the sector outline of the LIXX-Italy 2610 .ese (sector border 414,138,415-423,389,394,393). Vertical limits: floor 0 ft to ceiling 13500 ft. Segments [lat1, lon1, lat2, lon2], decimal degrees.",
  "segments": [
   [45.377778, 13.116667, 45.470556, 12.833333],
   [45.470556, 12.833333, 45.611667, 12.833333],

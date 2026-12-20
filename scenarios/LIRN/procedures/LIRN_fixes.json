@@ -1,5 +1,4 @@
 {
-  "_note": "Every fix of this scenario, by name: its position in decimal degrees (WGS84), or, for a radial / DME point the charts name, its navaid (a fix here with lat and lon), radial (magnetic) and distance in NM: \"D200P\": {\"navaid\": \"PNZ\", \"radial\": 200, \"dme\": 16}. Such a fix is flown, drawn and read back by its name, and /ARC in a route can end at it as at PNZ200016. Named by simulation.json's cops; the procedures files, holds, approach transitions, STAR maps, NODE maps (FIX points) and spawns take their fixes from here. A fix the scenario does not use is fine. The SIDs' fixes are from the LIXX-Italy EuroScope sector file (licence unknown).",
   "fixes": {
     "ACCOT": {
       "lat": 40.6775,
@@ -564,7 +563,6 @@
       "lon": 15.748333
     }
   },
-  "_holds": "Published holding patterns, by airport ICAO, then by fix: inbound is the inbound course in degrees magnetic (with that airport's magnetic variation), turn is left or right. A STAR to that airport whose last fix has a hold ends in it: the crew enters it (direct, offset or parallel entry as ICAO) and holds until given a heading or a direct. ATC can also send an aircraft to any hold of its airport on its route (\"hold BENTO as published\"), and a go-around with \"hold\": true holds at its route's last fix. Legs are 1 minute at or below FL140, 1.5 above. Only airports with an active runway in the simulation are used; every entry is checked. Sources: LIRI TO BE COMPLETED from the LIRI RNP STARs RWY 05 chart (HP boxes); LIRN from the Lido RNAV STARs RWY 24 chart (HP boxes); their levels and speeds are not used.",
   "holds": {
     "LIRI": {
       "GIPOR": {

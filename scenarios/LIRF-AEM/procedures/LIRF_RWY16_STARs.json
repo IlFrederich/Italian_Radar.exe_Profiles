@@ -1,5 +1,4 @@
 {
-    "_comment": "DRAFT. LIRF RNAV STARs for runways 16L and 16R (one per name, flown to both: each ends at its approach transition, SUVOK or EXAMA, where the runway's transition in aerodromes/LIRF.json takes over) from the LIXX-Italy 2610 EuroScope .ese (STAR:LIRF lines), fixes (now in cops.json) from its .sct; the MM16L/MM16R threshold points dropped. EuroScope has no level or speed restrictions: the only ones here are the entry-fix levels on TopSky's LIRF STAR map (RITEB FL150, GILIO at or below FL170, ELKAP FL190-FL230, XIBIL at or above FL250, VALMA FL180, ESINO FL180, RMC FL100). The rest (trombone RF4xx levels and speeds) must come from the AIP STAR RWY 16L/R chart. Holds are not in the EuroScope files. Where EuroScope had a STAR differ before the transition between 16L and 16R (RMC and OGTOM restrictions on LAT3A/B/E, MOPUV3A/4B; BITNI on VALMA4B), the 16L version is kept.",
     "airport": "LIRF",
     "stars": [
         {

@@ -1,5 +1,4 @@
 {
-  "_comment": "Line segments [lat1, lon1, lat2, lon2], decimal degrees. LIEO (Olbia) MVA area outlines, from the LIEO MRVA group of the LIXX-Italy .sct [GEO], zero-length and repeated segments left out. Altitude labels in LIEO_MVA_labels.json.",
   "segments": [
     [41.082778, 8.456667, 40.969167, 8.209722],
     [40.969167, 8.209722, 40.608056, 8.0],

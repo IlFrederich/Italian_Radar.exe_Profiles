@@ -1,5 +1,4 @@
 {
- "_comment": "LIEO (Olbia) MVA outer perimeter, taken from the outer boundary of the LIEO MRVA area outlines in LIEO_MVA.json (internal MVA area borders left out). Segments [lat1, lon1, lat2, lon2], decimal degrees.",
  "segments": [
   [40.333333, 8.633333, 40.216667, 8.416667],
   [40.216667, 8.416667, 40.35, 8.266667],

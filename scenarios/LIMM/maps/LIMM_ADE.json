@@ -1,5 +1,4 @@
 {
- "_comment": "Milano APP merged ADE: outer perimeter only (shared internal borders removed) of the union of LIMM-ADE1 + LIMM-ADE2 + LIMM-ADE3 + LIMM-ADE4, derived from the sector outlines of the LIXX-Italy 2610 .ese. Vertical limits are not unified: the merged sectors span floor 0 ft to ceiling 19500 ft. Segments [lat1, lon1, lat2, lon2], decimal degrees.",
  "segments": [
   [44.733542, 10.014658, 44.921389, 10.324722],
   [44.921389, 10.324722, 45.563294, 10.358201],

@@ -1,5 +1,4 @@
 {
-    "_comment": "LIEO RNAV STARs RWY 23 (display only), same structure as LIRF_STARS_16: entry fixes as triangles, EO fixes as diamonds, other fixes as squares. Skipped STARs: MINKA4M. A fix is drawn where cops.json places it: each must be in it.",
     "_min_zoom_off": {
         "fixes": 40,
         "lines": 96

@@ -1,6 +1,4 @@
 {
-  "_comment": "STARs aircraft can fly. route: fixes in order, each optionally with restrictions after a slash: FIX/A12000 (at or above), FIX/B6000 (at or below), FIX/5000 (at; FL120 also works), and speeds in kt: FIX/250- (at or below), FIX/210+ (at or above), FIX/230 (at), FIX/210+/250- (a window); combine them as ALAXI/A12000/250-. A fix may be a radial / DME point, ARINC 424's way (PNZ270015: PNZ radial 270 magnetic, 15 NM), and /ARC on one makes the leg to it a DME arc around its navaid from the fix before (the shorter way; /ARCL, /ARCR to turn left or right): PNZ180015/ARC/A6000. Fix positions are in cops.json.",
-"_airport": "The aerodrome (ICAO) these STARs lead to; a STAR's runway (one, or a list) names the runways it is flown to, every runway of the aerodrome if not given; only active runways (simulation.json's active_runways) are flown to. Each STAR is listed once: flown to a runway, it ends with that runway's approach transition (the aerodrome file's), its waypoints from the transition's first fix on dropped.",
   "airport": "LIRN",
 "stars": [
   {"name": "ALAXI2A", "runway": "23", "route": ["ALAXI", "RN901/A13000", "PAZUB/A13000/B17000", "RN671/A11000/220-", "RN664/A11000", "UCCOV/A10000", "ALDAF/A8000/B11000", "KUFED/A7000", "PALCU/A7000/210-", "RN727/A7000", "BENTO/A7000/200-", "RN714", "URRUC", "CI24Z", "FI24Z"]},

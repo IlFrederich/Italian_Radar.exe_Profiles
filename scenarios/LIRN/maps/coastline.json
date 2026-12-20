@@ -1,5 +1,4 @@
 {
-  "_comment": "Line segments [lat1, lon1, lat2, lon2], decimal degrees. From TopSkyMaps.txt MAP:COASTLINE / BORDER.",
   "segments": [
     [43.78419, 7.52997, 43.78424, 7.53169],
     [43.78424, 7.53169, 43.78321, 7.53524],

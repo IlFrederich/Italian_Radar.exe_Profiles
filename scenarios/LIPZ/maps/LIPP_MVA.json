@@ -1,5 +1,4 @@
 {
-  "_comment": "Line segments [lat1, lon1, lat2, lon2], decimal degrees. LIPP MRVA area outlines, from LIXX-Italy .sct file, [REGIONS] section, LIPP MRVA (COLOR_MRVA1). Altitude labels not included.",
   "segments": [
     [
       45.58722,
