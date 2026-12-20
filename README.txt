@@ -11,7 +11,7 @@ Singleplayer only
 And more to come
 
 Installation
-Install "Radar-exe.Italian.Sceneries.rar" and extract it in C:\Users\user\AppData\Local\Radar 
+Install "Radar-exe.Italian.Sceneries.rar" and extract it in C:\Users\user\AppData\Local\Radar\data
 Enjoy the game
 
 Credit: @IlFrederich and @AmazinAmazon
