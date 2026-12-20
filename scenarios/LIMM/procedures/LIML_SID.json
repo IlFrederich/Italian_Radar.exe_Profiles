@@ -1,5 +1,4 @@
 {
-  "_note": "LIML SIDs from runway 35, each with its transition (PEPAG1A has none), from the LIXX-Italy EuroScope sector file (package 261101). Fixes only, as the .ese has them: no levels or speeds; a fix can carry restrictions written as a STAR's, \"SOSAK/B3000\" (at or below) or \"SOSAK/B3000/220-\" (and 220 kt or less): an at or at-or-below level holds the climb until the fix is passed; the departure stream or its `sids` entry gives the level. Community data of unknown licence: replace from the AIP before a sale (docs/before-a-sale.md). simulation.json's `sids` lists the files and a `departures` stream lists the SIDs it flies.",
   "airport": "LIML",
   "sids": [
     {

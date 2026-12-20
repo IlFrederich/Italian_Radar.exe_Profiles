@@ -1,5 +1,4 @@
 {
- "_comment": "Venezia APP (LIPZ_SE0_APP, sector SE0 = LIMM·LIPP-SE0·000·135) outer perimeter, taken from the sector outline of the LIXX-Italy 2610 .ese (sector border 424,425,135,136,137,414,393,410,409,411,412,426,427). Vertical limits: floor 0 ft to ceiling 13500 ft. Segments [lat1, lon1, lat2, lon2], decimal degrees.",
  "segments": [
   [44.860203, 12.396631, 44.848015, 11.963896],
   [44.848015, 11.963896, 44.909722, 11.866389],

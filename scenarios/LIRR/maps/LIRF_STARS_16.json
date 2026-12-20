@@ -1,0 +1,338 @@
+{
+    "_min_zoom_off": {
+        "fixes": 40,
+        "lines": 96
+    },
+    "lines": [
+        [
+            "ELKAP",
+            "BIBEK",
+            "GOPOL",
+            "GIXOM",
+            "USIRU",
+            "GIPAP",
+            "RF422",
+            "RF423",
+            "RF424",
+            "RF426",
+            "RF427",
+            "RF428",
+            "SUVOK",
+            "MAVEN"
+        ],
+        [
+            "ESINO",
+            "LUNAK",
+            "BITNI",
+            "GIPAP",
+            "RF422",
+            "RF423",
+            "RF424",
+            "RF426",
+            "RF427",
+            "RF428",
+            "SUVOK",
+            "MAVEN"
+        ],
+        [
+            "GILIO",
+            "BIBEK",
+            "GOPOL",
+            "GIXOM",
+            "USIRU",
+            "GIPAP",
+            "RF422",
+            "RF423",
+            "RF424",
+            "RF426",
+            "RF427",
+            "RF428",
+            "SUVOK",
+            "MAVEN"
+        ],
+        [
+            "LAT",
+            "RF414",
+            "RMC",
+            "TUVEL",
+            "URUXO",
+            "VAKAB",
+            "RF442",
+            "RF443",
+            "RF444",
+            "RF446",
+            "RF447",
+            "RF448",
+            "EXAMA",
+            "IRBES"
+        ],
+        [
+            "MOPUV",
+            "DESUK",
+            "RF412",
+            "RMC",
+            "TUVEL",
+            "URUXO",
+            "VAKAB",
+            "RF442",
+            "RF443",
+            "RF444",
+            "RF446",
+            "RF447",
+            "RF448",
+            "EXAMA",
+            "IRBES"
+        ],
+        [
+            "RITEB",
+            "RAVUX",
+            "LIGBU",
+            "ESALU",
+            "VAKAB",
+            "RF442",
+            "RF443",
+            "RF444",
+            "RF446",
+            "RF447",
+            "RF448",
+            "EXAMA",
+            "IRBES"
+        ],
+        [
+            "VALMA",
+            "LUNAK",
+            "BITNI",
+            "GIPAP",
+            "RF422",
+            "RF423",
+            "RF424",
+            "RF426",
+            "RF427",
+            "RF428",
+            "SUVOK",
+            "MAVEN"
+        ],
+        [
+            "XIBIL",
+            "IPLEK",
+            "GOPOL",
+            "GIXOM",
+            "USIRU",
+            "GIPAP",
+            "RF422",
+            "RF423",
+            "RF424",
+            "RF426",
+            "RF427",
+            "RF428",
+            "SUVOK",
+            "MAVEN"
+        ],
+        [
+            "RIFFI",
+            "ELVIN",
+            "BITNI",
+            "LEDSA",
+            "GIPAP"
+        ],
+        [
+            "EXAMA",
+            "MAVEN",
+            "OXERU"
+        ]
+    ],
+    "fixes": {
+        "RIFFI": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "ELVIN": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "LEDSA": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "ELKAP": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "BIBEK": {
+            "symbol": "square",
+            "text": true
+        },
+        "GOPOL": {
+            "symbol": "square",
+            "text": true
+        },
+        "GIXOM": {
+            "symbol": "square",
+            "text": true
+        },
+        "USIRU": {
+            "symbol": "square",
+            "text": true
+        },
+        "GIPAP": {
+            "symbol": "square",
+            "text": true
+        },
+        "RF422": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RF423": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RF424": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RF426": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RF427": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RF428": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "SUVOK": {
+            "symbol": "square",
+            "text": true
+        },
+        "MAVEN": {
+            "symbol": "square",
+            "text": true
+        },
+        "OXERU": {
+            "symbol": "square",
+            "text": true
+        },
+        "RAVUX": {
+            "symbol": "square",
+            "text": true
+        },
+        "LIGBU": {
+            "symbol": "square",
+            "text": true
+        },
+        "ESALU": {
+            "symbol": "square",
+            "text": true
+        },
+        "VAKAB": {
+            "symbol": "square",
+            "text": true
+        },
+        "RF442": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RF443": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RF444": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RF446": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RF447": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RF448": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "EXAMA": {
+            "symbol": "square",
+            "text": true
+        },
+        "IRBES": {
+            "symbol": "square",
+            "text": true
+        },
+        "ESINO": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "LUNAK": {
+            "symbol": "square",
+            "text": true
+        },
+        "BITNI": {
+            "symbol": "square",
+            "text": true
+        },
+        "TUVEL": {
+            "symbol": "square",
+            "text": true
+        },
+        "GILIO": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "LAT": {
+            "symbol": "vor_dme",
+            "text": true
+        },
+        "RF414": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RMC": {
+            "symbol": "vor_dme",
+            "text": true
+        },
+        "URUXO": {
+            "symbol": "square",
+            "text": true
+        },
+        "MOPUV": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "DESUK": {
+            "symbol": "square",
+            "text": true
+        },
+        "RF412": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RF401": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RF431": {
+            "symbol": "diamond",
+            "text": true
+        },
+        "RITEB": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "IPLEK": {
+            "symbol": "square",
+            "text": true
+        },
+        "VALMA": {
+            "symbol": "triangle",
+            "text": true
+        },
+        "XIBIL": {
+            "symbol": "triangle",
+            "text": true
+        }
+    }
+}

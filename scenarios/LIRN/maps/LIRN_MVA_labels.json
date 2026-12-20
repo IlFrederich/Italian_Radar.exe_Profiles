@@ -1,5 +1,4 @@
 {
-  "_comment": "LIRN MVA altitude labels from TopSkyMaps.txt (units as written there). Drawn by the MVALABELS map (kind text) of LIRN_US.",
   "labels": [
     {"text": "6", "lat": 40.28248, "lon": 14.06731},
     {"text": "TL", "lat": 40.33972, "lon": 14.83045},

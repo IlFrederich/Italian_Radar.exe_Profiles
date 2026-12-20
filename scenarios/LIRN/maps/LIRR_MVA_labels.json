@@ -1,5 +1,4 @@
 {
-  "_comment": "LIRR MVA altitude labels from TopSkyMaps.txt (units as written there). Not loaded by the sim yet.",
   "labels": [
     {"text": "110", "lat": 42.5505, "lon": 10.22136},
     {"text": "110", "lat": 43.38634, "lon": 11.91198},

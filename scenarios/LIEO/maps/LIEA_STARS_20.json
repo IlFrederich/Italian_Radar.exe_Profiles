@@ -1,5 +1,4 @@
 {
-    "_comment": "LIEA RNAV STARs RWY 20 (display only), same structure as LIRF_STARS_16: all fixes as triangles. Skipped STARs: none. A fix is drawn where cops.json places it: each must be in it.",
     "_min_zoom_off": {
         "fixes": 40,
         "lines": 96

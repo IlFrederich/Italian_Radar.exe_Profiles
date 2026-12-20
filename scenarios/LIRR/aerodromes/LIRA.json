@@ -1,0 +1,45 @@
+{
+  "icao": "LIRA",
+  "name": "Roma Ciampino",
+  "elevation_ft": 427,
+  "magnetic_variation": 3.5,
+  "runways": [
+    {
+      "ends": [
+        {
+          "name": "15",
+          "lat": 41.8081,
+          "lon": 12.5888,
+          "approaches": [
+            {
+              "type": "ILS",
+              "letter": "Z",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 3000,
+              "transitions": [
+                ["LOCRI/A3000/210-", "FI15"]
+              ],
+              "go_around": {"station": "AET", "altitude_ft": 3000, "route": ["C217/D217R", "RATIR/A3000/185-"], "hold": true}
+            },
+            {
+              "type": "ILS",
+              "letter": "Y",
+              "glide_slope_deg": 3.0,
+              "intercept_altitude_ft": 3000,
+              "transitions": [
+                ["LOCRI/A3000/210-", "FI15"]
+              ],
+              "go_around": {"station": "AET", "altitude_ft": 5000, "route": ["LIRA15", "R270", "C314/D172C/A3000", "D172M/A5000/B5000", "CMP/A5000"], "hold": true}
+            }
+          ]
+        },
+        {
+          "name": "33",
+          "lat": 41.7904,
+          "lon": 12.6010,
+          "approaches": []
+        }
+      ]
+    }
+  ]
+}

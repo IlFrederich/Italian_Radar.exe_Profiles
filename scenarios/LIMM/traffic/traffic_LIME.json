@@ -1,263 +1,218 @@
 {
-  "_route_nm": "_route_nm: each entry's route_nm is the flight's length in NM, whichever way it flies: the great-circle distance between its _from airport and this file's airport, plus 8 % for airways, SIDs and STARs, rounded to 10 NM; a _from ending (estimate) is a guess from the callsign. docs/route-lengths.md lists them.",
-  "_comment": "Callsigns and aircraft types the simulation draws arrivals from. Each type must be one of the game's aircraft types, which sets how it flies. _from is only a note: where the flight comes from. Airlines that serve Milano Bergamo / Orio al Serio (LIME; major Ryanair hub, DHL cargo base, Wizz Air and others); flight numbers are examples in each airline's style, not a timetable.",
   "aircraft": [
     {
       "callsign": "RYR8001",
       "type": "B738",
-      "_from": "London Stansted",
       "route_nm": 570
     },
     {
       "callsign": "RYR4582",
       "type": "B38M",
-      "_from": "Dublin",
       "route_nm": 840
     },
     {
       "callsign": "RYR5201",
       "type": "B738",
-      "_from": "Barcelona El Prat",
       "route_nm": 460
     },
     {
       "callsign": "RYR3012",
       "type": "B738",
-      "_from": "Catania",
       "route_nm": 590
     },
     {
       "callsign": "RYR1104",
       "type": "B38M",
-      "_from": "Palermo",
       "route_nm": 510
     },
     {
       "callsign": "RYR6924",
       "type": "B738",
-      "_from": "Bari",
       "route_nm": 440
     },
     {
       "callsign": "RYR8815",
       "type": "B738",
-      "_from": "Cagliari",
       "route_nm": 420
     },
     {
       "callsign": "RYR2471",
       "type": "B38M",
-      "_from": "Brindisi",
       "route_nm": 510
     },
     {
       "callsign": "RYR9023",
       "type": "B738",
-      "_from": "Lamezia Terme",
       "route_nm": 540
     },
     {
       "callsign": "RYR4108",
       "type": "B738",
-      "_from": "Madrid",
       "route_nm": 710
     },
     {
       "callsign": "RYR7742",
       "type": "B38M",
-      "_from": "Malaga",
       "route_nm": 900
     },
     {
       "callsign": "RYR3309",
       "type": "B738",
-      "_from": "Oporto",
       "route_nm": 910
     },
     {
       "callsign": "RYR1420",
       "type": "B738",
-      "_from": "Lisbon",
       "route_nm": 1010
     },
     {
       "callsign": "RYR6117",
       "type": "B738",
-      "_from": "Athens",
       "route_nm": 850
     },
     {
       "callsign": "RYR8354",
       "type": "B738",
-      "_from": "Berlin",
       "route_nm": 460
     },
     {
       "callsign": "RYR5002",
       "type": "B38M",
-      "_from": "Copenhagen",
       "route_nm": 660
     },
     {
       "callsign": "RYR9341",
       "type": "B738",
-      "_from": "Warsaw Modlin",
       "route_nm": 640
     },
     {
       "callsign": "RYR6703",
       "type": "B738",
-      "_from": "Budapest",
       "route_nm": 440
     },
     {
       "callsign": "RYR1088",
       "type": "B738",
-      "_from": "Brussels Charleroi",
       "route_nm": 380
     },
     {
       "callsign": "RYR7421",
       "type": "B738",
-      "_from": "Valencia",
       "route_nm": 630
     },
     {
       "callsign": "RYR8291",
       "type": "B38M",
-      "_from": "Seville",
       "route_nm": 920
     },
     {
       "callsign": "RYR3604",
       "type": "B738",
-      "_from": "Palma de Mallorca",
       "route_nm": 520
     },
     {
       "callsign": "RYR2140",
       "type": "B738",
-      "_from": "Marrakech",
       "route_nm": 1270
     },
     {
       "callsign": "RYR6002",
       "type": "B38M",
-      "_from": "Prague",
       "route_nm": 350
     },
     {
       "callsign": "RYR4912",
       "type": "B738",
-      "_from": "Stockholm Arlanda",
       "route_nm": 960
     },
     {
       "callsign": "RYR9501",
       "type": "B738",
-      "_from": "Helsinki",
       "route_nm": 1110
     },
     {
       "callsign": "RYR2804",
       "type": "B38M",
-      "_from": "Manchester",
       "route_nm": 710
     },
     {
       "callsign": "RYR1818",
       "type": "B738",
-      "_from": "Edinburgh",
       "route_nm": 850
     },
     {
       "callsign": "WZZ3125",
       "type": "A21N",
-      "_from": "Budapest",
       "route_nm": 440
     },
     {
       "callsign": "WZZ3461",
       "type": "A321",
-      "_from": "Bucharest",
       "route_nm": 750
     },
     {
       "callsign": "WZZ4307",
       "type": "A21N",
-      "_from": "Warsaw Chopin",
       "route_nm": 640
     },
     {
       "callsign": "WMT6611",
       "type": "A21N",
-      "_from": "Tirana",
       "route_nm": 550
     },
     {
       "callsign": "WZZ1182",
       "type": "A320",
-      "_from": "Cluj-Napoca",
       "route_nm": 630
     },
     {
       "callsign": "WZZ2901",
       "type": "A21N",
-      "_from": "Iasi",
       "route_nm": 800
     },
     {
       "callsign": "WZZ5104",
       "type": "A320",
-      "_from": "Belgrade",
       "route_nm": 490
     },
     {
       "callsign": "AJY451",
       "type": "A320",
-      "_from": "Istanbul Sabiha Gokcen",
       "route_nm": 970
     },
     {
       "callsign": "ABR511",
       "type": "B738",
-      "_from": "Paris CDG",
       "route_nm": 380
     },
     {
       "callsign": "BCS412",
       "type": "B738",
-      "_from": "Leipzig",
       "route_nm": 390
     },
     {
       "callsign": "BCS782",
       "type": "A333",
-      "_from": "East Midlands",
       "route_nm": 660
     },
     {
       "callsign": "BCS910",
       "type": "A333",
-      "_from": "Brussels",
       "route_nm": 410
     },
     {
       "callsign": "BCS210",
       "type": "B77W",
-      "_from": "Bahrain",
       "route_nm": 2450
     },
     {
       "callsign": "DHK314",
       "type": "B738",
-      "_from": "Cologne/Bonn",
       "route_nm": 350
     },
     {
       "callsign": "SWN501",
       "type": "AT72",
-      "_from": "Brescia",
       "route_nm": 30
     }
   ]

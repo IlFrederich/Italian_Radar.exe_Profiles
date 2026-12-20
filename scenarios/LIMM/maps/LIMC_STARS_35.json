@@ -1,5 +1,4 @@
 {
-    "_comment": "LIMC STARs RWYS 35L/R (display only): entry fixes as triangles, coded MCxxx points as diamonds, other fixes as squares. A fix is drawn where cops.json places it: each must be in it.",
     "_min_zoom_off": {
         "fixes": 40,
         "lines": 96

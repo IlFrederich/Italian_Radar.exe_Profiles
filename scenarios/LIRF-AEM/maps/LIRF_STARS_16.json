@@ -1,5 +1,4 @@
 {
-    "_comment": "LIRF RNAV STARs RWY 16L/16R (display only), as TopSky's MAP:LIRF STARs RNAV 16L: entry fixes as triangles, RF4xx trombone points as diamonds, other fixes as squares. The B STARs (ELKAP3B, ESINO3B, GILIO3B, LAT3B, MOPUV4B, RIFFI3B, RITEB4B, VALMA4B, XIBIL3B) are left off. A fix is drawn where cops.json places it: each must be in it.",
     "_min_zoom_off": {
         "fixes": 40,
         "lines": 96

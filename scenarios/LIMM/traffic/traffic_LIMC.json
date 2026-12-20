@@ -1,335 +1,278 @@
 {
-  "_route_nm": "_route_nm: each entry's route_nm is the flight's length in NM, whichever way it flies: the great-circle distance between its _from airport and this file's airport, plus 8 % for airways, SIDs and STARs, rounded to 10 NM; a _from ending (estimate) is a guess from the callsign. docs/route-lengths.md lists them.",
-  "_comment": "Callsigns and aircraft types the simulation draws arrivals from. Each type must be one of the game's aircraft types, which sets how it flies. _from is only a note: where the flight comes from. Airlines that serve Milano Malpensa (LIMC); flight numbers are examples in each airline's style, not a timetable.",
   "aircraft": [
     {
       "callsign": "ITY604",
       "type": "A333",
-      "_from": "New York JFK",
       "route_nm": 3740
     },
     {
       "callsign": "ITY605",
       "type": "A333",
-      "_from": "Tokyo Haneda",
       "route_nm": 5680
     },
     {
       "callsign": "ITY612",
       "type": "A333",
-      "_from": "Miami",
       "route_nm": 4620
     },
     {
       "callsign": "EZY2874",
       "type": "A320",
-      "_from": "London Gatwick",
       "route_nm": 520
     },
     {
       "callsign": "EZY4421",
       "type": "A20N",
-      "_from": "Paris CDG",
       "route_nm": 350
     },
     {
       "callsign": "EZY3318",
       "type": "A320",
-      "_from": "Berlin",
       "route_nm": 480
     },
     {
       "callsign": "EZY1982",
       "type": "A319",
-      "_from": "Napoli",
       "route_nm": 400
     },
     {
       "callsign": "EZY2504",
       "type": "A320",
-      "_from": "Catania",
       "route_nm": 610
     },
     {
       "callsign": "EZY4812",
       "type": "A20N",
-      "_from": "Barcelona",
       "route_nm": 420
     },
     {
       "callsign": "EZY2641",
       "type": "A320",
-      "_from": "Amsterdam",
       "route_nm": 460
     },
     {
       "callsign": "EZY3819",
       "type": "A319",
-      "_from": "Palermo",
       "route_nm": 530
     },
     {
       "callsign": "EZY4502",
       "type": "A20N",
-      "_from": "Madrid",
       "route_nm": 670
     },
     {
       "callsign": "RYR3114",
       "type": "B738",
-      "_from": "London Stansted",
       "route_nm": 540
     },
     {
       "callsign": "RYR4122",
       "type": "B38M",
-      "_from": "Dublin",
       "route_nm": 810
     },
     {
       "callsign": "RYR5591",
       "type": "B738",
-      "_from": "Palermo",
       "route_nm": 530
     },
     {
       "callsign": "RYR6204",
       "type": "B738",
-      "_from": "Porto",
       "route_nm": 870
     },
     {
       "callsign": "RYR7811",
       "type": "B38M",
-      "_from": "Catania",
       "route_nm": 610
     },
     {
       "callsign": "WZZ4401",
       "type": "A21N",
-      "_from": "Warsaw Chopin",
       "route_nm": 670
     },
     {
       "callsign": "WMT5281",
       "type": "A21N",
-      "_from": "Tirana",
       "route_nm": 580
     },
     {
       "callsign": "WZZ2411",
       "type": "A21N",
-      "_from": "Skopje",
       "route_nm": 650
     },
     {
       "callsign": "WZZ1904",
       "type": "A321",
-      "_from": "Sofia",
       "route_nm": 710
     },
     {
       "callsign": "UAE205",
       "type": "A388",
-      "_from": "Dubai",
       "route_nm": 2750
     },
     {
       "callsign": "UAE91",
       "type": "B77W",
-      "_from": "Dubai",
       "route_nm": 2750
     },
     {
       "callsign": "QTR127",
       "type": "B77W",
-      "_from": "Doha",
       "route_nm": 2580
     },
     {
       "callsign": "ETD81",
       "type": "B789",
-      "_from": "Abu Dhabi",
       "route_nm": 2750
     },
     {
       "callsign": "SWR1071",
       "type": "BCS3",
-      "_from": "Zurich",
       "route_nm": 120
     },
     {
       "callsign": "DLH1042",
       "type": "A320",
-      "_from": "Frankfurt",
       "route_nm": 290
     },
     {
       "callsign": "DLH248",
       "type": "A321",
-      "_from": "Munich",
       "route_nm": 220
     },
     {
       "callsign": "AFR1214",
       "type": "A320",
-      "_from": "Paris CDG",
       "route_nm": 350
     },
     {
       "callsign": "KLM1631",
       "type": "B738",
-      "_from": "Amsterdam",
       "route_nm": 460
     },
     {
       "callsign": "BAW572",
       "type": "A320",
-      "_from": "London Heathrow",
       "route_nm": 550
     },
     {
       "callsign": "BAW578",
       "type": "A321",
-      "_from": "London Heathrow",
       "route_nm": 550
     },
     {
       "callsign": "IBE3170",
       "type": "A320",
-      "_from": "Madrid",
       "route_nm": 670
     },
     {
       "callsign": "TAP824",
       "type": "A20N",
-      "_from": "Lisbon",
       "route_nm": 960
     },
     {
       "callsign": "THY1873",
       "type": "A321",
-      "_from": "Istanbul",
       "route_nm": 980
     },
     {
       "callsign": "SQC368",
       "type": "A359",
-      "_from": "Singapore",
       "route_nm": 6010
     },
     {
       "callsign": "CPA261",
       "type": "B77W",
-      "_from": "Hong Kong",
       "route_nm": 5460
     },
     {
       "callsign": "EVA71",
       "type": "B789",
-      "_from": "Taipei",
       "route_nm": 5610
     },
     {
       "callsign": "CCA949",
       "type": "A359",
-      "_from": "Beijing Capital",
       "route_nm": 4720
     },
     {
       "callsign": "CES709",
       "type": "A359",
-      "_from": "Shanghai Pudong",
       "route_nm": 5330
     },
     {
       "callsign": "DAL184",
       "type": "A333",
-      "_from": "New York JFK",
       "route_nm": 3740
     },
     {
       "callsign": "DAL286",
       "type": "B789",
-      "_from": "Atlanta",
       "route_nm": 4450
     },
     {
       "callsign": "UAL18",
       "type": "B789",
-      "_from": "Newark",
       "route_nm": 3750
     },
     {
       "callsign": "UAL102",
       "type": "A333",
-      "_from": "Chicago O'Hare",
       "route_nm": 4230
     },
     {
       "callsign": "AAL198",
       "type": "B77W",
-      "_from": "New York JFK",
       "route_nm": 3740
     },
     {
       "callsign": "ACA894",
       "type": "B789",
-      "_from": "Toronto Pearson",
       "route_nm": 3860
     },
     {
       "callsign": "MSR705",
       "type": "A320",
-      "_from": "Cairo",
       "route_nm": 1530
     },
     {
       "callsign": "MEA235",
       "type": "A321",
-      "_from": "Beirut",
       "route_nm": 1530
     },
     {
       "callsign": "RAM940",
       "type": "B738",
-      "_from": "Casablanca",
       "route_nm": 1140
     },
     {
       "callsign": "FDX5010",
       "type": "B77W",
-      "_from": "Memphis",
       "route_nm": 4610
     },
     {
       "callsign": "FDX5040",
       "type": "B77W",
-      "_from": "Paris CDG",
       "route_nm": 350
     },
     {
       "callsign": "UPS214",
       "type": "A333",
-      "_from": "Cologne/Bonn",
       "route_nm": 350
     },
     {
       "callsign": "DHL812",
       "type": "A321",
-      "_from": "Leipzig",
       "route_nm": 410
     },
     {
       "callsign": "CGC510",
       "type": "B77W",
-      "_from": "Zhengzhou",
       "route_nm": 4880
     },
     {
       "callsign": "CPA088",
       "type": "B77W",
-      "_from": "Hong Kong",
       "route_nm": 5460
     }
   ]

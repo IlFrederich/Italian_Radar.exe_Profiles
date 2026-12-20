@@ -1,5 +1,4 @@
 {
- "_comment": "Milano APP merged ANW: outer perimeter only (shared internal borders removed) of the union of LIMM-ANW1 + LIMM-ANW2, derived from the sector outlines of the LIXX-Italy 2610 .ese. Vertical limits are not unified: the merged sectors span floor 0 ft to ceiling 20500 ft. Segments [lat1, lon1, lat2, lon2], decimal degrees.",
  "segments": [
   [46.003889, 7.9925, 46.012224, 8.001137],
   [46.012224, 8.001137, 46.011509, 8.01281],

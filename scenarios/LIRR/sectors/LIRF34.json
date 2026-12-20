@@ -1,0 +1,26 @@
+{
+  "name": "LIRF_APP",
+  "center": { "lat": 41.95, "lon": 12.2 },
+  "range_nm": 60,
+  "radar": { "name": "Central Italy", "lat": 42.45, "lon": 12.85, "rotation_s": 4.0 },
+  "aerodromes": ["../aerodromes/LIRF.json", "../aerodromes/LIRA.json"],
+  "maps": [
+    { "name": "COAST",      "kind": "lines", "style": "coast", "file": "../maps/coastline.json", "color": "#3e3a34", "active": true,  "key": "Alt+1" },
+    { "name": "MVAR",       "kind": "lines", "style": "mva", "file": "../maps/LIRR_MVA.json", "color": "#4b4b4b", "active": true,  "key": "Alt+4" },
+    { "name": "MVARLABELS", "kind": "text",  "style": "mva_labels", "file": "../maps/LIRR_MVA_labels.json", "color": "#7D7D7D", "active": true,  "key": "Alt+4" },
+    { "name": "STARS34",    "kind": "proc", "style": "procedure", "file": "../maps/LIRF_STARS_34.json", "color": "#868686", "line_color": "#868686", "active": true, "key": "Alt+3" },
+    { "name": "STARS15",    "kind": "proc", "style": "procedure", "file": "../maps/LIRA_STARS_15.json", "color": "#868686", "line_color": "#868686", "active": false, "key": "Alt+8" },
+    { "name": "ILS34L",     "kind": "ils",   "style": "ils", "airport": "LIRF", "runway": "34L", "length_nm": 15, "active": true, "key": "Alt+2" },
+    { "name": "ILS34R",     "kind": "ils",   "style": "ils", "airport": "LIRF", "runway": "34R", "length_nm": 15, "active": true, "key": "Alt+2" },
+    { "name": "ILS15",     "kind": "ils",   "style": "ils", "airport": "LIRA", "runway": "15", "length_nm": 10, "active": true, "key": "Alt+2" },
+    { "name": "RWY25", "kind": "runway", "style": "runway", "airport": "LIRF", "runway": "25", "color": "#868686", "active": true, "key": "Alt+2" },
+    { "name": "TW1",        "kind": "lines", "style": "sector_boundary", "file": "../maps/LIRF_TW1.json",          "color": "#5c8a5c", "active": false,  "key": "Alt+5" },
+    { "name": "TW1",        "kind": "lines", "style": "sector_boundary", "file": "../maps/LIRF_TW1_SLIVER.json",   "color": "#5c8a5c", "active": false },
+    { "name": "TE1",        "kind": "lines", "style": "sector_boundary", "file": "../maps/LIRF_TE1.json",          "color": "#5c6f9a", "active": false,  "key": "Alt+5" },
+    { "name": "AET",        "kind": "lines", "style": "sector_boundary", "file": "../maps/LIRF_AET.json",          "color": "#5c6f9a", "active": false,  "key": "Alt+5" },
+    { "name": "PN1",        "kind": "lines", "style": "sector_boundary", "file": "../maps/LIRF_PN1.json",          "color": "#9a7a4a", "active": false,  "key": "Alt+5" },
+    { "name": "PS1",        "kind": "lines", "style": "sector_boundary", "file": "../maps/LIRF_PS1.json",          "color": "#9a7a4a", "active": false,  "key": "Alt+5" },
+    { "name": "DIR34L",     "kind": "lines", "style": "sector_boundary", "file": "../maps/LIRF_AEM34L.json",       "color": "#E6E689", "active": false,  "key": "Alt+6" },
+    { "name": "DIR34R",     "kind": "lines", "style": "sector_boundary", "file": "../maps/LIRF_AEM34R.json",       "color": "#E6E689", "active": false,  "key": "Alt+6" }
+  ]
+}

@@ -1,5 +1,4 @@
 {
- "_comment": "Milano APP merged ANE: outer perimeter only (shared internal borders removed) of the union of LIMM-ANE1 + LIMM-ANE1_L + LIMM-ANE2 + LIMM-ANE2_L + LIMM-ANE3 + LIMM-ANE4 + LIMM-ANE5, derived from the sector outlines of the LIXX-Italy 2610 .ese. Vertical limits are not unified: the merged sectors span floor 0 ft to ceiling 20500 ft. Segments [lat1, lon1, lat2, lon2], decimal degrees.",
  "segments": [
   [46.225278, 8.503056, 46.232103, 8.468399],
   [46.232103, 8.468399, 46.244214, 8.464279],

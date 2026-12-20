@@ -1,5 +1,4 @@
 {
-  "_comment": "LIMM (Milano) MVA altitude labels from TopSkyMaps.txt MAP:LIMM MVA (hundreds of feet, as written there: 65 is 6500 ft).",
   "labels": [
     {"text": "195", "lat": 45.843646, "lon": 7.696501},
     {"text": "195", "lat": 45.728283, "lon": 7.124215},

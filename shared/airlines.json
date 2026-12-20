@@ -1,5 +1,4 @@
 {
-  "_comment": "ICAO airline designators and radiotelephony callsigns (from EuroScope ICAO_Airlines).",
   "airlines": [
     {"icao": "AAA", "name": "ANSETT", "callsign": "ANSETT", "country": "AUSTRALIA"},
     {"icao": "AAB", "name": "ABELAG AVIATION", "callsign": "ABG", "country": "BELGIUM"},

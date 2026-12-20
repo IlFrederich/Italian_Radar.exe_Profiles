@@ -1,5 +1,4 @@
 {
-  "_comment": "LIRR-US sector boundary. Outline for US1 and US0 sector",
   "segments": [
     [41.23194, 14.78861, 41.00387, 15.23698],
     [41.00387, 15.23698, 40.69072, 15.41722],

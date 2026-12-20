@@ -1,30 +1,4 @@
 {
-  "_comment": "Performance of each aircraft type the traffic may use (traffic.json \"type\"). Speeds are IAS in kt. The speeds (vat to approach_speed) are from the EUROCONTROL Aircraft Performance Database (learningzone.eurocontrol.int/ilp/customs/ATCPFDB), which gives indicative figures for controllers; max_speed is a little under each type's VMO. The physical figures (wing_area_m2 to cruise_fl, all required) are public facts from the manufacturers' airport planning documents, EASA type-certificate data sheets and the ICAO Aircraft Engine Emissions Databank, each with its source in docs/aircraft-sources.md; oswald and cd0 are worked out from them by textbook methods (same file). Climb and descent rates are worked out by the performance model from them (src/performance.rs): descent_rate, approach_descent_rate, initial_climb_rate, climb_rate and high_climb_rate are errors. None comes from OpenAP or BADA.",
-  "_fields": {
-    "type": "ICAO type designator, as in traffic.json.",
-    "name": "For people reading this file.",
-    "wake": "ICAO wake turbulence category: L, M, H or J (super).",
-    "vat": "Final approach speed (Vat), flown from about 4 NM to touchdown.",
-    "min_speed": "Lowest speed the crew accepts from ATC: 160 kt for jets, 120 kt for propeller aircraft (US AIM, within 20 NM of the airport), but never below about Vat + 10.",
-    "min_clean": "Minimum clean speed (MCS): slower than this the flaps are out, which also slows the aircraft faster.",
-    "max_speed": "Highest speed the crew accepts from ATC.",
-    "descent_speed": "Speed flown descending above FL100 without speed control.",
-    "climb_speed": "Speed a departure climbs at above FL100 (250 kt at most below it) without speed control: the type's typical climb IAS from the manufacturers' published climb schedules (airline and manufacturer climb speeds, e.g. 290 to 300 kt then Mach 0.78 for the A320 family), a turboprop's its best-rate climb speed (ATR's factsheet: 170 KCAS for the ATR 72-600); docs/aircraft-sources.md.",
-    "approach_speed": "Speed flown below FL100 without speed control (at most 250), within the STAR speed limits; on the approach the crew slows to the minimum clean speed, then Vat by 4 NM.",
-    "wing_area_m2": "Wing reference area, m² (manufacturer's airport planning document where it gives one, else a secondary source marked so in docs/aircraft-sources.md).",
-    "span_m": "Wing span with its wingtip devices, m (airport planning document, else a secondary source marked so).",
-    "oswald": "Oswald efficiency e, worked out from the aspect ratio (span² / area) by Raymer's formula, the same for every type (docs/aircraft-sources.md).",
-    "cd0": "Clean parasite drag coefficient, worked out from an estimated L/D max, cd0 = π·e·AR / (4·(L/D)²) (docs/aircraft-sources.md).",
-    "engines": "Number of engines.",
-    "engine": "\"jet\" or \"turboprop\": how the thrust varies with speed.",
-    "max_thrust_kn": "Sea-level static thrust per engine, kN: a jet's rated thrust from the ICAO Aircraft Engine Emissions Databank; a turboprop's take-off shaft power (manufacturer) at 18 N per kW.",
-    "oew_kg": "Operating empty weight, kg (manufacturer's figure where published, else a secondary source marked so).",
-    "mzfw_kg": "Maximum zero fuel weight, kg (airport planning document or EASA type-certificate data sheet, one weight variant).",
-    "mlw_kg": "Maximum landing weight, kg (same weight variant).",
-    "mtow_kg": "Maximum take-off weight, kg (same weight variant).",
-    "cruise_fl": "A typical cruise level (an estimate under the certified ceiling, docs/aircraft-sources.md).",
-    "mach": "A jet's cruise Mach number, required for a jet and an error for a turboprop: it climbs at climb_speed until that speed reaches this Mach (the crossover, near FL325 for 280 kt and Mach 0.78, FL290 for 300 kt), then at this Mach; descending, this Mach down to where it meets descent_speed; above the crossover no speed is flown faster than it, ATC's included. Also the trip fuel's cruise speed. The types' typical published cruise Mach numbers, estimates to within 0.02 (docs/aircraft-sources.md)."
-  },
   "types": [
     {
       "type": "A319",

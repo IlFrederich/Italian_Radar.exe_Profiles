@@ -1,5 +1,4 @@
 {
-  "_comment": "Line segments [lat1, lon1, lat2, lon2], decimal degrees. LIRR MVA area outlines, from TopSkyMaps.txt MAP:LIRR MVA. Altitude labels not included.",
   "segments": [
     [36.19065, 14.47744, 36.18653, 14.54174],
     [36.18653, 14.54174, 36.17428, 14.60445],

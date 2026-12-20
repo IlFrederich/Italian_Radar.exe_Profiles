@@ -1,5 +1,4 @@
 {
-  "_comment": "Line segments [lat1, lon1, lat2, lon2], decimal degrees. LIRN MVA area outlines, from TopSkyMaps.txt MAP:LIRN MVA. Altitude labels not included.",
   "segments": [
     [40.45417, 15.10111, 40.61833, 14.97028],
     [40.61833, 14.97028, 40.46667, 14.73111],

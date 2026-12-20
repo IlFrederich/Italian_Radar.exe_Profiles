@@ -1,6 +1,4 @@
 {
-  "_comment": "Procedure map (display only: STARs, SIDs). lines: each a list of fixes joined in order. fixes: every fix is drawn with its symbol (triangle, square, diamond, vor: a hexagon with a dot, vor_dme: that hexagon in a rectangle, or dme: a square with a dot), whether or not a line uses it; a line may end a stretch with a DME arc, written on the fix it ends at (a radial / DME point, PNZ180015/ARC, /ARCL or /ARCR to turn that way); text: true shows its name (placed on the side of the fix where it crosses the fewest lines), false only the symbol. A fix is drawn where cops.json places it: each must be in it.",
-  "_min_zoom": "Optional min_zoom, in NM: the map is shown only while the view's range (centre to the nearest edge) is at most this, the same in every sector. A number for the whole map, or { \"lines\": 60, \"fixes\": 30 } for the lines and the fixes (either may be left out: always shown). Type .z to see the current range.",
   "_min_zoom_off": { "fixes": 68 },
   "lines": [
     ["ALAXI", "RN901", "PAZUB", "RN671", "RN664", "UCCOV", "ALDAF", "KUFED", "PALCU", "RN727", "BENTO"],

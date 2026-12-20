@@ -1,6 +1,4 @@
 {
-  "_comment": "STARs aircraft can fly. route: fixes in order, each optionally with restrictions after a slash: FIX/A12000 (at or above), FIX/B6000 (at or below), FIX/5000 (at; FL120 also works), and speeds in kt: FIX/250- (at or below), FIX/210+ (at or above), FIX/230 (at), FIX/210+/250- (a window); combine them as ALAXI/A12000/250-, or as a pair of altitudes FIX/A6000/B9000. Altitudes are marked A when the chart shows the bar below the value, B when the bar is above it; where the chart stacks two altitudes on a fix, the lower one is A and the upper one is B. Fix positions are in cops.json. Transcribed from the Lido VCE-LIPZ RNAV STARs chart; verify against the AIP before a sale (docs/before-a-sale.md).",
-  "_airport": "The aerodrome (ICAO) these STARs lead to; a STAR's runway (one, or a list) names the runways it is flown to, every runway of the aerodrome if not given; only active runways (simulation.json's active_runways) are flown to. Each STAR is listed once: flown to a runway, it ends with that runway's approach transition (the aerodrome file's), its waypoints from the transition's first fix on dropped. The charted routes end at LAREN; the RWY 04R approach transition is taken from the aerodrome file.",
   "airport": "LIPZ",
   "stars": [
     {
