@@ -868,7 +868,7 @@
               "name": "NELAB6AxAOSTA7L",
               "final_xfl": 200,
               "then_climb": true,
-              "exit_station": "EN2",
+              "exit_station": "WN2",
               "wake_categories": [
                 "H",
                 "J"
@@ -880,7 +880,7 @@
               "name": "NELAB6BxAOSTA7L",
               "final_xfl": 200,
               "then_climb": true,
-              "exit_station": "EN2",
+              "exit_station": "WN2",
               "wake_categories": [
                 "H",
                 "J"
@@ -892,7 +892,7 @@
               "name": "NELAB6NxAOSTA7L",
               "final_xfl": 200,
               "then_climb": true,
-              "exit_station": "EN2",
+              "exit_station": "WN2",
               "wake_categories": [
                 "L",
                 "M"
@@ -904,7 +904,7 @@
               "name": "IBCUC6AxAOSTA7M",
               "final_xfl": 200,
               "then_climb": true,
-              "exit_station": "EN2",
+              "exit_station": "WN2",
               "wake_categories": [
                 "H",
                 "J"
@@ -916,7 +916,7 @@
               "name": "IBCUC6BxAOSTA7M",
               "final_xfl": 200,
               "then_climb": true,
-              "exit_station": "EN2",
+              "exit_station": "WN2",
               "wake_categories": [
                 "H",
                 "J"
@@ -928,7 +928,7 @@
               "name": "IBCUC6NxAOSTA7M",
               "final_xfl": 200,
               "then_climb": true,
-              "exit_station": "EN2",
+              "exit_station": "WN2",
               "wake_categories": [
                 "L",
                 "M"
