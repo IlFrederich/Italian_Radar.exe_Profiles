@@ -1138,7 +1138,7 @@
               "contacts": "ADE",
               "final_xfl": 200,
               "then_climb": true,
-              "exit_station": "EN2",
+              "exit_station": "WN2",
               "initial_altitude_ft": 6000,
               "outbound_to": [["AOSTA"]]
             },
