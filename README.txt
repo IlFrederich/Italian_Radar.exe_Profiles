@@ -10,6 +10,8 @@ Singleplayer/Multiplayer
 
 Singleplayer only
  - LIEO
+ - LIRR AEM (director)
+ 
 And more to come
 
 Installation:
