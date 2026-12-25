@@ -1,0 +1,47 @@
+{
+    "_min_zoom_off": {
+        "fixes": 40,
+        "lines": 96
+    },
+    "lines": [
+        [
+            "ODINA",
+            "MC695",
+            "MC690",
+            "MC680",
+            "EVGIR"
+        ],
+        [
+        
+            "SRN",
+            "MC768"
+        ],
+        [
+            "RIXUV",
+            "MC985",
+            "XELGA",
+            "MC968",
+            "MC561"
+        ],
+        [
+            "EGFOL",
+            "MC561"
+        ]
+    ],
+    "fixes": {
+    "EVGIR": {"symbol": "square", "text": false },
+    "ODINA": { "symbol": "triangle", "text": true },
+    "MC695": { "symbol": "diamond", "text": true },
+    "MC690": { "symbol": "diamond", "text": true },
+    "MC680": { "symbol": "diamond", "text": true },
+    "SRN": { "symbol": "vor_dme", "text": true },
+    "MC768": { "symbol": "diamond", "text": true },
+    "MC985": { "symbol": "diamond", "text": true },
+    "XELGA": { "symbol": "square", "text": true },
+    "MC968": { "symbol": "diamond", "text": true },
+    "MC561": { "symbol": "diamond", "text": false },
+    "EGFOL": { "symbol": "triangle", "text": true },
+    "RIXUV": { "symbol": "triangle", "text": true }
+    }
+
+}

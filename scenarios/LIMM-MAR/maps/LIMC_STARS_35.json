@@ -1,0 +1,98 @@
+{
+    "_min_zoom_off": {
+        "fixes": 40,
+        "lines": 96
+    },
+    "lines": [
+        [
+            "EVGIR",
+            "MC768",
+            "MC761",
+            "MC756",
+            "ESITE",
+            "MC746",
+            "MC741",
+            "MC435",
+            "MC430",
+            "MC425",
+            "MC420",
+            "INLER"
+        ],
+        [
+            "RIXUV",
+            "MC685",
+            "EVGIR"
+        ],
+        [
+            "EVRIP",
+            "MC895",
+            "MC885",
+            "MC880",
+            "EVGIR"
+        ],
+        [
+            "PEXUG",
+            "MC795",
+            "MC785",
+            "MC880",
+            "EVGIR"
+        ],
+        [
+            "ASTIG",
+            "MC588",
+            "MC583",
+            "IBSAP",
+            "MC568",
+            "MC561",
+            "MC556",
+            "IKREZ",
+            "MC546",
+            "MC541",
+            "MC435"
+        ],
+        [
+            "DEVOX",
+            "MC588"
+        ],
+        [
+            "MEBUR",
+            "MC588"
+        ]
+    ],
+    "fixes": {
+        "EVGIR": { "symbol": "square", "text": true },
+        "MC768": { "symbol": "diamond", "text": false },
+        "MC761": { "symbol": "diamond", "text": true },
+        "MC756": { "symbol": "diamond", "text": true },
+        "ESITE": { "symbol": "square", "text": true },
+        "MC746": { "symbol": "diamond", "text": true },
+        "MC741": { "symbol": "diamond", "text": true },
+        "MC435": { "symbol": "diamond", "text": true },
+        "MC430": { "symbol": "diamond", "text": true },
+        "MC425": { "symbol": "diamond", "text": true },
+        "MC420": { "symbol": "diamond", "text": true },
+        "INLER": { "symbol": "square", "text": true },
+        "RIXUV": { "symbol": "triangle", "text": false },
+        "MC685": { "symbol": "diamond", "text": true },
+        "EVRIP": { "symbol": "triangle", "text": true },
+        "MC895": { "symbol": "diamond", "text": true },
+        "MC885": { "symbol": "diamond", "text": true },
+        "MC880": { "symbol": "diamond", "text": true },
+        "PEXUG": { "symbol": "triangle", "text": true },
+        "MC795": { "symbol": "diamond", "text": true },
+        "MC785": { "symbol": "diamond", "text": true },
+        "SRN": { "symbol": "vor_dme", "text": false },
+        "MC561": { "symbol": "diamond", "text": true },
+        "MC556": { "symbol": "diamond", "text": true },
+        "IKREZ": { "symbol": "square", "text": true },
+        "MC546": { "symbol": "diamond", "text": true },
+        "MC541": { "symbol": "diamond", "text": true },
+        "ASTIG": { "symbol": "triangle", "text": true },
+        "MC588": { "symbol": "diamond", "text": true },
+        "MC583": { "symbol": "diamond", "text": true },
+        "IBSAP": { "symbol": "square", "text": true },
+        "MC568": { "symbol": "diamond", "text": true },
+        "DEVOX": { "symbol": "triangle", "text": true },
+        "MEBUR": { "symbol": "triangle", "text": true }
+    }
+}
