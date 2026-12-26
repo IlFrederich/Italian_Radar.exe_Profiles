@@ -10,6 +10,12 @@ Singleplayer/Multiplayer
 
 Singleplayer only
  - LIEO
+<<<<<<< HEAD
+=======
+ - LIRR AEM (director)
+ - LIMM MAR (director)
+ 
+>>>>>>> origin/data
 And more to come
 
 Installation:
