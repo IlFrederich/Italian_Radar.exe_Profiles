@@ -1,0 +1,185 @@
+{
+  "default_hmi": "Italian",
+  "information": [
+    "Milano Malpensa (LIMC) director"
+  ],
+  "sector": "sectors/LIMM_MAR.json",
+  "pronunciations": "pronunciations.json",
+  "airline_spellings": "../../shared/airline-spellings.json",
+  "said": "../../shared/said.json",
+  "cops": "procedures/LIMM_fixes.json",
+  "procedures": [
+    "procedures/LIMC_RWY35_STARS.json"
+  ],
+  "active_runways": [
+    {
+      "airport": "LIMC",
+      "runway": "35R"
+    },
+    {
+      "airport": "LIMC",
+      "runway": "35L"
+    }
+  ],
+  "transition_level": 70,
+  "transition_altitude": 6000,
+  "transition_levels": [
+    { "qnh_from": 1013, "level": 70 },
+    { "qnh_from": 995, "level": 75 },
+    { "qnh_from": 977, "level": 80 },
+    { "qnh_from": 0, "level": 85 }
+  ],
+  "qnh": 1015,
+  "hmi_settings": {
+    "qnh_airport": "GLOB",
+    "stca": {
+      "descriptors": {
+        "1": { "look_ahead_s": 70, "vertical_ft": 800, "vertical_div_ft": 700, "lateral_nm": 3.0, "lateral_div_nm": 3.01 },
+        "2": { "look_ahead_s": 90, "vertical_ft": 800, "vertical_div_ft": 700, "lateral_nm": 5.0, "lateral_div_nm": 4.98 },
+        "3": { "look_ahead_s": 110, "vertical_ft": 800, "vertical_div_ft": 700, "lateral_nm": 5.0, "lateral_div_nm": 4.98 },
+        "4": { "look_ahead_s": 110, "vertical_ft": 1800, "vertical_div_ft": 1700, "lateral_nm": 5.0, "lateral_div_nm": 4.98 }
+      },
+      "regions": [
+        { "name": "0", "descriptor": "1", "floor": 30, "ceiling": 195, "shape": { "any": [
+          { "circle": [45.6294, 8.7284], "radius_nm": 60 },
+          { "all": [ { "circle": [45.4453, 9.2770], "radius_nm": 60 }, { "circle": [45.6676, 9.7081], "radius_nm": 60 } ] }
+        ] } },
+        { "name": "1", "descriptor": "2", "floor": 30, "ceiling": 290, "shape": { "square": [44.964583, 8.970194], "side_nm": 320 } },
+        { "name": "2", "descriptor": "3", "floor": 290, "ceiling": 410, "shape": { "square": [44.964583, 8.970194], "side_nm": 320 } },
+        { "name": "3", "descriptor": "4", "floor": 410, "ceiling": 600, "shape": { "square": [44.964583, 8.970194], "side_nm": 320 } }
+      ]
+    }
+  },
+  "stations": [
+    {
+      "name": "Milano Radar",
+      "frequency": "132.705",
+      "short": "MAR",
+      "final": true,
+      "area": [
+        {
+          "lines": "maps/LIMM_MAR.json",
+          "floor": 0,
+          "ceiling": 6500
+        }
+      ]
+    }
+  ],
+  "other_stations": [
+    {
+      "name": "Malpensa Tower",
+      "frequency": "128.350",
+      "short": "MCT",
+      "tower": "LIMC"
+    },
+    {
+      "name": "Milano Radar",
+      "frequency": "126.750",
+      "short": "ANE"
+    },
+    {
+      "name": "Milano Radar",
+      "frequency": "125.630",
+      "short": "ASW"
+    }
+  ],
+  "arrivals": {
+    "LIMC": {
+      "traffic": "traffic/traffic_LIMC.json",
+      "arrivals": [
+        {
+          "star": "NORD",
+          "callsign_only": true,
+          "star_name": false,
+          "transition": "INLER",
+          "runway": "35R",
+          "from": "ANE",
+          "descending_to": true,
+          "per_hour": 20,
+          "spawns": [
+            {
+              "fix": "EVGIR",
+              "inbound": "MC768",
+              "min_nm": 3,
+              "max_nm": 5,
+              "station": "MAR"
+            }
+          ],
+          "altitude": 6000,
+          "expect": true
+        },
+        {
+          "star": "RIXUV3G",
+          "callsign_only": true,
+          "star_name": false,
+          "transition": "INLER",
+          "runway": "35R",
+          "from": "ASW",
+          "descending_to": true,
+          "per_hour": 1,
+          "spawns": [
+            {
+              "fix": "MC985",
+              "inbound": "XELGA",
+              "min_nm": 3,
+              "max_nm": 5,
+              "station": "MAR"
+            }
+          ],
+          "altitude": 7000,
+          "expect": true
+        },
+        {
+          "star": "SUD",
+          "callsign_only": true,
+          "star_name": false,
+          "transition": "INLER",
+          "runway": "35R",
+          "from": "ASW",
+          "descending_to": true,
+          "per_hour": 20,
+          "spawns": [
+            {
+              "fix": "IBSAP",
+              "inbound": "MC568",
+              "min_nm": 3,
+              "max_nm": 5,
+              "station": "MAR"
+            }
+          ],
+          "altitude": 5000,
+          "expect": true
+        }
+      ]
+    }
+  },
+  "voices": [
+    "af_alloy",
+    "af_aoede",
+    "af_bella",
+    "af_heart",
+    "af_jessica",
+    "af_kore",
+    "af_nova",
+    "af_river",
+    "af_sarah",
+    "af_sky",
+    "am_adam",
+    "am_echo",
+    "am_eric",
+    "am_fenrir",
+    "am_liam",
+    "am_michael",
+    "am_onyx",
+    "am_puck",
+    "am_santa",
+    "bf_alice",
+    "bf_emma",
+    "bf_isabella",
+    "bf_lily",
+    "bm_daniel",
+    "bm_fable",
+    "bm_george",
+    "bm_lewis"
+  ]
+}
