@@ -387,7 +387,192 @@
               "expect": false
             }
           ]
+        },
+        "LIRA": {
+      "traffic": "traffic/traffic_LIRA.json",
+      "arrivals": [
+        {
+          "star": "ELKAP3H",
+          "wake_categories": [],
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "LOCRI",
+          "from": "NW1",
+          "per_hour": 1,
+          "spawns": [
+            {
+              "fix": "ELB",
+              "inbound": "ELKAP",
+              "min_nm": 5,
+              "max_nm": 10,
+              "station": "TW1"
+            },
+            {
+              "fix": "KARDU",
+              "inbound": "ELKAP",
+              "min_nm": 5,
+              "max_nm": 10,
+              "station": "TW1"
+            }
+          ],
+          "altitude": 21000,
+          "expect": false
+        },
+        {
+          "star": "GITOD4F",
+          "wake_categories": [],
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "LOCRI",
+          "from": "NW1",
+          "per_hour": 1,
+          "spawns": [
+            {
+              "fix": "GITOD",
+              "min_nm": 5,
+              "max_nm": 5,
+              "station": "TW1"
+            }
+          ],
+          "altitude": 15000,
+          "expect": false
+        },
+        {
+          "star": "VALMA5F",
+          "wake_categories": [],
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "LOCRI",
+          "from": "NW1",
+          "per_hour": 1,
+          "spawns": [
+            {
+              "fix": "TINTO",
+              "inbound": "VALMA",
+              "min_nm": 5,
+              "max_nm": 10,
+              "station": "PN1"
+            }
+          ],
+          "altitude": 18000,
+          "expect": false
+        },
+        {
+          "star": "ESINO5F",
+          "wake_categories": [],
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "LOCRI",
+          "from": "NW1",
+          "per_hour": 1,
+          "spawns": [
+            {
+              "fix": "ROXAN",
+              "inbound": "ESINO",
+              "min_nm": 5,
+              "max_nm": 10,
+              "station": "PS1"
+            },
+            {
+              "fix": "TURMO",
+              "inbound": "ESINO",
+              "min_nm": 5,
+              "max_nm": 10,
+              "station": "PS1"
+            },
+            {
+              "fix": "KONUT",
+              "inbound": "ESINO",
+              "min_nm": 5,
+              "max_nm": 10,
+              "station": "PS1"
+            }
+          ],
+          "altitude": 18000,
+          "expect": false
+        },
+        {
+          "star": "MOPUV2F",
+          "wake_categories": [],
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "LOCRI",
+          "from": "NE1",
+          "per_hour": 1,
+          "spawns": [
+            {
+              "fix": "ASPIR",
+              "inbound": "MOPUV",
+              "min_nm": 5,
+              "max_nm": 10,
+              "station": "AET"
+            },
+            {
+              "fix": "EVULI",
+              "inbound": "MOPUV",
+              "min_nm": 5,
+              "max_nm": 10,
+              "station": "AET"
+            },
+            {
+              "fix": "SUXUB",
+              "inbound": "MOPUV",
+              "min_nm": 5,
+              "max_nm": 10,
+              "station": "AET"
+            },
+            {
+              "fix": "ERIKA",
+              "inbound": "MOPUV",
+              "min_nm": 5,
+              "max_nm": 10,
+              "station": "AET"
+            }
+          ],
+          "altitude": 17000,
+          "expect": false
+        },
+        {
+          "star": "ALAXI2F",
+          "wake_categories": [],
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "LOCRI",
+          "from": "NE1",
+          "per_hour": 1,
+          "spawns": [
+            {
+              "fix": "ALAXI",
+              "min_nm": 5,
+              "max_nm": 5,
+              "station": "AET"
+            }
+          ],
+          "altitude": 15000,
+          "expect": false
+        },
+        {
+          "star": "LAT3F",
+          "wake_categories": [],
+          "callsign_only": false,
+          "star_name": false,
+          "transition": "LOCRI",
+          "from": "NE1",
+          "per_hour": 1,
+          "spawns": [
+            {
+              "fix": "SIPRO",
+              "inbound": "LAT",
+              "min_nm": 5,
+              "max_nm": 10,
+              "station": "AET"
+            }
+          ],
+          "altitude": 13000,
+          "expect": false
         }
+      ]
+    }
       },
       "departures": {
         "LIRF": {
@@ -1465,7 +1650,7 @@
               "fix": "GITOD",
               "min_nm": 5,
               "max_nm": 5,
-              "station": "TW1"
+              "station": "AET"
             }
           ],
           "altitude": 15000,
