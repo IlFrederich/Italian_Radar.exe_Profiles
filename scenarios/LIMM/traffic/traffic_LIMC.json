@@ -274,6 +274,146 @@
       "callsign": "CPA088",
       "type": "B77W",
       "route_nm": 5460
+    },
+    {
+      "callsign": "EZY3969",
+      "type": "A321",
+      "route_nm": 1620
+    },
+    {
+      "callsign": "EZY8302",
+      "type": "A320",
+      "route_nm": 520
+    },
+    {
+      "callsign": "EZY3821",
+      "type": "A320",
+      "route_nm": 340
+    },
+    {
+      "callsign": "EZY3721",
+      "type": "A320",
+      "route_nm": 550
+    },
+    {
+      "callsign": "EZY3605",
+      "type": "A321",
+      "route_nm": 520
+    },
+    {
+      "callsign": "EZY3575",
+      "type": "A319",
+      "route_nm": 400
+    },
+    {
+      "callsign": "EZY3931",
+      "type": "A320",
+      "route_nm": 1060
+    },
+    {
+      "callsign": "EZY3941",
+      "type": "A320",
+      "route_nm": 370
+    },
+    {
+      "callsign": "EZY3535",
+      "type": "A320",
+      "route_nm": 610
+    },
+    {
+      "callsign": "RYR6819",
+      "type": "B738",
+      "route_nm": 670
+    },
+    {
+      "callsign": "RYR7053",
+      "type": "B738",
+      "route_nm": 820
+    },
+    {
+      "callsign": "THY1878",
+      "type": "A21N",
+      "route_nm": 970
+    },
+    {
+      "callsign": "WMT6311",
+      "type": "A21N",
+      "route_nm": 660
+    },
+    {
+      "callsign": "WMT6387",
+      "type": "A21N",
+      "route_nm": 660
+    },
+    {
+      "callsign": "WMT3070",
+      "type": "A321",
+      "route_nm": 790
+    },
+    {
+      "callsign": "RYS4463",
+      "type": "B38M",
+      "route_nm": 560
+    },
+    {
+      "callsign": "DLA8269",
+      "type": "E190",
+      "route_nm": 220
+    },
+    {
+      "callsign": "BTI3154",
+      "type": "BCS3",
+      "route_nm": 380
+    },
+    {
+      "callsign": "CCA967",
+      "type": "A359",
+      "route_nm": 5280
+    },
+    {
+      "callsign": "CES243",
+      "type": "A359",
+      "route_nm": 5280
+    },
+    {
+      "callsign": "EVA95",
+      "type": "B789",
+      "route_nm": 5560
+    },
+    {
+      "callsign": "SIA356",
+      "type": "A359",
+      "route_nm": 5960
+    },
+    {
+      "callsign": "THA940",
+      "type": "B789",
+      "route_nm": 5250
+    },
+    {
+      "callsign": "HVN73",
+      "type": "A359",
+      "route_nm": 5120
+    },
+    {
+      "callsign": "CPA233",
+      "type": "B77W",
+      "route_nm": 5410
+    },
+    {
+      "callsign": "QTR123",
+      "type": "A359",
+      "route_nm": 2560
+    },
+    {
+      "callsign": "JBU331",
+      "type": "A21N",
+      "route_nm": 3530
+    },
+    {
+      "callsign": "SAS6023",
+      "type": "A20N",
+      "route_nm": 970
     }
   ]
 }

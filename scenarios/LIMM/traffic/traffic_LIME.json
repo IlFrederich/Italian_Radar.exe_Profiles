@@ -214,6 +214,141 @@
       "callsign": "SWN501",
       "type": "AT72",
       "route_nm": 30
+    },
+    {
+      "callsign": "RYR6502",
+      "type": "B38M",
+      "route_nm": 310
+    },
+    {
+      "callsign": "RYR2879",
+      "type": "B738",
+      "route_nm": 950
+    },
+    {
+      "callsign": "RYR3399",
+      "type": "B738",
+      "route_nm": 900
+    },
+    {
+      "callsign": "RYR6305",
+      "type": "B738",
+      "route_nm": 450
+    },
+    {
+      "callsign": "RYR6090",
+      "type": "B38M",
+      "route_nm": 1710
+    },
+    {
+      "callsign": "RYR3403",
+      "type": "B738",
+      "route_nm": 1260
+    },
+    {
+      "callsign": "RYR6650",
+      "type": "B38M",
+      "route_nm": 590
+    },
+    {
+      "callsign": "RYR4659",
+      "type": "B738",
+      "route_nm": 440
+    },
+    {
+      "callsign": "RYR4038",
+      "type": "B738",
+      "route_nm": 830
+    },
+    {
+      "callsign": "RYR3218",
+      "type": "B738",
+      "route_nm": 700
+    },
+    {
+      "callsign": "RYR2086",
+      "type": "B38M",
+      "route_nm": 1000
+    },
+    {
+      "callsign": "RYR5102",
+      "type": "B738",
+      "route_nm": 650
+    },
+    {
+      "callsign": "RYS3529",
+      "type": "B738",
+      "route_nm": 350
+    },
+    {
+      "callsign": "RYS1904",
+      "type": "B38M",
+      "route_nm": 630
+    },
+    {
+      "callsign": "LDA6000",
+      "type": "A320",
+      "route_nm": 290
+    },
+    {
+      "callsign": "WZZ1431",
+      "type": "A21N",
+      "route_nm": 630
+    },
+    {
+      "callsign": "WZZ4351",
+      "type": "A21N",
+      "route_nm": 660
+    },
+    {
+      "callsign": "WZZ4522",
+      "type": "A21N",
+      "route_nm": 480
+    },
+    {
+      "callsign": "WZZ4418",
+      "type": "A21N",
+      "route_nm": 600
+    },
+    {
+      "callsign": "WZZ4508",
+      "type": "A21N",
+      "route_nm": 840
+    },
+    {
+      "callsign": "WMT5021",
+      "type": "A321",
+      "route_nm": 540
+    },
+    {
+      "callsign": "WMT3381",
+      "type": "A21N",
+      "route_nm": 620
+    },
+    {
+      "callsign": "WMT3131",
+      "type": "A321",
+      "route_nm": 750
+    },
+    {
+      "callsign": "WMT3931",
+      "type": "A21N",
+      "route_nm": 850
+    },
+    {
+      "callsign": "WMT3771",
+      "type": "A21N",
+      "route_nm": 650
+    },
+    {
+      "callsign": "PGT1214",
+      "type": "A21N",
+      "route_nm": 960
+    },
+    {
+      "callsign": "TKJ62",
+      "type": "A21N",
+      "route_nm": 960
     }
   ]
 }
