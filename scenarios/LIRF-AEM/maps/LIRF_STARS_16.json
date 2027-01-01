@@ -132,7 +132,6 @@
             "RIFFI",
             "ELVIN",
             "BITNI",
-            "LEDSA",
             "GIPAP"
         ],
         [
@@ -147,10 +146,6 @@
             "text": true
         },
         "ELVIN": {
-            "symbol": "triangle",
-            "text": true
-        },
-        "LEDSA": {
             "symbol": "triangle",
             "text": true
         },

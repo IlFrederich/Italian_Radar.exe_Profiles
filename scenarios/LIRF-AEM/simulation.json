@@ -98,7 +98,7 @@
               "station": "AEM"
             }
           ],
-          "altitude": 8000,
+          "altitude": 7000,
           "expect": true
         },
         {
@@ -114,12 +114,12 @@
             {
               "fix": "BITNI",
               "inbound": "GIPAP",
-              "min_nm": 10,
-              "max_nm": 15,
+              "min_nm": 13,
+              "max_nm": 18,
               "station": "AEM"
             }
           ],
-          "altitude": 7000,
+          "altitude": 6000,
           "expect": true
         },
         {
