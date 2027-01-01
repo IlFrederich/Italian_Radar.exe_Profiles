@@ -184,26 +184,6 @@
       "traffic": "traffic/traffic_LIMC.json",
       "arrivals": [
         {
-          "star": "ODINA3G",
-          "callsign_only": false,
-          "star_name": false,
-          "transition": "INLER",
-          "runway": "35R",
-          "from": "EN2",
-          "per_hour": 0,
-          "spawns": [
-            {
-              "fix": "DEGAD",
-              "inbound": "ODINA",
-              "min_nm": 7,
-              "max_nm": 10,
-              "station": "ANE"
-            }
-          ],
-          "altitude": 17000,
-          "expect": false
-        },
-        {
           "star": "RIXUV3E",
           "callsign_only": false,
           "star_name": false,
@@ -213,8 +193,8 @@
           "per_hour": 5,
           "spawns": [
             {
-              "fix": "BASGO",
-              "inbound": "AKASU",
+              "fix": "GERSA",
+              "inbound": "DEGAD",
               "min_nm": 7,
               "max_nm": 10,
               "station": "ANE"
@@ -261,66 +241,6 @@
             }
           ],
           "altitude": 23000,
-          "expect": false
-        },
-        {
-          "star": "SRN3P",
-          "callsign_only": false,
-          "star_name": false,
-          "transition": "INLER",
-          "runway": "35R",
-          "from": "EN2",
-          "per_hour": 0,
-          "spawns": [
-            {
-              "fix": "SRN",
-              "inbound": "MC768",
-              "min_nm": 8,
-              "max_nm": 10,
-              "station": "ASW"
-            }
-          ],
-          "altitude": 9000,
-          "expect": false
-        },
-        {
-          "star": "RIXUV3G",
-          "callsign_only": false,
-          "star_name": false,
-          "transition": "INLER",
-          "runway": "35R",
-          "from": "EN2",
-          "per_hour": 0,
-          "spawns": [
-            {
-              "fix": "BASGO",
-              "inbound": "AKASU",
-              "min_nm": 8,
-              "max_nm": 10,
-              "station": "ANE"
-            }
-          ],
-          "altitude": 21000,
-          "expect": false
-        },
-        {
-          "star": "EGFOL1P",
-          "callsign_only": false,
-          "star_name": false,
-          "transition": "INLER",
-          "runway": "35R",
-          "from": "EN2",
-          "per_hour": 0,
-          "spawns": [
-            {
-              "fix": "EGFOL",
-              "inbound": "MC561",
-              "min_nm": 13,
-              "max_nm": 17,
-              "station": "ASW"
-            }
-          ],
-          "altitude": 15000,
           "expect": false
         },
         {
@@ -409,26 +329,6 @@
           "expect": false
         },
         {
-          "star": "ODINA1Z",
-          "callsign_only": false,
-          "star_name": false,
-          "transition": "SOROP",
-          "runway": "35",
-          "from": "EN2",
-          "per_hour": 0,
-          "spawns": [
-            {
-              "fix": "DEGAD",
-              "inbound": "ODINA",
-              "min_nm": 8,
-              "max_nm": 12,
-              "station": "ANE"
-            }
-          ],
-          "altitude": 21000,
-          "expect": false
-        },
-        {
           "star": "LUSIL1Y",
           "callsign_only": false,
           "star_name": false,
@@ -463,26 +363,6 @@
               "min_nm": 14,
               "max_nm": 20,
               "station": "ANE"
-            }
-          ],
-          "altitude": 21000,
-          "expect": false
-        },
-        {
-          "star": "TUCOZ1Y",
-          "callsign_only": false,
-          "star_name": false,
-          "transition": "SOROP",
-          "runway": "35",
-          "from": "EN2",
-          "per_hour": 0,
-          "spawns": [
-            {
-              "fix": "OGVON",
-              "inbound": "TUCOZ",
-              "min_nm": 5,
-              "max_nm": 10,
-              "station": "LAR"
             }
           ],
           "altitude": 21000,
