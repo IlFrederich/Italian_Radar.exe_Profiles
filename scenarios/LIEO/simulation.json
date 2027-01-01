@@ -57,6 +57,7 @@
               "transition": "MILIS",
               "from": "LFMM",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -78,6 +79,7 @@
               "transition": "MILIS",
               "from": "LFMM",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -99,6 +101,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -120,6 +123,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -141,6 +145,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -162,6 +167,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -183,6 +189,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -204,6 +211,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -230,6 +238,7 @@
             "transition": "UPOXE",
             "from": "LFMM",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 2,
             "spawns": [
               {
@@ -251,6 +260,7 @@
             "transition": "UPOXE",
             "from": "LFMM",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 2,
             "spawns": [
               {
@@ -272,6 +282,7 @@
             "transition": "UPOXE",
             "from": "LFMM",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 1,
             "spawns": [
               {
@@ -293,6 +304,7 @@
             "transition": "UPOXE",
             "from": "LFMM",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 1,
             "spawns": [
               {
@@ -314,6 +326,7 @@
             "transition": "UPOXE",
             "from": "EW1",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 2,
             "spawns": [
               {
@@ -335,6 +348,7 @@
             "transition": "UPOXE",
             "from": "EW1",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 2,
             "spawns": [
               {
@@ -356,6 +370,7 @@
             "transition": "UPOXE",
             "from": "EW1",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 2,
             "spawns": [
               {
@@ -557,6 +572,7 @@
               "transition": "SENAL",
               "from": "LFMM",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -578,6 +594,7 @@
               "transition": "SENAL",
               "from": "LFMM",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -599,6 +616,7 @@
               "transition": "SENAL",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -620,6 +638,7 @@
               "transition": "SENAL",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -641,6 +660,7 @@
               "transition": "SENAL",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -662,6 +682,7 @@
               "transition": "SENAL",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -683,6 +704,7 @@
               "transition": "SENAL",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -704,6 +726,7 @@
               "transition": "SENAL",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -730,6 +753,7 @@
             "transition": "AEA",
             "from": "LFMM",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 1,
             "spawns": [
               {
@@ -751,6 +775,7 @@
             "transition": "AEA",
             "from": "LFMM",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 1,
             "spawns": [
               {
@@ -772,6 +797,7 @@
             "transition": "AEA",
             "from": "LFMM",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 1,
             "spawns": [
               {
@@ -793,6 +819,7 @@
             "transition": "AEA",
             "from": "EW1",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 1,
             "spawns": [
               {
@@ -814,6 +841,7 @@
             "transition": "AEA",
             "from": "EW1",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 1,
             "spawns": [
               {
@@ -835,6 +863,7 @@
             "transition": "AEA",
             "from": "EW1",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 1,
             "spawns": [
               {
@@ -856,6 +885,7 @@
             "transition": "AEA",
             "from": "LFMM",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 1,
             "spawns": [
               {
@@ -1057,6 +1087,7 @@
               "transition": "MILIS",
               "from": "LFMM",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -1078,6 +1109,7 @@
               "transition": "MILIS",
               "from": "LFMM",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -1099,6 +1131,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -1120,6 +1153,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -1141,6 +1175,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -1162,6 +1197,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -1183,6 +1219,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -1204,6 +1241,7 @@
               "transition": "MILIS",
               "from": "EW1",
               "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 5,
               "spawns": [
                 {
@@ -1230,6 +1268,7 @@
             "transition": "AEA",
             "from": "LFMM",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 1,
             "spawns": [
               {
@@ -1251,6 +1290,7 @@
             "transition": "AEA",
             "from": "LFMM",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 1,
             "spawns": [
               {
@@ -1272,6 +1312,7 @@
             "transition": "AEA",
             "from": "LFMM",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 1,
             "spawns": [
               {
@@ -1293,6 +1334,7 @@
             "transition": "AEA",
             "from": "EW1",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 1,
             "spawns": [
               {
@@ -1314,6 +1356,7 @@
             "transition": "AEA",
             "from": "EW1",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 1,
             "spawns": [
               {
@@ -1335,6 +1378,7 @@
             "transition": "AEA",
             "from": "EW1",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 1,
             "spawns": [
               {
@@ -1356,6 +1400,7 @@
             "transition": "AEA",
             "from": "LFMM",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 1,
             "spawns": [
               {
@@ -1589,6 +1634,7 @@
           "transition": "SENAL",
           "from": "LFMM",
           "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 5,
           "spawns": [
             {
@@ -1610,6 +1656,7 @@
           "transition": "SENAL",
           "from": "LFMM",
           "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 5,
           "spawns": [
             {
@@ -1631,6 +1678,7 @@
           "transition": "SENAL",
           "from": "EW1",
           "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 5,
           "spawns": [
             {
@@ -1652,6 +1700,7 @@
           "transition": "SENAL",
           "from": "EW1",
           "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 5,
           "spawns": [
             {
@@ -1673,6 +1722,7 @@
           "transition": "SENAL",
           "from": "EW1",
           "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 5,
           "spawns": [
             {
@@ -1694,6 +1744,7 @@
           "transition": "SENAL",
           "from": "EW1",
           "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 5,
           "spawns": [
             {
@@ -1715,6 +1766,7 @@
           "transition": "SENAL",
           "from": "EW1",
           "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 5,
           "spawns": [
             {
@@ -1736,6 +1788,7 @@
           "transition": "SENAL",
           "from": "EW1",
           "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 5,
           "spawns": [
             {
@@ -1762,6 +1815,7 @@
             "transition": "UPOXE",
             "from": "LFMM",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 8,
             "spawns": [
               {
@@ -1783,6 +1837,7 @@
             "transition": "UPOXE",
             "from": "LFMM",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 8,
             "spawns": [
               {
@@ -1804,6 +1859,7 @@
             "transition": "UPOXE",
             "from": "LFMM",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 8,
             "spawns": [
               {
@@ -1825,6 +1881,7 @@
             "transition": "UPOXE",
             "from": "LFMM",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 8,
             "spawns": [
               {
@@ -1846,6 +1903,7 @@
             "transition": "UPOXE",
             "from": "EW1",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 8,
             "spawns": [
               {
@@ -1867,6 +1925,7 @@
             "transition": "UPOXE",
             "from": "EW1",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 8,
             "spawns": [
               {
@@ -1888,6 +1947,7 @@
             "transition": "UPOXE",
             "from": "EW1",
             "descending_to": true,
+            "descending_to_ft": 5000,
             "per_hour": 2,
             "spawns": [
               {
