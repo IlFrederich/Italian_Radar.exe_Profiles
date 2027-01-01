@@ -12,7 +12,7 @@
   "procedures": [
     "procedures/LIRF_RWY16_STARs.json"
   ],
-  "active_runways": [ { "airport": "LIRF", "runway": "16L" }, { "airport": "LIRF", "runway": "16R" } ],
+  "active_runways": [ { "airport": "LIRF", "runway": "16L", "tower": "RFE" }, { "airport": "LIRF", "runway": "16R", "tower": "RFT" } ],
   "transition_level": 70,
   "transition_altitude": 6000,
   "transition_levels": [
@@ -63,6 +63,12 @@
       "name": "Fiume Tower",
       "frequency": "118.700",
       "short": "RFT",
+      "tower": "LIRF"
+    },
+    {
+      "name": "Fiume Tower",
+      "frequency": "127.625",
+      "short": "RFE",
       "tower": "LIRF"
     },
     {
