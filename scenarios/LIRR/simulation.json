@@ -18,15 +18,18 @@
   "active_runways": [
     {
       "airport": "LIRF",
-      "runway": "16L"
+      "runway": "16L",
+      "tower": "RFE"
     },
     {
       "airport": "LIRF",
-      "runway": "16R"
+      "runway": "16R",
+      "tower": "RFT"
     },
     {
       "airport": "LIRF",
-      "runway": "25"
+      "runway": "25",
+      "tower": "RFT"
     },
     {
       "airport": "LIRA",
@@ -44,15 +47,18 @@
       "active_runways": [
         {
           "airport": "LIRF",
-          "runway": "34L"
+          "runway": "34L",
+          "tower": "RFT"
         },
         {
           "airport": "LIRF",
-          "runway": "34R"
+          "runway": "34R",
+          "tower": "RFE"
         },
         {
           "airport": "LIRF",
-          "runway": "25"
+          "runway": "25",
+          "tower": "RFT"
         },
         {
           "airport": "LIRA",
@@ -163,6 +169,8 @@
               "transition": "ODULA",
               "runway": "34R",
               "from": "NW1",
+              "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 3,
               "spawns": [
                 {
@@ -191,6 +199,8 @@
               "transition": "ODULA",
               "runway": "34R",
               "from": "NW1",
+              "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 3,
               "spawns": [
                 {
@@ -212,6 +222,8 @@
               "transition": "ODULA",
               "runway": "34R",
               "from": "NW1",
+              "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 3,
               "spawns": [
                 {
@@ -247,6 +259,8 @@
               "transition": "ODULA",
               "runway": "34R",
               "from": "NW1",
+              "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 3,
               "spawns": [
                 {
@@ -282,6 +296,8 @@
               "transition": "ODULA",
               "runway": "34R",
               "from": "NE1",
+              "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 3,
               "spawns": [
                 {
@@ -324,6 +340,8 @@
               "transition": "ODULA",
               "runway": "34R",
               "from": "NE1",
+              "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 3,
               "spawns": [
                 {
@@ -345,6 +363,8 @@
               "transition": "NEVUX",
               "runway": "34R",
               "from": "NW1",
+              "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 3,
               "spawns": [
                 {
@@ -366,6 +386,8 @@
               "transition": "NEVUX",
               "runway": "34R",
               "from": "NW1",
+              "descending_to": true,
+              "descending_to_ft": 5000,
               "per_hour": 3,
               "spawns": [
                 {
@@ -398,6 +420,8 @@
           "star_name": false,
           "transition": "LOCRI",
           "from": "NW1",
+          "descending_to": true,
+          "descending_to_ft": 2000,
           "per_hour": 1,
           "spawns": [
             {
@@ -425,6 +449,8 @@
           "star_name": false,
           "transition": "LOCRI",
           "from": "NW1",
+          "descending_to": true,
+          "descending_to_ft": 2000,
           "per_hour": 1,
           "spawns": [
             {
@@ -444,6 +470,8 @@
           "star_name": false,
           "transition": "LOCRI",
           "from": "NW1",
+          "descending_to": true,
+          "descending_to_ft": 2000,
           "per_hour": 1,
           "spawns": [
             {
@@ -464,6 +492,8 @@
           "star_name": false,
           "transition": "LOCRI",
           "from": "NW1",
+          "descending_to": true,
+          "descending_to_ft": 2000,
           "per_hour": 1,
           "spawns": [
             {
@@ -498,6 +528,8 @@
           "star_name": false,
           "transition": "LOCRI",
           "from": "NE1",
+          "descending_to": true,
+          "descending_to_ft": 2000,
           "per_hour": 1,
           "spawns": [
             {
@@ -539,6 +571,8 @@
           "star_name": false,
           "transition": "LOCRI",
           "from": "NE1",
+          "descending_to": true,
+          "descending_to_ft": 2000,
           "per_hour": 1,
           "spawns": [
             {
@@ -558,6 +592,8 @@
           "star_name": false,
           "transition": "LOCRI",
           "from": "NE1",
+          "descending_to": true,
+          "descending_to_ft": 2000,
           "per_hour": 1,
           "spawns": [
             {
@@ -1304,6 +1340,12 @@
       "tower": "LIRF"
     },
     {
+      "name": "Fiume Tower",
+      "frequency": "127.625",
+      "short": "RFE",
+      "tower": "LIRF"
+    },
+    {
       "name": "Ciampino Tower",
       "frequency": "120.500",
       "short": "RAT",
@@ -1347,6 +1389,8 @@
           "transition": "SUVOK",
           "runway": "16L",
           "from": "NW1",
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 3,
           "spawns": [
             {
@@ -1368,6 +1412,8 @@
           "transition": "SUVOK",
           "runway": "16L",
           "from": "NW1",
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 3,
           "spawns": [
             {
@@ -1396,6 +1442,8 @@
           "transition": "SUVOK",
           "runway": "16L",
           "from": "NW1",
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 2,
           "spawns": [
             {
@@ -1431,6 +1479,8 @@
           "transition": "SUVOK",
           "runway": "16L",
           "from": "NW1",
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 2,
           "spawns": [
             {
@@ -1452,6 +1502,8 @@
           "transition": "SUVOK",
           "runway": "16L",
           "from": "NW1",
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 2,
           "spawns": [
             {
@@ -1487,6 +1539,8 @@
           "transition": "SUVOK",
           "runway": "16L",
           "from": "NW1",
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 2,
           "spawns": [
             {
@@ -1515,6 +1569,8 @@
           "transition": "EXAMA",
           "runway": "16L",
           "from": "NW1",
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 3,
           "spawns": [
             {
@@ -1550,6 +1606,8 @@
           "transition": "EXAMA",
           "runway": "16L",
           "from": "NE1",
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 4,
           "spawns": [
             {
@@ -1592,6 +1650,8 @@
           "transition": "EXAMA",
           "runway": "16L",
           "from": "NE1",
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 3,
           "spawns": [
             {
@@ -1617,6 +1677,8 @@
           "star_name": false,
           "transition": "LOCRI",
           "from": "NW1",
+          "descending_to": true,
+          "descending_to_ft": 2000,
           "per_hour": 1,
           "spawns": [
             {
@@ -1644,6 +1706,8 @@
           "star_name": false,
           "transition": "LOCRI",
           "from": "NW1",
+          "descending_to": true,
+          "descending_to_ft": 2000,
           "per_hour": 1,
           "spawns": [
             {
@@ -1663,6 +1727,8 @@
           "star_name": false,
           "transition": "LOCRI",
           "from": "NW1",
+          "descending_to": true,
+          "descending_to_ft": 2000,
           "per_hour": 1,
           "spawns": [
             {
@@ -1683,6 +1749,8 @@
           "star_name": false,
           "transition": "LOCRI",
           "from": "NW1",
+          "descending_to": true,
+          "descending_to_ft": 2000,
           "per_hour": 1,
           "spawns": [
             {
@@ -1717,6 +1785,8 @@
           "star_name": false,
           "transition": "LOCRI",
           "from": "NE1",
+          "descending_to": true,
+          "descending_to_ft": 2000,
           "per_hour": 1,
           "spawns": [
             {
@@ -1758,6 +1828,8 @@
           "star_name": false,
           "transition": "LOCRI",
           "from": "NE1",
+          "descending_to": true,
+          "descending_to_ft": 2000,
           "per_hour": 1,
           "spawns": [
             {
@@ -1777,6 +1849,8 @@
           "star_name": false,
           "transition": "LOCRI",
           "from": "NE1",
+          "descending_to": true,
+          "descending_to_ft": 2000,
           "per_hour": 1,
           "spawns": [
             {
