@@ -190,7 +190,6 @@
           "transition": "INLER",
           "runway": "35R",
           "from": "EN2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 5,
@@ -213,7 +212,6 @@
           "transition": "INLER",
           "runway": "35R",
           "from": "EN2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 5,
@@ -236,7 +234,6 @@
           "transition": "INLER",
           "runway": "35R",
           "from": "EN2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 3,
@@ -259,7 +256,6 @@
           "transition": "INLER",
           "runway": "35R",
           "from": "WN2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 5,
@@ -282,7 +278,6 @@
           "transition": "INLER",
           "runway": "35R",
           "from": "WS2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 5,
@@ -305,7 +300,6 @@
           "transition": "INLER",
           "runway": "35R",
           "from": "WS2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 5,
@@ -333,7 +327,6 @@
           "transition": "SOROP",
           "runway": "35",
           "from": "EN2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 3,
@@ -356,7 +349,6 @@
           "transition": "SOROP",
           "runway": "35",
           "from": "EN2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 5,
@@ -379,7 +371,6 @@
           "transition": "SOROP",
           "runway": "35",
           "from": "EN2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 5,
@@ -402,7 +393,6 @@
           "transition": "SOROP",
           "runway": "35",
           "from": "WN2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 3,
@@ -425,7 +415,6 @@
           "transition": "SOROP",
           "runway": "35",
           "from": "WS2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 3,
@@ -448,7 +437,6 @@
           "transition": "SOROP",
           "runway": "35",
           "from": "WS2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 3,
@@ -471,7 +459,6 @@
           "transition": "SOROP",
           "runway": "35",
           "from": "WS2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 3,
@@ -494,7 +481,6 @@
           "transition": "SOROP",
           "runway": "35",
           "from": "WS2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 3,
@@ -522,7 +508,6 @@
           "transition": "TIXUM",
           "runway": "28",
           "from": "EN2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 4,
@@ -545,7 +530,6 @@
           "transition": "TIXUM",
           "runway": "28",
           "from": "EN2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 2,
@@ -568,7 +552,6 @@
           "transition": "TIXUM",
           "runway": "28",
           "from": "EN2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 3,
@@ -591,7 +574,6 @@
           "transition": "TIXUM",
           "runway": "28",
           "from": "WN2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 3,
@@ -614,7 +596,6 @@
           "transition": "TIXUM",
           "runway": "28",
           "from": "ES2",
-
           "descending_to": true,
           "descending_to_ft": 5000,
           "per_hour": 3,
