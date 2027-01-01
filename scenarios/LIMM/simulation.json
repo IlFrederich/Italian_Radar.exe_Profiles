@@ -190,6 +190,9 @@
           "transition": "INLER",
           "runway": "35R",
           "from": "EN2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 5,
           "spawns": [
             {
@@ -210,6 +213,9 @@
           "transition": "INLER",
           "runway": "35R",
           "from": "EN2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 5,
           "spawns": [
             {
@@ -230,6 +236,9 @@
           "transition": "INLER",
           "runway": "35R",
           "from": "EN2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 3,
           "spawns": [
             {
@@ -250,6 +259,9 @@
           "transition": "INLER",
           "runway": "35R",
           "from": "WN2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 5,
           "spawns": [
             {
@@ -270,6 +282,9 @@
           "transition": "INLER",
           "runway": "35R",
           "from": "WS2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 5,
           "spawns": [
             {
@@ -290,6 +305,9 @@
           "transition": "INLER",
           "runway": "35R",
           "from": "WS2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 5,
           "spawns": [
             {
@@ -315,6 +333,9 @@
           "transition": "SOROP",
           "runway": "35",
           "from": "EN2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 3,
           "spawns": [
             {
@@ -335,6 +356,9 @@
           "transition": "SOROP",
           "runway": "35",
           "from": "EN2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 5,
           "spawns": [
             {
@@ -355,6 +379,9 @@
           "transition": "SOROP",
           "runway": "35",
           "from": "EN2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 5,
           "spawns": [
             {
@@ -375,6 +402,9 @@
           "transition": "SOROP",
           "runway": "35",
           "from": "WN2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 3,
           "spawns": [
             {
@@ -395,6 +425,9 @@
           "transition": "SOROP",
           "runway": "35",
           "from": "WS2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 3,
           "spawns": [
             {
@@ -415,6 +448,9 @@
           "transition": "SOROP",
           "runway": "35",
           "from": "WS2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 3,
           "spawns": [
             {
@@ -435,6 +471,9 @@
           "transition": "SOROP",
           "runway": "35",
           "from": "WS2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 3,
           "spawns": [
             {
@@ -455,6 +494,9 @@
           "transition": "SOROP",
           "runway": "35",
           "from": "WS2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 3,
           "spawns": [
             {
@@ -480,6 +522,9 @@
           "transition": "TIXUM",
           "runway": "28",
           "from": "EN2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 4,
           "spawns": [
             {
@@ -500,6 +545,9 @@
           "transition": "TIXUM",
           "runway": "28",
           "from": "EN2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 2,
           "spawns": [
             {
@@ -520,6 +568,9 @@
           "transition": "TIXUM",
           "runway": "28",
           "from": "EN2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 3,
           "spawns": [
             {
@@ -540,6 +591,9 @@
           "transition": "TIXUM",
           "runway": "28",
           "from": "WN2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 3,
           "spawns": [
             {
@@ -560,6 +614,9 @@
           "transition": "TIXUM",
           "runway": "28",
           "from": "ES2",
+
+          "descending_to": true,
+          "descending_to_ft": 5000,
           "per_hour": 3,
           "spawns": [
             {
@@ -748,7 +805,7 @@
               "name": "NELAB6AxAOSTA7L",
               "final_xfl": 200,
               "then_climb": true,
-              "exit_station": "EN2",
+              "exit_station": "WN2",
               "wake_categories": [
                 "H",
                 "J"
@@ -760,7 +817,7 @@
               "name": "NELAB6BxAOSTA7L",
               "final_xfl": 200,
               "then_climb": true,
-              "exit_station": "EN2",
+              "exit_station": "WN2",
               "wake_categories": [
                 "H",
                 "J"
@@ -772,7 +829,7 @@
               "name": "NELAB6NxAOSTA7L",
               "final_xfl": 200,
               "then_climb": true,
-              "exit_station": "EN2",
+              "exit_station": "WN2",
               "wake_categories": [
                 "L",
                 "M"
@@ -784,7 +841,7 @@
               "name": "IBCUC6AxAOSTA7M",
               "final_xfl": 200,
               "then_climb": true,
-              "exit_station": "EN2",
+              "exit_station": "WN2",
               "wake_categories": [
                 "H",
                 "J"
@@ -796,7 +853,7 @@
               "name": "IBCUC6BxAOSTA7M",
               "final_xfl": 200,
               "then_climb": true,
-              "exit_station": "EN2",
+              "exit_station": "WN2",
               "wake_categories": [
                 "H",
                 "J"
@@ -808,7 +865,7 @@
               "name": "IBCUC6NxAOSTA7M",
               "final_xfl": 200,
               "then_climb": true,
-              "exit_station": "EN2",
+              "exit_station": "WN2",
               "wake_categories": [
                 "L",
                 "M"
@@ -1018,7 +1075,7 @@
               "contacts": "ADE",
               "final_xfl": 200,
               "then_climb": true,
-              "exit_station": "EN2",
+              "exit_station": "WN2",
               "initial_altitude_ft": 6000,
               "outbound_to": [["AOSTA"]]
             },
