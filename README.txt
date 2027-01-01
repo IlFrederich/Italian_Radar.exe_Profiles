@@ -1,4 +1,5 @@
 Italian Sceneries for Radar.exe
+Only works with version 0.1.12
 
 Available sceneries:
 
