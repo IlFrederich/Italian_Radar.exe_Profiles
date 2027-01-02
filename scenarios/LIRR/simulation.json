@@ -171,7 +171,7 @@
               "from": "NW1",
               "descending_to": true,
               "descending_to_ft": 5000,
-              "per_hour": 3,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "ELB",
@@ -201,7 +201,7 @@
               "from": "NW1",
               "descending_to": true,
               "descending_to_ft": 5000,
-              "per_hour": 3,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "MAREL",
@@ -211,7 +211,7 @@
                   "station": "TW1"
                 }
               ],
-              "altitude": 25000,
+              "altitude": 27000,
               "expect": false
             },
             {
@@ -224,7 +224,7 @@
               "from": "NW1",
               "descending_to": true,
               "descending_to_ft": 5000,
-              "per_hour": 3,
+              "per_hour": 1,
               "spawns": [
                 {
                   "fix": "PODOX",
@@ -261,7 +261,7 @@
               "from": "NW1",
               "descending_to": true,
               "descending_to_ft": 5000,
-              "per_hour": 3,
+              "per_hour": 8,
               "spawns": [
                 {
                   "fix": "AMTEL",
@@ -285,7 +285,7 @@
                   "station": "TW1"
                 }
               ],
-              "altitude": 15000,
+              "altitude": 19000,
               "expect": false
             },
             {
@@ -298,7 +298,7 @@
               "from": "NE1",
               "descending_to": true,
               "descending_to_ft": 5000,
-              "per_hour": 3,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "ASPIR",
@@ -329,7 +329,7 @@
                   "station": "AET"
                 }
               ],
-              "altitude": 16000,
+              "altitude": 13000,
               "expect": false
             },
             {
@@ -342,7 +342,7 @@
               "from": "NE1",
               "descending_to": true,
               "descending_to_ft": 5000,
-              "per_hour": 3,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "SIPRO",
@@ -352,7 +352,7 @@
                   "station": "AET"
                 }
               ],
-              "altitude": 16000,
+              "altitude": 10000,
               "expect": false
             },
             {
@@ -365,7 +365,7 @@
               "from": "NW1",
               "descending_to": true,
               "descending_to_ft": 5000,
-              "per_hour": 3,
+              "per_hour": 5,
               "spawns": [
                 {
                   "fix": "TINTO",
@@ -561,7 +561,7 @@
               "station": "AET"
             }
           ],
-          "altitude": 17000,
+          "altitude": 12000,
           "expect": false
         },
         {
@@ -582,7 +582,7 @@
               "station": "AET"
             }
           ],
-          "altitude": 15000,
+          "altitude": 12000,
           "expect": false
         },
         {
@@ -604,7 +604,7 @@
               "station": "AET"
             }
           ],
-          "altitude": 13000,
+          "altitude": 10000,
           "expect": false
         }
       ]
@@ -1391,7 +1391,7 @@
           "from": "NW1",
           "descending_to": true,
           "descending_to_ft": 5000,
-          "per_hour": 3,
+          "per_hour": 5,
           "spawns": [
             {
               "fix": "MAREL",
@@ -1414,7 +1414,7 @@
           "from": "NW1",
           "descending_to": true,
           "descending_to_ft": 5000,
-          "per_hour": 3,
+          "per_hour": 5,
           "spawns": [
             {
               "fix": "ELB",
@@ -1431,7 +1431,7 @@
               "station": "TW1"
             }
           ],
-          "altitude": 21000,
+          "altitude": 19000,
           "expect": false
         },
         {
@@ -1481,7 +1481,7 @@
           "from": "NW1",
           "descending_to": true,
           "descending_to_ft": 5000,
-          "per_hour": 2,
+          "per_hour": 5,
           "spawns": [
             {
               "fix": "TINTO",
@@ -1541,7 +1541,7 @@
           "from": "NW1",
           "descending_to": true,
           "descending_to_ft": 5000,
-          "per_hour": 2,
+          "per_hour": 1,
           "spawns": [
             {
               "fix": "PNZ",
@@ -1558,7 +1558,7 @@
               "station": "PS1"
             }
           ],
-          "altitude": 16000,
+          "altitude": 18000,
           "expect": false
         },
         {
@@ -1571,7 +1571,7 @@
           "from": "NW1",
           "descending_to": true,
           "descending_to_ft": 5000,
-          "per_hour": 3,
+          "per_hour": 8,
           "spawns": [
             {
               "fix": "AMTEL",
@@ -1608,7 +1608,7 @@
           "from": "NE1",
           "descending_to": true,
           "descending_to_ft": 5000,
-          "per_hour": 4,
+          "per_hour": 5,
           "spawns": [
             {
               "fix": "ASPIR",
@@ -1639,7 +1639,7 @@
               "station": "AET"
             }
           ],
-          "altitude": 17000,
+          "altitude": 13000,
           "expect": false
         },
         {
@@ -1652,7 +1652,7 @@
           "from": "NE1",
           "descending_to": true,
           "descending_to_ft": 5000,
-          "per_hour": 3,
+          "per_hour": 5,
           "spawns": [
             {
               "fix": "SIPRO",
@@ -1662,7 +1662,7 @@
               "station": "AET"
             }
           ],
-          "altitude": 13000,
+          "altitude": 10000,
           "expect": false
         }
       ]
